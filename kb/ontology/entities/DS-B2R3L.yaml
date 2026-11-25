@@ -1,0 +1,15 @@
+# 由 tools/p1_entities.py 生成；手工内容放 props/note。首行改成其他文字即视为人工文件，生成器不再覆盖。
+id: DS-B2R3L
+kind: dataset
+name_cn: B2R3L 历史数据
+aliases:
+- B2R3L
+status: 运行
+note: DCS 历史导出，GBK 编码，20 s 采样；列名为 DCS 位号。
+refs:
+  boilers:
+  - BLR-02
+  plant:
+  - PLT-FCJ
+props:
+  path: 热电0821/B2 RTO L数据/B2R3L 2026.08.26.14.00.00-2026.09.16.14.00.00.csv

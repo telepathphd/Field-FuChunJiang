@@ -1,0 +1,163 @@
+# 由 tools/p7_dwg_109j.py 生成（109J/81J96 图册 DWG 矢量文本直读；数值为图纸印刷值，含义推定见 note）
+source: SRC-102
+claims:
+- id: CLM-950073
+  subject: BLR-01
+  predicate: air_share_pct
+  value: '55'
+  unit: '%'
+  mode: null
+  source: SRC-102
+  locator: 109J-4烟风道接口图 技术要求 技1（一次风占总风量 55%）
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 技1 原文：一次风占总风量 55%，二次风占总风量 45%；与 109J-6 的 55~60/40~45 并存不冲突
+  conflicts_with: []
+- id: CLM-950074
+  subject: BLR-02
+  predicate: air_share_pct
+  value: '55'
+  unit: '%'
+  mode: null
+  source: SRC-102
+  locator: 109J-4烟风道接口图 技术要求 技1（一次风占总风量 55%）
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 技1 原文：一次风占总风量 55%，二次风占总风量 45%；与 109J-6 的 55~60/40~45 并存不冲突
+  conflicts_with: []
+- id: CLM-950075
+  subject: BLR-01
+  predicate: air_share_pct
+  value: '45'
+  unit: '%'
+  mode: null
+  source: SRC-102
+  locator: 109J-4烟风道接口图 技术要求 技1（二次风占总风量 45%）
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-950076
+  subject: BLR-02
+  predicate: air_share_pct
+  value: '45'
+  unit: '%'
+  mode: null
+  source: SRC-102
+  locator: 109J-4烟风道接口图 技术要求 技1（二次风占总风量 45%）
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-950077
+  subject: BLR-01
+  predicate: oil_P_MPag
+  value: 2.0~2.5
+  unit: MPag
+  mode: null
+  source: SRC-102
+  locator: 109J-4烟风道接口图 技术要求 技3
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 技3：燃油压力 2.0-2.5MPa；与 109J-3 的“～2.5MPa(机械雾化)”一致
+  conflicts_with: []
+- id: CLM-950078
+  subject: BLR-02
+  predicate: oil_P_MPag
+  value: 2.0~2.5
+  unit: MPag
+  mode: null
+  source: SRC-102
+  locator: 109J-4烟风道接口图 技术要求 技3
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 技3：燃油压力 2.0-2.5MPa；与 109J-3 的“～2.5MPa(机械雾化)”一致
+  conflicts_with: []
+- id: CLM-950079
+  subject: BLR-01
+  predicate: oil_flow_kgph
+  value: 1200
+  unit: kg/h
+  mode: null
+  source: SRC-102
+  locator: 109J-4烟风道接口图 技术要求 技3
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 技3：两只燃烧器燃油量合计 1200kg/h（单只 600kg/h；轻柴油 ρ≈0.83 折 ≈723 L/h，落在 109J-3 流量计 60~800
+    L/h 量程内，自洽）
+  conflicts_with: []
+- id: CLM-950080
+  subject: BLR-02
+  predicate: oil_flow_kgph
+  value: 1200
+  unit: kg/h
+  mode: null
+  source: SRC-102
+  locator: 109J-4烟风道接口图 技术要求 技3
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 技3：两只燃烧器燃油量合计 1200kg/h（单只 600kg/h；轻柴油 ρ≈0.83 折 ≈723 L/h，落在 109J-3 流量计 60~800
+    L/h 量程内，自洽）
+  conflicts_with: []
+- id: CLM-950081
+  subject: BLR-01
+  predicate: pipe_spec
+  value: Ø426×8 烟气出口（左右各一）；一次热风出口/二次热风出口见 A~D 向接口
+  unit: ''
+  mode: null
+  source: SRC-102
+  locator: 109J-4烟风道接口图 技术要求 接口标注
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 接口尺寸取自图纸标注；法兰 Pn0.6、Dn350（左右各一）
+  conflicts_with: []
+- id: CLM-950082
+  subject: BLR-02
+  predicate: pipe_spec
+  value: Ø426×8 烟气出口（左右各一）；一次热风出口/二次热风出口见 A~D 向接口
+  unit: ''
+  mode: null
+  source: SRC-102
+  locator: 109J-4烟风道接口图 技术要求 接口标注
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 接口尺寸取自图纸标注；法兰 Pn0.6、Dn350（左右各一）
+  conflicts_with: []
+- id: CLM-950083
+  subject: BLR-01
+  predicate: note_text
+  value: 烟风道接口边界：一次冷/热风入口与出口、二次冷/热风入口与出口、烟气出口、返料风、石灰石接入口、落灰管口、火检冷却风、混合风/燃烧风；技6 要求设计院考虑锅炉本体与风道热膨胀（见
+    109J-2）
+  unit: ''
+  mode: null
+  source: SRC-102
+  locator: 109J-4烟风道接口图 技术要求 技1~技9
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-950084
+  subject: BLR-02
+  predicate: note_text
+  value: 烟风道接口边界：一次冷/热风入口与出口、二次冷/热风入口与出口、烟气出口、返料风、石灰石接入口、落灰管口、火检冷却风、混合风/燃烧风；技6 要求设计院考虑锅炉本体与风道热膨胀（见
+    109J-2）
+  unit: ''
+  mode: null
+  source: SRC-102
+  locator: 109J-4烟风道接口图 技术要求 技1~技9
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []

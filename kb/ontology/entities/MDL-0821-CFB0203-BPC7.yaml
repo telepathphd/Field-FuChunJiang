@@ -1,0 +1,17 @@
+# 由 tools/p1_entities.py 生成；手工内容放 props/note。首行改成其他文字即视为人工文件，生成器不再覆盖。
+id: MDL-0821-CFB0203-BPC7
+kind: model
+name_cn: CFB0203_BPC7
+aliases:
+- CFB0203_BPC7
+status: 未知
+note: 原点分段蒸汽；截距/斜率/拐点(a0,a1,k2等)为在线系数输入
+refs:
+  app:
+  - RTO-FCJ-LEGACY
+props:
+  original_file: Model_CFBB0203_在线自适应_原点分段.zip
+  create_time: '2026-09-20T17:09:59.283'
+  inputs: '15'
+  outputs: '3'
+  variant: 热电0821__实时优化应用工程20260918154827665_online_adapt

@@ -1,0 +1,16 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-WINDBOX
+kind: eqp
+name_cn: 风室
+aliases: []
+status: 未知
+note: 一次风进入风室后经布风板分配；风室压力是排渣控制的主要依据。
+refs:
+  system:
+  - SYS-AIR
+  part_of:
+  - EQP-FURNACE
+  downstream:
+  - EQP-DISTRIB
+props:
+  drawing: 152J-10(Q)

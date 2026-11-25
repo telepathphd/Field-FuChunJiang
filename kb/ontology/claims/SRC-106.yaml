@@ -1,0 +1,161 @@
+# 由 tools/p7_dwg_109j.py 生成（109J/81J96 图册 DWG 矢量文本直读；数值为图纸印刷值，含义推定见 note）
+source: SRC-106
+claims:
+- id: CLM-950099
+  subject: BLR-01
+  predicate: safety_valve_set_P_MPag
+  value: 11.78
+  unit: MPag
+  mode: null
+  source: SRC-106
+  locator: 109J-7汽水系统图 阀门明细/集箱规格/安全阀 安全阀整定压力
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: 图纸“整定压力 一只为 11.78MPa / 另一只为 11.45MPa”；哪只阀对应哪个值需回原图核对
+  conflicts_with: []
+- id: CLM-950100
+  subject: BLR-02
+  predicate: safety_valve_set_P_MPag
+  value: 11.78
+  unit: MPag
+  mode: null
+  source: SRC-106
+  locator: 109J-7汽水系统图 阀门明细/集箱规格/安全阀 安全阀整定压力
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: 图纸“整定压力 一只为 11.78MPa / 另一只为 11.45MPa”；哪只阀对应哪个值需回原图核对
+  conflicts_with: []
+- id: CLM-950101
+  subject: BLR-01
+  predicate: safety_valve_set_P_MPag
+  value: 11.45
+  unit: MPag
+  mode: null
+  source: SRC-106
+  locator: 109J-7汽水系统图 阀门明细/集箱规格/安全阀 安全阀整定压力
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: 同上，一对一成对入账
+  conflicts_with: []
+- id: CLM-950102
+  subject: BLR-02
+  predicate: safety_valve_set_P_MPag
+  value: 11.45
+  unit: MPag
+  mode: null
+  source: SRC-106
+  locator: 109J-7汽水系统图 阀门明细/集箱规格/安全阀 安全阀整定压力
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: 同上，一对一成对入账
+  conflicts_with: []
+- id: CLM-950103
+  subject: BLR-01
+  predicate: safety_valve_set_P_MPag
+  value: 10.58
+  unit: MPag
+  mode: null
+  source: SRC-106
+  locator: 109J-7汽水系统图 阀门明细/集箱规格/安全阀 安全阀整定压力
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: 图纸“整定压力 一只为 10.58MPa / 另一只为 10.29MPa”；对应另一只安全阀（PAT-749F）
+  conflicts_with: []
+- id: CLM-950104
+  subject: BLR-02
+  predicate: safety_valve_set_P_MPag
+  value: 10.58
+  unit: MPag
+  mode: null
+  source: SRC-106
+  locator: 109J-7汽水系统图 阀门明细/集箱规格/安全阀 安全阀整定压力
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: 图纸“整定压力 一只为 10.58MPa / 另一只为 10.29MPa”；对应另一只安全阀（PAT-749F）
+  conflicts_with: []
+- id: CLM-950105
+  subject: BLR-01
+  predicate: safety_valve_set_P_MPag
+  value: 10.29
+  unit: MPag
+  mode: null
+  source: SRC-106
+  locator: 109J-7汽水系统图 阀门明细/集箱规格/安全阀 安全阀整定压力
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: 同上
+  conflicts_with: []
+- id: CLM-950106
+  subject: BLR-02
+  predicate: safety_valve_set_P_MPag
+  value: 10.29
+  unit: MPag
+  mode: null
+  source: SRC-106
+  locator: 109J-7汽水系统图 阀门明细/集箱规格/安全阀 安全阀整定压力
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: 同上
+  conflicts_with: []
+- id: CLM-950107
+  subject: BLR-01
+  predicate: pipe_spec
+  value: Ø194×15 主给水；8-Ø76×6 省煤器出口至锅筒；3-Ø133×10 饱和蒸汽引出
+  unit: ''
+  mode: null
+  source: SRC-106
+  locator: 109J-7汽水系统图 阀门明细/集箱规格/安全阀 集箱规格
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 1#、2# 炉共用；管径取自图纸标注（3# 炉对应 3-Ø133×10，见 CLM-930013 系列）
+  conflicts_with: []
+- id: CLM-950108
+  subject: BLR-01
+  predicate: pipe_spec
+  value: Ø273 汇汽集箱；Ø219 旋风筒上/下环形集箱；Ø16×3 取样管
+  unit: ''
+  mode: null
+  source: SRC-106
+  locator: 109J-7汽水系统图 阀门明细/集箱规格/安全阀 集箱规格
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 1#、2# 炉共用
+  conflicts_with: []
+- id: CLM-950109
+  subject: BLR-01
+  predicate: valve_spec
+  value: 主蒸汽电动闸阀 Z962Y-Pw10V DN225；给水操作台电动闸阀 Z962Y-20 DN150；减温水电动调节阀 DN20/DN50/DN150；安全阀
+    PAT-7414F、PAT-749F（全量型）
+  unit: ''
+  mode: null
+  source: SRC-106
+  locator: 109J-7汽水系统图 阀门明细/集箱规格/安全阀 阀门明细表
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 阀门明细共 29 项；厂家供货范围仅以本图为限（技5），给水操纵台/喷水减温/定期排污由设计院负责
+  conflicts_with: []
+- id: CLM-950110
+  subject: BLR-01
+  predicate: note_text
+  value: 汽水流程：给水操纵台 → 省煤器（吊挂管）→ 锅筒 → 包墙（前/后/左/右，上/下集箱各一）→ 低温过热器 → 一级喷水减温器 → 高温过热器
+    → 汇汽集箱 → 主蒸汽；另有连续排污、紧急放水、再循环、加药、汽水取样（给水/炉水/饱和汽三路冷却器）、双色水位表与电接点水位表
+  unit: ''
+  mode: null
+  source: SRC-106
+  locator: 109J-7汽水系统图 阀门明细/集箱规格/安全阀
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 1#、2# 炉共用；结构关系梳理自图纸标注与技1~技5
+  conflicts_with: []

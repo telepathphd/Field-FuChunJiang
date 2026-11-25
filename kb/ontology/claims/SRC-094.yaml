@@ -1,0 +1,555 @@
+# 由 tools/p7_dwg_109j.py 生成（109J/81J96 图册 DWG 矢量文本直读；数值为图纸印刷值，含义推定见 note）
+source: SRC-094
+claims:
+- id: CLM-950023
+  subject: BLR-01
+  predicate: fan_flow_m3h
+  value: 83000
+  unit: m3/h
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 一次风机列（x≈18875）
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: 图纸文字为“风量：83000m/h”，上标 3 在 DXF 文本中缺失，单位按 m3/h 推定；同一图未标是否标态，无法与 3# 炉的 65000
+    Nm3/h（CLM-930030）直接比较
+  conflicts_with: []
+- id: CLM-950024
+  subject: BLR-02
+  predicate: fan_flow_m3h
+  value: 83000
+  unit: m3/h
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 一次风机列（x≈18875）
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: 图纸文字为“风量：83000m/h”，上标 3 在 DXF 文本中缺失，单位按 m3/h 推定；同一图未标是否标态，无法与 3# 炉的 65000
+    Nm3/h（CLM-930030）直接比较
+  conflicts_with: []
+- id: CLM-950025
+  subject: BLR-01
+  predicate: resistance_pa
+  value: 14000
+  unit: Pa
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 一次风机列
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 技2：风侧阻力指空预器进口压力，未考虑储备系数
+  conflicts_with: []
+- id: CLM-950026
+  subject: BLR-02
+  predicate: resistance_pa
+  value: 14000
+  unit: Pa
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 一次风机列
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 技2：风侧阻力指空预器进口压力，未考虑储备系数
+  conflicts_with: []
+- id: CLM-950027
+  subject: BLR-01
+  predicate: unit_count
+  value: 1
+  unit: 台
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 一次风机数量
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 技5：鼓、引风机数量具体由设计院确定
+  conflicts_with: []
+- id: CLM-950028
+  subject: BLR-02
+  predicate: unit_count
+  value: 1
+  unit: 台
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 一次风机数量
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 技5：鼓、引风机数量具体由设计院确定
+  conflicts_with: []
+- id: CLM-950029
+  subject: BLR-01
+  predicate: fan_flow_m3h
+  value: 68000
+  unit: m3/h
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 二次风机列（x≈25957）
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: 同上，单位为 m3/h 推定
+  conflicts_with: []
+- id: CLM-950030
+  subject: BLR-02
+  predicate: fan_flow_m3h
+  value: 68000
+  unit: m3/h
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 二次风机列（x≈25957）
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: 同上，单位为 m3/h 推定
+  conflicts_with: []
+- id: CLM-950031
+  subject: BLR-01
+  predicate: resistance_pa
+  value: 8000
+  unit: Pa
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 二次风机列
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 与 3# 炉二次风侧阻力 8000Pa（CLM-930033）同值
+  conflicts_with: []
+- id: CLM-950032
+  subject: BLR-02
+  predicate: resistance_pa
+  value: 8000
+  unit: Pa
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 二次风机列
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 与 3# 炉二次风侧阻力 8000Pa（CLM-930033）同值
+  conflicts_with: []
+- id: CLM-950033
+  subject: BLR-01
+  predicate: unit_count
+  value: 1
+  unit: 台
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 二次风机数量
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-950034
+  subject: BLR-02
+  predicate: unit_count
+  value: 1
+  unit: 台
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 二次风机数量
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-950035
+  subject: BLR-01
+  predicate: idf_flow_m3h
+  value: 238000
+  unit: m3/h
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 引风机列（x≈33913，图纸文字“总风量：238000m/h”）
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: 图纸把它标作“总风量”，但列位置在引风机下方，且 83000+68000=151000 m3/h≠238000；按引风机烟气体积流量理解（238000
+    m3/h @ 排烟温度 ≈ 1.59e5 Nm3/h，与 151000 m3/h 风量自洽），结论待现场/设计院确认
+  conflicts_with: []
+- id: CLM-950036
+  subject: BLR-02
+  predicate: idf_flow_m3h
+  value: 238000
+  unit: m3/h
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 引风机列（x≈33913，图纸文字“总风量：238000m/h”）
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: 图纸把它标作“总风量”，但列位置在引风机下方，且 83000+68000=151000 m3/h≠238000；按引风机烟气体积流量理解（238000
+    m3/h @ 排烟温度 ≈ 1.59e5 Nm3/h，与 151000 m3/h 风量自洽），结论待现场/设计院确认
+  conflicts_with: []
+- id: CLM-950037
+  subject: BLR-01
+  predicate: resistance_pa
+  value: 3800
+  unit: Pa
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 引风机列
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 技2：烟侧阻力指空预器出口压力；与 3# 炉引风机阻力 3800Pa（CLM-930034）同值
+  conflicts_with: []
+- id: CLM-950038
+  subject: BLR-02
+  predicate: resistance_pa
+  value: 3800
+  unit: Pa
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 引风机列
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 技2：烟侧阻力指空预器出口压力；与 3# 炉引风机阻力 3800Pa（CLM-930034）同值
+  conflicts_with: []
+- id: CLM-950039
+  subject: BLR-01
+  predicate: unit_count
+  value: 1
+  unit: 台
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 引风机数量
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-950040
+  subject: BLR-02
+  predicate: unit_count
+  value: 1
+  unit: 台
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 引风机数量
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-950041
+  subject: BLR-01
+  predicate: coal_feed_tph
+  value: 13
+  unit: t/h
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 给煤机列（x≈6912）
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 单台给煤机出力；技4：给煤量按二台工作即可满负荷考虑（2×13=26 t/h）
+  conflicts_with: []
+- id: CLM-950042
+  subject: BLR-02
+  predicate: coal_feed_tph
+  value: 13
+  unit: t/h
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 给煤机列（x≈6912）
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 单台给煤机出力；技4：给煤量按二台工作即可满负荷考虑（2×13=26 t/h）
+  conflicts_with: []
+- id: CLM-950043
+  subject: BLR-01
+  predicate: unit_count
+  value: 3
+  unit: 台
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 给煤机数量
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-950044
+  subject: BLR-02
+  predicate: unit_count
+  value: 3
+  unit: 台
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 给煤机数量
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-950045
+  subject: BLR-01
+  predicate: slag_output_tph
+  value: 4
+  unit: t/h
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 冷却及排渣列（x≈11823）
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 单台冷渣器排渣量；技4：排渣量按一台工作即可满负荷（4 t/h）
+  conflicts_with: []
+- id: CLM-950046
+  subject: BLR-02
+  predicate: slag_output_tph
+  value: 4
+  unit: t/h
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 冷却及排渣列（x≈11823）
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 单台冷渣器排渣量；技4：排渣量按一台工作即可满负荷（4 t/h）
+  conflicts_with: []
+- id: CLM-950047
+  subject: BLR-01
+  predicate: unit_count
+  value: 2
+  unit: 台
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 冷却及排渣数量
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-950048
+  subject: BLR-02
+  predicate: unit_count
+  value: 2
+  unit: 台
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 冷却及排渣数量
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-950049
+  subject: BLR-01
+  predicate: slag_cooler_type
+  value: 水冷灰渣冷却器
+  unit: ''
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 冷却及排渣列
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 3# 炉为水冷滚筒冷渣器，1#/2# 为水冷灰渣冷却器，机型不同
+  conflicts_with: []
+- id: CLM-950050
+  subject: BLR-02
+  predicate: slag_cooler_type
+  value: 水冷灰渣冷却器
+  unit: ''
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 冷却及排渣列
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 3# 炉为水冷滚筒冷渣器，1#/2# 为水冷灰渣冷却器，机型不同
+  conflicts_with: []
+- id: CLM-950051
+  subject: BLR-01
+  predicate: slag_inlet_T_C
+  value: 900
+  unit: ℃
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 注3
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 注3：锅炉本体排渣温度为 900℃，冷却后排渣 150℃
+  conflicts_with: []
+- id: CLM-950052
+  subject: BLR-02
+  predicate: slag_inlet_T_C
+  value: 900
+  unit: ℃
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 注3
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 注3：锅炉本体排渣温度为 900℃，冷却后排渣 150℃
+  conflicts_with: []
+- id: CLM-950053
+  subject: BLR-01
+  predicate: slag_outlet_T_C
+  value: 150
+  unit: ℃
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 注3
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 注3 原文；与排渣量行“150℃”相互印证
+  conflicts_with: []
+- id: CLM-950054
+  subject: BLR-02
+  predicate: slag_outlet_T_C
+  value: 150
+  unit: ℃
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 注3
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 注3 原文；与排渣量行“150℃”相互印证
+  conflicts_with: []
+- id: CLM-950055
+  subject: BLR-01
+  predicate: fan_flow_m3h
+  value: 1300
+  unit: m3/h
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 流化风机（x≈23031）
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: 图纸写“风量：1300m/h/台”，单位按 m3/h 推定；3# 炉为 600 Nm3/h（CLM-930027）
+  conflicts_with: []
+- id: CLM-950056
+  subject: BLR-02
+  predicate: fan_flow_m3h
+  value: 1300
+  unit: m3/h
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 流化风机（x≈23031）
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: 图纸写“风量：1300m/h/台”，单位按 m3/h 推定；3# 炉为 600 Nm3/h（CLM-930027）
+  conflicts_with: []
+- id: CLM-950057
+  subject: BLR-01
+  predicate: pressure_kpa
+  value: 45
+  unit: kPa
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 流化风机
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 与 3# 炉流化风机风压 45kPa（CLM-930028）同值
+  conflicts_with: []
+- id: CLM-950058
+  subject: BLR-02
+  predicate: pressure_kpa
+  value: 45
+  unit: kPa
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 流化风机
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 与 3# 炉流化风机风压 45kPa（CLM-930028）同值
+  conflicts_with: []
+- id: CLM-950059
+  subject: BLR-01
+  predicate: unit_count
+  value: 2
+  unit: 台
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 流化风机
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 图纸原文“数量：2台，1台备用”；3# 炉为 3 台（1 台备用）
+  conflicts_with: []
+- id: CLM-950060
+  subject: BLR-02
+  predicate: unit_count
+  value: 2
+  unit: 台
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注（按列 x 坐标绑定到设备） 流化风机
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 图纸原文“数量：2台，1台备用”；3# 炉为 3 台（1 台备用）
+  conflicts_with: []
+- id: CLM-950061
+  subject: BLR-01
+  predicate: excess_air_alpha
+  value: 1.2
+  unit: '1'
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 注1
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 注1：炉膛出口过剩空气系数按 1.2 考虑，且烟风量未考虑储备系数
+  conflicts_with: []
+- id: CLM-950062
+  subject: BLR-02
+  predicate: excess_air_alpha
+  value: 1.2
+  unit: '1'
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 注1
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 注1：炉膛出口过剩空气系数按 1.2 考虑，且烟风量未考虑储备系数
+  conflicts_with: []
+- id: CLM-950063
+  subject: BLR-01
+  predicate: note_text
+  value: 109J-10 燃烧系统图的一次风/二次风/引风机流量、阻力与台数为设计图纸印刷值；“总风量 238000 m3/h”位于引风机列，与 151000
+    m3/h 风量不闭合，已按引风机烟气体积流量入账并标待核
+  unit: ''
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-950064
+  subject: BLR-02
+  predicate: note_text
+  value: 109J-10 燃烧系统图的一次风/二次风/引风机流量、阻力与台数为设计图纸印刷值；“总风量 238000 m3/h”位于引风机列，与 151000
+    m3/h 风量不闭合，已按引风机烟气体积流量入账并标待核
+  unit: ''
+  mode: null
+  source: SRC-094
+  locator: 109J-10燃烧系统图 系统标注
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []

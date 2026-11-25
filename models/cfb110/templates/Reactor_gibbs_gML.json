@@ -1,0 +1,65 @@
+{
+ "model": "Reactor_gibbs_gML",
+ "ums_version": "2",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "Inlet"
+  },
+  {
+   "id": "2",
+   "port": "Outlet"
+  }
+ ],
+ "specification": [
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure",
+   "value": "ms.IP_Automatic_Fast"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Low flow protection",
+   "value": "ms.Low_flow_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Phase",
+   "value": "ms.Multiphase"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Thermal specification",
+   "value": "ms.SP_Q(1).SP_H(1).Temperature"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Report conversion?",
+   "value": "Yes"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Report vapour fraction?",
+   "value": "No_vap_fraction"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Use outlet temperature initial guess",
+   "value": "use_T_initial_Off"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.SP_Q(1).SP_H(1).T",
+   "value": "450",
+   "uom": "degree_celsius"
+  },
+  {
+   "tag": "Include",
+   "name": "ms.SP_Q(1).SP_H(1).T",
+   "value": "true"
+  }
+ ],
+ "example_unit": "Gibbs_reactor",
+ "example_file": "gML Reaction/Methanation Gibbs reactor - gPROMS Properties.gPJ-PB"
+}

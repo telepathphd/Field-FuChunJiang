@@ -1,0 +1,16 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-PAF
+kind: eqp
+name_cn: 一次风机
+aliases: []
+status: 未知
+note: 承担约 50% 总风量；供一次风、送煤风、播煤风、密封风。
+refs:
+  system:
+  - SYS-AIR
+  boiler:
+  - BLR-03
+  downstream:
+  - EQP-APH-PA
+props:
+  drawing: 152J-6(Q)

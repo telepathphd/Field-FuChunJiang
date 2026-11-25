@@ -1,0 +1,17 @@
+# 由 tools/p1_entities.py 生成；手工内容放 props/note。首行改成其他文字即视为人工文件，生成器不再覆盖。
+id: MDL-0123CFBP-CFB0123-1
+kind: model
+name_cn: CFB0123_1
+aliases:
+- CFB0123_1
+status: 未知
+note: ''
+refs:
+  app:
+  - RTO-0123CFBP
+props:
+  original_file: Model_CFBB010203_20260919.zip
+  create_time: '2026-09-19T16:34:36.928'
+  inputs: '6'
+  outputs: '3'
+  variant: 0123CFBP__实时优化应用工程20260920100611429_comm

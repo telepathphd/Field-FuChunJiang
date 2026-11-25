@@ -1,0 +1,187 @@
+# 由 tools/p15_equipment_agreements.py 生成（1#/2# 冷渣机与床下点火技术协议；含 SRC-065/066 来源订正）
+source: SRC-063
+claims:
+- id: CLM-980001
+  subject: BLR-01
+  predicate: equipment_model
+  value: DSL-13（江苏皓宇合金机械，2014-08-07）
+  unit: ''
+  mode: null
+  source: SRC-063
+  locator: §2 技术参数 型号/供方
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-980002
+  subject: BLR-01
+  predicate: capacity_tph
+  value: 6
+  unit: t/h
+  mode: null
+  source: SRC-063
+  locator: §2 技术参数 额定出力 0~6 t/h
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 额定出力为区间上限 0~6 t/h；与 109J-10 图纸的“排渣量 4 t/h/台（150%）”相容（6>4）
+  conflicts_with: []
+- id: CLM-980003
+  subject: BLR-01
+  predicate: unit_count
+  value: 4
+  unit: 台
+  mode: null
+  source: SRC-063
+  locator: §2 技术参数 数量 4 台
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 4 台/两台炉 = 每炉 2 台，与 109J-10 图纸“冷却及排渣 数量：2台”一致
+  conflicts_with: []
+- id: CLM-980004
+  subject: BLR-01
+  predicate: outlet_T_C
+  value: 80
+  unit: ℃
+  mode: null
+  source: SRC-063
+  locator: §2 技术参数 出料温度 ≤80℃
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: 设备保证的出料温度 ≤80℃；与 109J-10 图纸“冷却后排渣 150℃”并存——图纸 150℃ 是设计排渣温度（进冷渣器后允许值），协议 80℃
+    是设备能力，两者不是同一口径
+  conflicts_with: []
+- id: CLM-980005
+  subject: BLR-01
+  predicate: cooling_water_ratio
+  value: 4~4.5 吨水/吨渣
+  unit: ''
+  mode: null
+  source: SRC-063
+  locator: §2 技术参数 冷却水流量
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 冷却水为除盐水，进水 0.3~1.2MPa、≤40℃，出水 ≤85℃
+  conflicts_with: []
+- id: CLM-980006
+  subject: BLR-01
+  predicate: motor_kw
+  value: 4
+  unit: kW
+  mode: null
+  source: SRC-063
+  locator: §2 技术参数 电机功率 4KW / 变频器 4KW
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 筒体 φ1300 mm，转速 0~3 r/min，减速机 BWY2715-121（速比 121）
+  conflicts_with: []
+- id: CLM-980007
+  subject: BLR-01
+  predicate: tube_diameter_mm
+  value: 1300
+  unit: mm
+  mode: null
+  source: SRC-063
+  locator: §2 技术参数 筒体直径 φ1300
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 另：进出口中心距 4480 mm、进料口高度 1800 mm、进料粒度 0~30 mm
+  conflicts_with: []
+- id: CLM-980008
+  subject: BLR-02
+  predicate: equipment_model
+  value: DSL-13（江苏皓宇合金机械，2014-08-07）
+  unit: ''
+  mode: null
+  source: SRC-063
+  locator: §2 技术参数 型号/供方
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-980009
+  subject: BLR-02
+  predicate: capacity_tph
+  value: 6
+  unit: t/h
+  mode: null
+  source: SRC-063
+  locator: §2 技术参数 额定出力 0~6 t/h
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 额定出力为区间上限 0~6 t/h；与 109J-10 图纸的“排渣量 4 t/h/台（150%）”相容（6>4）
+  conflicts_with: []
+- id: CLM-980010
+  subject: BLR-02
+  predicate: unit_count
+  value: 4
+  unit: 台
+  mode: null
+  source: SRC-063
+  locator: §2 技术参数 数量 4 台
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 4 台/两台炉 = 每炉 2 台，与 109J-10 图纸“冷却及排渣 数量：2台”一致
+  conflicts_with: []
+- id: CLM-980011
+  subject: BLR-02
+  predicate: outlet_T_C
+  value: 80
+  unit: ℃
+  mode: null
+  source: SRC-063
+  locator: §2 技术参数 出料温度 ≤80℃
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: 设备保证的出料温度 ≤80℃；与 109J-10 图纸“冷却后排渣 150℃”并存——图纸 150℃ 是设计排渣温度（进冷渣器后允许值），协议 80℃
+    是设备能力，两者不是同一口径
+  conflicts_with: []
+- id: CLM-980012
+  subject: BLR-02
+  predicate: cooling_water_ratio
+  value: 4~4.5 吨水/吨渣
+  unit: ''
+  mode: null
+  source: SRC-063
+  locator: §2 技术参数 冷却水流量
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 冷却水为除盐水，进水 0.3~1.2MPa、≤40℃，出水 ≤85℃
+  conflicts_with: []
+- id: CLM-980013
+  subject: BLR-02
+  predicate: motor_kw
+  value: 4
+  unit: kW
+  mode: null
+  source: SRC-063
+  locator: §2 技术参数 电机功率 4KW / 变频器 4KW
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 筒体 φ1300 mm，转速 0~3 r/min，减速机 BWY2715-121（速比 121）
+  conflicts_with: []
+- id: CLM-980014
+  subject: BLR-02
+  predicate: tube_diameter_mm
+  value: 1300
+  unit: mm
+  mode: null
+  source: SRC-063
+  locator: §2 技术参数 筒体直径 φ1300
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 另：进出口中心距 4480 mm、进料口高度 1800 mm、进料粒度 0~30 mm
+  conflicts_with: []

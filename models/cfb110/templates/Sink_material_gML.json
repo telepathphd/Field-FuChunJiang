@@ -1,0 +1,71 @@
+{
+ "model": "Sink_material_gML",
+ "ums_version": "5",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "inlet"
+  }
+ ],
+ "specification": [
+  {
+   "tag": "ConfigurationMode",
+   "name": "External reset",
+   "value": "External_reset_Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure",
+   "value": "IP_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure type",
+   "value": "IP_Automatic_Fast"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Mass accumulation",
+   "value": "Mass_accumulation_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Mode",
+   "value": "Pressure-driven (flow-driven initialisation)"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Pressure or flow specified",
+   "value": "Pressure_specified"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "NOT Flow-driven"
+  },
+  {
+   "tag": "Value",
+   "name": "P",
+   "value": "5",
+   "uom": "bar"
+  },
+  {
+   "tag": "Value",
+   "name": "SP.flow_scale",
+   "value": "1e-5",
+   "uom": "gram_per_second"
+  },
+  {
+   "tag": "Include",
+   "name": "P",
+   "value": "true"
+  },
+  {
+   "tag": "Include",
+   "name": "SP.flow_scale",
+   "value": "true"
+  }
+ ],
+ "example_unit": "Anode_sink",
+ "example_file": "AML-ECR/Electrolyser system optimisation.gPJ-PB"
+}

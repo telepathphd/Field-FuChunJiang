@@ -1,0 +1,13 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: SYS-COMBUST
+kind: system
+name_cn: 燃烧系统
+aliases: []
+status: 未知
+note: 煤→煤仓→给煤机×3→炉膛；物料经旋风分离器与返料器循环；烟气经尾部烟道→除尘器→引风机→烟囱
+refs:
+  boiler:
+  - BLR-03
+props:
+  drawing: 152J-10(Q)
+  source: 系统图转写

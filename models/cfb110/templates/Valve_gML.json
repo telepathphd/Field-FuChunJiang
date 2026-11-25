@@ -1,0 +1,252 @@
+{
+ "model": "Valve_gML",
+ "ums_version": "29",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "inlet"
+  },
+  {
+   "id": "2",
+   "port": "outlet"
+  }
+ ],
+ "specification": [
+  {
+   "tag": "ConfigurationMode",
+   "name": "Calculation mode",
+   "value": "Design"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Check valve",
+   "value": "check_valve_no"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Flash information",
+   "value": "Report_Flash_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Flow relation",
+   "value": "ANSI/ISA"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Inherent characteristic",
+   "value": "SIZE(1).CHAR.Linear"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Multiphase fluid in valve",
+   "value": "Warn_multiphase_off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Outlet specification",
+   "value": "SP_PH.Pressure"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Phase",
+   "value": "Multiphase"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Phase-sizing",
+   "value": "SIZE(1).Vapour"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Rated critical pressure ratio (Xt) specification",
+   "value": "Xt_specified_here"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Sizing variable",
+   "value": "Valve_coefficient_sizing_option"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Stem position",
+   "value": "Stem_position_specified"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Use_fittings_vapour",
+   "value": "Fittings_on"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Dynamics_Valve",
+   "value": "Dynamics_Off",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Flow-driven Performance Choke mode",
+   "value": "Flow-driven Performance: No choking",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Liquid flashing",
+   "value": "Warn_liquid_flashing_off",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Liquid_check_for_choking",
+   "value": "Liquid_choking_On",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Liquid_critical_pressure",
+   "value": "Critical_pressure_specified",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Use_fittings_liquid",
+   "value": "Fittings_off",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Valve parameter to adjust to meet initial guess",
+   "value": "Adjust_Cv_for_initial_guess",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Valve recovery factor (FL) specification",
+   "value": "FL_specified_here",
+   "active": "false"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "Inherent characteristic ModeSet enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "NOT Performance"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "Outlet specification ModeSet enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "Outlet specifications on Main Tab"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "SIZE(1).valve_sizing_On"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "Stem position ModeSet enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "use_fittings_vapour_modeset_enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "Vapour AND ANSI/ISA"
+  },
+  {
+   "tag": "Value",
+   "name": "flow_scale",
+   "value": "10.0",
+   "default": "true",
+   "uom": "kilogram_per_second"
+  },
+  {
+   "tag": "Value",
+   "name": "SIZE(1).PDM_liquid_ISA(1).CALC_Fp(1).d",
+   "value": "76",
+   "default": "true",
+   "uom": "millimetre"
+  },
+  {
+   "tag": "Value",
+   "name": "SIZE(1).PDM_liquid_ISA(1).CALC_Fp(1).D_1",
+   "value": "203",
+   "default": "true",
+   "uom": "millimetre"
+  },
+  {
+   "tag": "Value",
+   "name": "SIZE(1).PDM_liquid_ISA(1).CALC_Fp(1).D_2",
+   "value": "203",
+   "default": "true",
+   "uom": "millimetre"
+  },
+  {
+   "tag": "Value",
+   "name": "SIZE(1).PDM_liquid_ISA(1).F_L",
+   "value": "0.8"
+  },
+  {
+   "tag": "Value",
+   "name": "SIZE(1).PDM_liquid_ISA(1).LIQ_CHK(1).Pc",
+   "value": "616.3",
+   "uom": "psi"
+  },
+  {
+   "tag": "Value",
+   "name": "SIZE(1).PDM_vapour_ISA(1).CALC_Fp(1).d",
+   "value": "4",
+   "uom": "inch"
+  },
+  {
+   "tag": "Value",
+   "name": "SIZE(1).PDM_vapour_ISA(1).CALC_Fp(1).D_1",
+   "value": "6",
+   "uom": "inch"
+  },
+  {
+   "tag": "Value",
+   "name": "SIZE(1).PDM_vapour_ISA(1).CALC_Fp(1).D_2",
+   "value": "6",
+   "uom": "inch"
+  },
+  {
+   "tag": "Value",
+   "name": "SIZE(1).PDM_vapour_ISA(1).P_ratio_crit_source",
+   "value": "0.688"
+  },
+  {
+   "tag": "Value",
+   "name": "SPEC.leakage_fraction_spec",
+   "value": "0",
+   "default": "true",
+   "uom": "fraction"
+  },
+  {
+   "tag": "Value",
+   "name": "SPEC.P_spec",
+   "value": "250",
+   "uom": "psi_gauge"
+  },
+  {
+   "tag": "Value",
+   "name": "SPEC.PD_spec",
+   "value": "0.1",
+   "default": "true",
+   "uom": "kilopascal"
+  },
+  {
+   "tag": "Value",
+   "name": "SPEC.stem_position_spec",
+   "value": "1",
+   "uom": "fraction"
+  }
+ ],
+ "example_unit": "Valve_gML002",
+ "example_file": "gML Flow Transportation/gML Flow transportation examples - gPROMS Properties.gPJ-PB"
+}

@@ -1,0 +1,32 @@
+# 由 tools/p10_denox.py 生成（脱硝工艺图纸 DWG 矢量文本 + 设备清单.xls；1#/2# SNCR，2014 浙江浩普设计）
+source: SRC-122
+claims:
+- id: CLM-960001
+  subject: SYS-DENOX
+  predicate: note_text
+  value: 1#、2# 炉脱硝为 SNCR（炉内喷氨水），工程名“2×110t/h锅炉SNCR脱硝工程”，浙江浩普环保工程有限公司 2014.12 施工图（设计
+    董林龙 / 校核 郑政明 / 审核 林炜），图号 TX14002S-J0100~J0112，共 17 张（含设计说明、设备清单、综合材料表、图例说明、工艺流程图、公用系统平面/立面、分离器开孔图、喷枪安装图、泵安装图、氨区管路、外管网、1#-2#
+    炉区管路、氨区喷淋管路、支吊架、管段表）
+  unit: ''
+  mode: null
+  source: SRC-122
+  locator: 图纸目录 TX14002S-J0100 图纸清单
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 册内只给了 14 张 DWG + 1 份设备清单 xls，设计说明（.doc）与公用系统平面/立面布置图未随本包（见 docs/plan/01 §8）
+  conflicts_with: []
+- id: CLM-960002
+  subject: SYS-DENOX
+  predicate: note_text
+  value: 本包只覆盖 1#、2# 炉区（图名“1#-2# 炉区管路布置图”）；3# 炉脱硝不在其中（3# 有 SCR，见 SRC-087）。因此“SCR 反应器布置位置”这一待确认问题的适用范围是
+    3# 炉，1#/2# 无 SCR 反应器
+  unit: ''
+  mode: null
+  source: SRC-122
+  locator: 图纸目录 图名 + 设备清单 项目名
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 对 docs/plan/05 Q11 的收窄：把 SCR 问题限定到 3# 炉
+  conflicts_with: []

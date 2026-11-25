@@ -1,0 +1,280 @@
+{
+ "model": "Heat_exchanger_gML",
+ "ums_version": "11",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "inlet_cold"
+  },
+  {
+   "id": "2",
+   "port": "inlet_hot"
+  },
+  {
+   "id": "3",
+   "port": "outlet_cold"
+  },
+  {
+   "id": "4",
+   "port": "outlet_hot"
+  }
+ ],
+ "specification": [
+  {
+   "tag": "ConfigurationMode",
+   "name": "Calculation mode",
+   "value": "Performance"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Cost calculations",
+   "value": "Cost_Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.Discretisation intervals",
+   "value": "HX.Equal area"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.Flow configuration",
+   "value": "HX.Co-current"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.Heat exchanger type",
+   "value": "HX.Single pass"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.Heat transfer coefficient",
+   "value": "HX.HTC_specified"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.Hot stream thermal specification",
+   "value": "HX.SP_H_h.Temperature"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.Pressure drop cold",
+   "value": "HX.Pressure drop on cold"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.Pressure drop correlation cold",
+   "value": "HX.Linear mass flow coefficient cold"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.Pressure drop correlation hot",
+   "value": "HX.Linear mass flow coefficient hot"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.Pressure drop hot",
+   "value": "HX.Pressure drop on hot"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.SP_H_c.Phase",
+   "value": "HX.SP_H_c.Multiphase"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.SP_H_h.Phase",
+   "value": "HX.SP_H_h.Multiphase"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.Specifications",
+   "value": "HX.Heat_exchanger_component_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.Thermal method",
+   "value": "HX.Design LMTD"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.Thermal specification",
+   "value": "HX.Hot stream specification"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure",
+   "value": "IP_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure type",
+   "value": "IP_Automatic_Fast"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Mode",
+   "value": "Flow-driven"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.Cold side boiling point range",
+   "value": "HX.Wide_cold",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.Condensation or evaporation in heat exchanger",
+   "value": "HX.No_condensation_evaporation",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.Design options",
+   "value": "HX.Specify A and extra outlet specification",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.Flow configuration multipass",
+   "value": "HX.1-2",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.Hot side boiling point range",
+   "value": "HX.Wide_hot",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.Maximal heat exchange limit calculation",
+   "value": "HX.Enthalpy_based",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.NTU method design variable I",
+   "value": "HX.U",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.NTU method design variable II",
+   "value": "HX.A",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.Pressure specification cold",
+   "value": "HX.Pressure drop cold",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HX.Pressure specification hot",
+   "value": "HX.Pressure drop hot",
+   "active": "false"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "HX.Design OR Performance"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "HX.Flow configuration basic"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "HX.Flow-driven"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "HX.Heat transfer coefficient Mode enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "HX.Initial guess for LMTD active"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "HX.IP for LMTD without FD PD transition"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "HX.IP_On"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "HX.Linear mass flow coefficient cold Performance"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "HX.Linear mass flow coefficient hot Performance"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "HX.Mass_and_energy_balances_only OR Performance"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "HX.Performance"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "HX.Pressure drop on cold AND Design OR Performance"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "HX.Pressure drop on hot AND Design OR Performance"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "HX.Thermal specification active"
+  },
+  {
+   "tag": "Value",
+   "name": "HX.A_spec",
+   "value": "50",
+   "uom": "square_metre"
+  },
+  {
+   "tag": "Value",
+   "name": "HX.PD_c_spec",
+   "value": "0.001",
+   "uom": "bar"
+  },
+  {
+   "tag": "Value",
+   "name": "HX.PD_h_spec",
+   "value": "0.001",
+   "uom": "bar"
+  },
+  {
+   "tag": "Value",
+   "name": "HX.PDM_c(1).PD_SIMPLE(1).Cv",
+   "value": "0.200000",
+   "uom": "linear_mass_flow_coefficient"
+  },
+  {
+   "tag": "Value",
+   "name": "HX.PDM_h(1).PD_SIMPLE(1).Cv",
+   "value": "0.100000",
+   "uom": "linear_mass_flow_coefficient"
+  },
+  {
+   "tag": "Value",
+   "name": "HX.T_h_spec",
+   "value": "300",
+   "uom": "kelvin"
+  },
+  {
+   "tag": "Value",
+   "name": "HX.U_spec",
+   "value": "767.700",
+   "uom": "watt_per_square_metre_kelvin"
+  }
+ ],
+ "example_unit": "Heat_exchanger_03a",
+ "example_file": "gML Heat Exchange/gML Heat Exchange examples.gPJ-PB"
+}

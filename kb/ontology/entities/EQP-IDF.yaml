@@ -1,0 +1,16 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-IDF
+kind: eqp
+name_cn: 引风机
+aliases: []
+status: 未知
+note: 尾部烟气经除尘器后由引风机送烟囱。
+refs:
+  system:
+  - SYS-COMBUST
+  boiler:
+  - BLR-03
+  downstream:
+  - EQP-STACK
+props:
+  drawing: 152J-10(Q)

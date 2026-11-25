@@ -1,0 +1,17 @@
+# 由 tools/p7_dwg_109j.py 生成（109J/81J96 图册 DWG 矢量文本直读；数值为图纸印刷值，含义推定见 note）
+source: SRC-096
+claims:
+- id: CLM-950153
+  subject: BLR-01
+  predicate: note_text
+  value: 109J-1 基础负荷图：钢架柱 K1~K4（左 L1/右 R1）柱底基本荷载（轴力 N 最大 4828kN 于 K2）、风作用与地震作用；按 7
+    度地震、半露天布置统计；荷载为标准值未乘分项系数；柱底板标高 -500mm
+  unit: ''
+  mode: null
+  source: SRC-096
+  locator: 109J-1基础负荷图 技术要求/基本荷载表
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 非工艺量，仅用于钢架/基础校核；1#、2# 炉共用
+  conflicts_with: []

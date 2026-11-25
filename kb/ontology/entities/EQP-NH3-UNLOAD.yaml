@@ -1,0 +1,14 @@
+# 由 tools/p1_dcs_screens.py 生成（DCS 画面转写入库）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-NH3-UNLOAD
+kind: eqp
+name_cn: 氨水卸载泵（1#/2#）
+aliases: []
+status: 未知
+note: 并联，把槽车氨水卸入储罐。
+refs:
+  system:
+  - SYS-DENOX
+  downstream:
+  - EQP-NH3-TANK
+props:
+  source: DCS 画面转写

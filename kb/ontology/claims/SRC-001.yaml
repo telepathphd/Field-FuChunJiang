@@ -1,0 +1,121 @@
+# 人工断言：锅炉本体与说明书（来源 SRC-001 = 模型开发清单收集2.zip 内的工程文档）
+# 2026-11-25：说明书类文档已另存 docx（SRC-063~073），以下待数字化条目改为 弃用。
+source: SRC-001
+claims:
+- id: CLM-900001
+  subject: BLR-01
+  predicate: equipment_status
+  value: 运行
+  unit: ''
+  mode: null
+  source: SRC-001
+  locator: 模型开发清单收集/智慧电厂收集资料/1#、2#炉/锅炉说明书.doc + RTO 0102/0203 应用在运
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 1#、2# 炉同一份说明书；RTO 应用与历史数据覆盖 1#/2# 炉运行时段
+  conflicts_with: []
+- id: CLM-900002
+  subject: BLR-01
+  predicate: fuel
+  value: 煤（循环流化床，称重给煤机给煤）
+  unit: ''
+  mode: null
+  source: SRC-001
+  locator: 模型开发清单收集/模型开发收资清单(2).xls#3.5 给煤机说明书
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 收资清单 3.5 要求称重给煤机资料，1#、2# 炉对应溧阳昆仑给煤机技术协议
+  conflicts_with: []
+- id: CLM-900003
+  subject: BLR-01
+  predicate: note_text
+  value: 说明书待数字化（109J 系列图纸；锅炉/汽水/燃烧/配风系统图齐备）
+  unit: ''
+  mode: null
+  source: SRC-001
+  locator: 模型开发清单收集/智慧电厂收集资料/1#、2#炉/
+  confidence: B
+  status: 弃用
+  extracted_by: 人工
+  note: 2026-11-25 现场另存 docx（SRC-067）后已数字化，本条被 CLM-910069 起的铭牌断言取代
+  conflicts_with: []
+- id: CLM-900004
+  subject: BLR-02
+  predicate: equipment_status
+  value: 运行
+  unit: ''
+  mode: null
+  source: SRC-001
+  locator: 模型开发清单收集/智慧电厂收集资料/1#、2#炉/锅炉说明书.doc + RTO 0203 应用在运
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 2# 炉是 B2 RTO L 数据与 0203CFBP 应用的主要对象
+  conflicts_with: []
+- id: CLM-900005
+  subject: BLR-02
+  predicate: fuel
+  value: 煤（循环流化床，称重给煤机给煤）
+  unit: ''
+  mode: null
+  source: SRC-001
+  locator: 模型开发清单收集/模型开发收资清单(2).xls#3.5 给煤机说明书
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-900006
+  subject: BLR-02
+  predicate: note_text
+  value: 说明书待数字化（109J 系列图纸）
+  unit: ''
+  mode: null
+  source: SRC-001
+  locator: 模型开发清单收集/智慧电厂收集资料/1#、2#炉/
+  confidence: B
+  status: 弃用
+  extracted_by: 人工
+  note: 2026-11-25 现场另存 docx（SRC-067）后已数字化，本条被 CLM-910069 起的铭牌断言取代
+  conflicts_with: []
+- id: CLM-900007
+  subject: BLR-03
+  predicate: equipment_status
+  value: 运行
+  unit: ''
+  mode: null
+  source: SRC-001
+  locator: 模型开发清单收集/智慧电厂收集资料/3#炉/152J-SM1(Q)锅炉说明书.doc
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 3# 炉型号 152J 系列；B3 RTO L 数据覆盖 2026-08-26~09-16
+  conflicts_with: []
+- id: CLM-900008
+  subject: BLR-03
+  predicate: fuel
+  value: 煤（循环流化床，称重给煤机给煤）
+  unit: ''
+  mode: null
+  source: SRC-001
+  locator: 模型开发清单收集/模型开发收资清单(2).xls#3.5 给煤机说明书
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 3# 炉对应耐压称重给煤机技术协议
+  conflicts_with: []
+- id: CLM-900009
+  subject: BLR-03
+  predicate: note_text
+  value: 说明书待数字化（152J-SM1 锅炉说明书、152J-7 汽水系统图、152J-10 燃烧系统图、4.3 配风系统图）
+  unit: ''
+  mode: null
+  source: SRC-001
+  locator: 模型开发清单收集/智慧电厂收集资料/3#炉/
+  confidence: B
+  status: 弃用
+  extracted_by: 人工
+  note: 2026-11-25 现场另存 docx（SRC-070）后已数字化，本条被 CLM-910069 起的铭牌断言取代
+  conflicts_with: []

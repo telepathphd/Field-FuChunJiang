@@ -1,0 +1,185 @@
+# 由 tools/p7_dwg_109j.py 生成（109J/81J96 图册 DWG 矢量文本直读；数值为图纸印刷值，含义推定见 note）
+source: SRC-100
+claims:
+- id: CLM-950085
+  subject: BLR-01
+  predicate: ignition_air_flow_m3h
+  value: 12000
+  unit: m3/h
+  mode: null
+  source: SRC-100
+  locator: 109J-3点火系统测点布置图 测量仪表清单 V31/V32 燃烧风
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 图纸“12000 m/h, 10KPa(表), 20℃”；上标 3 缺失，按 m3/h 推定
+  conflicts_with: []
+- id: CLM-950086
+  subject: BLR-02
+  predicate: ignition_air_flow_m3h
+  value: 12000
+  unit: m3/h
+  mode: null
+  source: SRC-100
+  locator: 109J-3点火系统测点布置图 测量仪表清单 V31/V32 燃烧风
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 图纸“12000 m/h, 10KPa(表), 20℃”；上标 3 缺失，按 m3/h 推定
+  conflicts_with: []
+- id: CLM-950087
+  subject: BLR-01
+  predicate: ignition_air_flow_m3h
+  value: 7500
+  unit: m3/h
+  mode: null
+  source: SRC-100
+  locator: 109J-3点火系统测点布置图 测量仪表清单 V41/V42 进风
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 图纸“7500 m/h, 10KPa(表), 20℃”
+  conflicts_with: []
+- id: CLM-950088
+  subject: BLR-02
+  predicate: ignition_air_flow_m3h
+  value: 7500
+  unit: m3/h
+  mode: null
+  source: SRC-100
+  locator: 109J-3点火系统测点布置图 测量仪表清单 V41/V42 进风
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 图纸“7500 m/h, 10KPa(表), 20℃”
+  conflicts_with: []
+- id: CLM-950089
+  subject: BLR-01
+  predicate: ignition_air_flow_m3h
+  value: 45000
+  unit: m3/h
+  mode: null
+  source: SRC-100
+  locator: 109J-3点火系统测点布置图 测量仪表清单 V51/V52 混合风
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 图纸“45000 m/h, 14KPa(表), 180℃”；180℃ 说明是热风混合
+  conflicts_with: []
+- id: CLM-950090
+  subject: BLR-02
+  predicate: ignition_air_flow_m3h
+  value: 45000
+  unit: m3/h
+  mode: null
+  source: SRC-100
+  locator: 109J-3点火系统测点布置图 测量仪表清单 V51/V52 混合风
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 图纸“45000 m/h, 14KPa(表), 180℃”；180℃ 说明是热风混合
+  conflicts_with: []
+- id: CLM-950091
+  subject: BLR-01
+  predicate: oil_flow_Lph
+  value: 60~800
+  unit: L/h
+  mode: null
+  source: SRC-100
+  locator: 109J-3点火系统测点布置图 测量仪表清单 Q01/Q02 转子或浮子流量计
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 单只流量计范围，介质轻柴油；技7：Q01、Q02 流量计必须装设
+  conflicts_with: []
+- id: CLM-950092
+  subject: BLR-02
+  predicate: oil_flow_Lph
+  value: 60~800
+  unit: L/h
+  mode: null
+  source: SRC-100
+  locator: 109J-3点火系统测点布置图 测量仪表清单 Q01/Q02 转子或浮子流量计
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 单只流量计范围，介质轻柴油；技7：Q01、Q02 流量计必须装设
+  conflicts_with: []
+- id: CLM-950093
+  subject: BLR-01
+  predicate: alarm_T_C
+  value: 850
+  unit: ℃
+  mode: null
+  source: SRC-100
+  locator: 109J-3点火系统测点布置图 注5
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 注5：温度超 850℃ 需报警（点火燃烧器温度）
+  conflicts_with: []
+- id: CLM-950094
+  subject: BLR-02
+  predicate: alarm_T_C
+  value: 850
+  unit: ℃
+  mode: null
+  source: SRC-100
+  locator: 109J-3点火系统测点布置图 注5
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 注5：温度超 850℃ 需报警（点火燃烧器温度）
+  conflicts_with: []
+- id: CLM-950095
+  subject: BLR-01
+  predicate: valve_spec
+  value: 油进口 M22×1.5；截止阀 Pn4/Dn15；闸阀 Pn1.0；蝶阀 Pn0.6
+  unit: ''
+  mode: null
+  source: SRC-100
+  locator: 109J-3点火系统测点布置图 测量仪表清单
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 注3 油进口接口 M22×1.5；V11/V12/V21/V22 需接一次冷风，其余接一次热风（注6）
+  conflicts_with: []
+- id: CLM-950096
+  subject: BLR-02
+  predicate: valve_spec
+  value: 油进口 M22×1.5；截止阀 Pn4/Dn15；闸阀 Pn1.0；蝶阀 Pn0.6
+  unit: ''
+  mode: null
+  source: SRC-100
+  locator: 109J-3点火系统测点布置图 测量仪表清单
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 注3 油进口接口 M22×1.5；V11/V12/V21/V22 需接一次冷风，其余接一次热风（注6）
+  conflicts_with: []
+- id: CLM-950097
+  subject: BLR-01
+  predicate: thermocouple_count
+  value: 4
+  unit: 个
+  mode: null
+  source: SRC-100
+  locator: 109J-3点火系统测点布置图 测量仪表清单 T11/T12/T21/T22
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: EU(K) 热电偶：T11/T12 900℃ 各 2 只，T21/T22 1000℃ 各 2 只；注2：T11/T12 就地显示，T21/T22 接控制柜
+  conflicts_with: []
+- id: CLM-950098
+  subject: BLR-02
+  predicate: thermocouple_count
+  value: 4
+  unit: 个
+  mode: null
+  source: SRC-100
+  locator: 109J-3点火系统测点布置图 测量仪表清单 T11/T12/T21/T22
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: EU(K) 热电偶：T11/T12 900℃ 各 2 只，T21/T22 1000℃ 各 2 只；注2：T11/T12 就地显示，T21/T22 接控制柜
+  conflicts_with: []

@@ -1,0 +1,18 @@
+# 由 tools/p15_equipment_agreements.py 生成（1#/2# 冷渣机与床下点火技术协议；含 SRC-065/066 来源订正）
+source: SRC-065
+claims:
+- id: CLM-980030
+  subject: PLT-FCJ
+  predicate: note_text
+  value: 对照结果：109J-10 图册（富春江 1#/2#，110 t/h）一次风 83000 m³/h / 14000 Pa、二次风 68000 / 8000、引风机
+    238000 m³/h / 3800 Pa、流化风机 1300 m³/h / 45 kPa，风机台数各 1 台（引风机亦 1 台）；与 SRC-066 的昆仑
+    3×150t/h 选型在风量、台数、电机功率上均不同。唯一可用的是“返料风机/流化风机风压 45 kPa”这一通用参数，以及 109J-10 的“阻力未含储备系数”口径说明
+  unit: ''
+  mode: null
+  source: SRC-065
+  locator: 给煤机 §附件1 设备规范（NJG-30，6 台，2~20t/h）
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 异厂模板只在“口径/规则”层面可借用，参数不可借用
+  conflicts_with: []

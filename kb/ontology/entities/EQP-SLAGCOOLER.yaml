@@ -1,0 +1,16 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-SLAGCOOLER
+kind: eqp
+name_cn: 水冷滚筒冷渣器
+aliases: []
+status: 未知
+note: 底渣 900 ℃ 进入，冷却到 150 ℃ 排出。
+refs:
+  system:
+  - SYS-COMBUST
+  boiler:
+  - BLR-03
+  upstream:
+  - EQP-FURNACE
+props:
+  drawing: 152J-10(Q)

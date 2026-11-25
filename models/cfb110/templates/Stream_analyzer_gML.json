@@ -1,0 +1,104 @@
+{
+ "model": "Stream_analyzer_gML",
+ "ums_version": "2",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "inlet"
+  },
+  {
+   "id": "2",
+   "port": "outlet"
+  }
+ ],
+ "specification": [
+  {
+   "tag": "ConfigurationMode",
+   "name": "Bubbletemperature information",
+   "value": "Bubbletemperature_off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Density information",
+   "value": "Density_off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Density information phase",
+   "value": "Density_phase_Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Dewtemperature information",
+   "value": "Dewtemperature_off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Enthalpy",
+   "value": "Enthalpy_Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Entropy information",
+   "value": "Entropy_off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Entropy information phase",
+   "value": "Entropy_phase_Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Flash information",
+   "value": "Flash_off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Molality",
+   "value": "Molality_Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Phase",
+   "value": "Vapour"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Relative saturation",
+   "value": "Relative_saturation_Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Specific heat capacity",
+   "value": "Specific_heat_capacity_Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Thermal conductivity",
+   "value": "Thermal_conductivity_Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Vapour fraction information",
+   "value": "Vapour_fraction_off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Vapour quality information",
+   "value": "Vapour_quality_off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Viscosity",
+   "value": "Viscosity_Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Volumetric flowrate",
+   "value": "Volumetric_flowrate_off"
+  }
+ ],
+ "example_unit": "Stream_analyzer_11",
+ "example_file": "Application areas/Natural gas/BOG reliquefaction.gPJ-PB"
+}

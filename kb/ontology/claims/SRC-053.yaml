@@ -1,0 +1,176 @@
+# 由 tools/p1_claims.py 生成；改断言请改生成逻辑或在该文件手改后重跑校验。
+source: SRC-053
+claims:
+- subject: MDL-0102BC-CFBPC-0102
+  predicate: input_count
+  value: 5
+  unit: 个
+  mode: null
+  source: SRC-053
+  locator: off_model_basic_info.csv
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: ''
+  conflicts_with: []
+  id: CLM-000208
+- subject: MDL-0102BC-CFBPC-0102
+  predicate: model_form
+  value: ONNX 神经网络代理模型（ROM）
+  unit: ''
+  mode: null
+  source: SRC-053
+  locator: model/*.onnx
+  confidence: C
+  status: 采用
+  extracted_by: 脚本
+  note: 导出目录 model/ 下为 ONNX 文件；配置只记路径，不记权重
+  conflicts_with: []
+  id: CLM-000209
+- subject: MDL-0102BC-CFBPC-0102
+  predicate: output_count
+  value: 2
+  unit: 个
+  mode: null
+  source: SRC-053
+  locator: off_model_basic_info.csv
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: ''
+  conflicts_with: []
+  id: CLM-000210
+- subject: RTO-0102BC
+  predicate: family
+  value: 控制器(BC)
+  unit: ''
+  mode: null
+  source: SRC-053
+  locator: off_object_basic_info.csv
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 应用工程族别，按工程名后缀判定；命名含义待确认（docs/plan/05 Q1）
+  conflicts_with: []
+  id: CLM-000211
+- subject: RTO-0102BC
+  predicate: model_count
+  value: 1
+  unit: 个
+  mode: null
+  source: SRC-053
+  locator: off_model_basic_info.csv
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 只数代表性导出 0102BC控制器__实时优化应用工程20260919205716253 内的模型
+  conflicts_with: []
+  id: CLM-000212
+- subject: RTO-0102BC
+  predicate: script_count
+  value: 0
+  unit: 个
+  mode: null
+  source: SRC-053
+  locator: off_calculation_script_info.csv
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 代表性导出 0102BC控制器__实时优化应用工程20260919205716253；脚本原文在 kb/sources/rto_scripts/
+  conflicts_with: []
+  id: CLM-000213
+- subject: RTO-0102BC
+  predicate: task_count
+  value: 1
+  unit: 个
+  mode: null
+  source: SRC-053
+  locator: off_task_config.csv
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 代表性导出 0102BC控制器__实时优化应用工程20260919205716253
+  conflicts_with: []
+  id: CLM-000214
+- subject: RTO-0102BC
+  predicate: var_count
+  value: 7
+  unit: 个
+  mode: null
+  source: SRC-053
+  locator: off_variable_info.csv
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 该对象全部导出变体的变量并集；代表性导出 0102BC控制器__实时优化应用工程20260919205716253
+  conflicts_with: []
+  id: CLM-000215
+- subject: RTO-0102BC
+  predicate: variant_count
+  value: 1
+  unit: 个
+  mode: null
+  source: SRC-053
+  locator: kb/registry/rto_apps.csv
+  confidence: C
+  status: 采用
+  extracted_by: 脚本
+  note: 同一对象在资料里的导出次数（含 _comm/_online_adapt 变体）
+  conflicts_with: []
+  id: CLM-000216
+- subject: VAR-COAL-FEED
+  predicate: app_count
+  value: 14
+  unit: 个
+  mode: null
+  source: SRC-053
+  locator: off_variable_info.csv
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 出现在这些应用里：0102BC控制器, 0102B控制器, 0102CFBP, 0102CFBPC, 0103CFBP, 0103CFBPC, 0123BC控制器,
+    0123B控制器, 0123CFBP, 0123CFBPC, 0203CFBC, 0203CFBP, 0203CFBPC, 热电0821
+  conflicts_with: []
+  id: CLM-000217
+- subject: VAR-MAIN-STEAM-PRESSURE
+  predicate: app_count
+  value: 14
+  unit: 个
+  mode: null
+  source: SRC-053
+  locator: off_variable_info.csv
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 出现在这些应用里：0102BC控制器, 0102B控制器, 0102CFBP, 0102CFBPC, 0103CFBP, 0103CFBPC, 0123BC控制器,
+    0123B控制器, 0123CFBP, 0123CFBPC, 0203CFBC, 0203CFBP, 0203CFBPC, 热电0821
+  conflicts_with: []
+  id: CLM-000218
+- subject: VAR-PLACEHOLDER-MV
+  predicate: app_count
+  value: 12
+  unit: 个
+  mode: null
+  source: SRC-053
+  locator: off_variable_info.csv
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 出现在这些应用里：0102BC控制器, 0102B控制器, 0102CFBP, 0102CFBPC, 0103CFBP, 0103CFBPC, 0123CFBP,
+    0123CFBPC, 0203CFBC, 0203CFBP, 0203CFBPC, 热电0821
+  conflicts_with: []
+  id: CLM-000219
+- subject: VAR-STEAM-FLOW
+  predicate: app_count
+  value: 14
+  unit: 个
+  mode: null
+  source: SRC-053
+  locator: off_variable_info.csv
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 出现在这些应用里：0102BC控制器, 0102B控制器, 0102CFBP, 0102CFBPC, 0103CFBP, 0103CFBPC, 0123BC控制器,
+    0123B控制器, 0123CFBP, 0123CFBPC, 0203CFBC, 0203CFBP, 0203CFBPC, 热电0821
+  conflicts_with: []
+  id: CLM-000220

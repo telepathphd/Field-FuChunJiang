@@ -1,0 +1,17 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-DISTRIB
+kind: eqp
+name_cn: 布风板（含水冷风室）
+aliases: []
+status: 未知
+note: 一次风经风帽进入炉膛流化床料。
+refs:
+  system:
+  - SYS-AIR
+  - SYS-COMBUST
+  part_of:
+  - EQP-FURNACE
+  downstream:
+  - EQP-FURNACE
+props:
+  drawing: 152J-10(Q)

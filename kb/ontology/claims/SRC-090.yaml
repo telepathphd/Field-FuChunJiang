@@ -1,0 +1,916 @@
+# 由 tools/p1_dcs_screens.py 生成（DCS 画面转写；所有读数 待核）
+source: SRC-090
+claims:
+- id: CLM-940051
+  subject: BLR-02
+  predicate: observed_steam_flow_tph
+  value: 131.81
+  unit: t/h
+  mode: null
+  source: SRC-090
+  locator: 2#锅炉燃烧系统图（10e724c8...jpg，2022-11-23 09:12:05）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（main_parameters.main_steam_flow_t_h）
+  conflicts_with: []
+- id: CLM-940052
+  subject: BLR-02
+  predicate: observed_steam_T_C
+  value: 532.21
+  unit: ℃
+  mode: null
+  source: SRC-090
+  locator: 2#锅炉燃烧系统图（10e724c8...jpg，2022-11-23 09:12:05）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（main_parameters.main_steam_temp_C）
+  conflicts_with: []
+- id: CLM-940053
+  subject: BLR-02
+  predicate: observed_coal_flow_tph
+  value: 18.9
+  unit: t/h
+  mode: null
+  source: SRC-090
+  locator: 2#锅炉燃烧系统图（10e724c8...jpg，2022-11-23 09:12:05）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（coal_feeding_system.instantaneous_total_coal_flow_t_h）
+  conflicts_with: []
+- id: CLM-940054
+  subject: BLR-02
+  predicate: observed_drum_P_MPa
+  value: 9.88
+  unit: MPa
+  mode: null
+  source: SRC-090
+  locator: 2#锅炉燃烧系统图（10e724c8...jpg，2022-11-23 09:12:05）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（main_parameters.drum_pressure_MPa）；压力表压/绝压未标（Q6）
+  conflicts_with: []
+- id: CLM-940055
+  subject: BLR-01
+  predicate: observed_load_tph
+  value: 0.39
+  unit: t/h
+  mode: 约 79 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S1，2022 3.2 78脱销（2#炉））
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: §2.3 分炉运行数据（1#/2#/3# 同一画面）
+  conflicts_with: []
+- id: CLM-940056
+  subject: BLR-02
+  predicate: observed_load_tph
+  value: 78.88
+  unit: t/h
+  mode: 约 79 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S1，2022 3.2 78脱销（2#炉））
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: §2.3 分炉运行数据（1#/2#/3# 同一画面）
+  conflicts_with: []
+- id: CLM-940057
+  subject: BLR-03
+  predicate: observed_load_tph
+  value: 126.64
+  unit: t/h
+  mode: 约 79 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S1，2022 3.2 78脱销（2#炉））
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: §2.3 分炉运行数据（1#/2#/3# 同一画面）
+  conflicts_with: []
+- id: CLM-940058
+  subject: BLR-02
+  predicate: observed_NOx_conv_mg_Nm3
+  value: 12.49
+  unit: mg/Nm3
+  mode: 约 79 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S1，2022 3.2 78脱销（2#炉））
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: §2.3 NOx 浓度折算
+  conflicts_with: []
+- id: CLM-940059
+  subject: BLR-02
+  predicate: observed_NH3_slip_ppm
+  value: 18.78
+  unit: ppm
+  mode: 约 79 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S1，2022 3.2 78脱销（2#炉））
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: §2.3 氨逃逸浓度
+  conflicts_with: []
+- id: CLM-940060
+  subject: BLR-02
+  predicate: observed_NH3_flow_L_h
+  value: 85.72
+  unit: L/h
+  mode: 约 79 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S1，2022 3.2 78脱销（2#炉））
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: '§2.2 #2 支路氨水流量'
+  conflicts_with: []
+- id: CLM-940061
+  subject: EQP-SCR
+  predicate: observed_SCR_inlet_T_C
+  value: 346.4
+  unit: ℃
+  mode: 约 79 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S1，2022 3.2 78脱销（2#炉））
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: §2.4 SCR 入口温度（双测点同值）
+  conflicts_with: []
+- id: CLM-940062
+  subject: EQP-SCR
+  predicate: observed_SCR_dP_Pa
+  value: 96.5
+  unit: Pa
+  mode: 约 79 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S1，2022 3.2 78脱销（2#炉））
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: §2.4 SCR 差压变送器（画面未标单位，按 Pa 记）
+  conflicts_with: []
+- id: CLM-940063
+  subject: BLR-01
+  predicate: observed_load_tph
+  value: 0.47
+  unit: t/h
+  mode: 约 88 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S2，2022 3.3 88脱销（2#炉））
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: §2.3 分炉运行数据（1#/2#/3# 同一画面）
+  conflicts_with: []
+- id: CLM-940064
+  subject: BLR-02
+  predicate: observed_load_tph
+  value: 88.36
+  unit: t/h
+  mode: 约 88 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S2，2022 3.3 88脱销（2#炉））
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: §2.3 分炉运行数据（1#/2#/3# 同一画面）
+  conflicts_with: []
+- id: CLM-940065
+  subject: BLR-03
+  predicate: observed_load_tph
+  value: 123.38
+  unit: t/h
+  mode: 约 88 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S2，2022 3.3 88脱销（2#炉））
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: §2.3 分炉运行数据（1#/2#/3# 同一画面）
+  conflicts_with: []
+- id: CLM-940066
+  subject: BLR-02
+  predicate: observed_NOx_conv_mg_Nm3
+  value: 21.56
+  unit: mg/Nm3
+  mode: 约 88 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S2，2022 3.3 88脱销（2#炉））
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: §2.3 NOx 浓度折算
+  conflicts_with: []
+- id: CLM-940067
+  subject: BLR-02
+  predicate: observed_NH3_slip_ppm
+  value: 7.79
+  unit: ppm
+  mode: 约 88 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S2，2022 3.3 88脱销（2#炉））
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: §2.3 氨逃逸浓度
+  conflicts_with: []
+- id: CLM-940068
+  subject: BLR-02
+  predicate: observed_NH3_flow_L_h
+  value: 68.73
+  unit: L/h
+  mode: 约 88 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S2，2022 3.3 88脱销（2#炉））
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: '§2.2 #2 支路氨水流量'
+  conflicts_with: []
+- id: CLM-940069
+  subject: EQP-SCR
+  predicate: observed_SCR_inlet_T_C
+  value: 320.2
+  unit: ℃
+  mode: 约 88 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S2，2022 3.3 88脱销（2#炉））
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: §2.4 SCR 入口温度（双测点同值）
+  conflicts_with: []
+- id: CLM-940070
+  subject: EQP-SCR
+  predicate: observed_SCR_dP_Pa
+  value: 85.7
+  unit: Pa
+  mode: 约 88 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S2，2022 3.3 88脱销（2#炉））
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: §2.4 SCR 差压变送器（画面未标单位，按 Pa 记）
+  conflicts_with: []
+- id: CLM-940071
+  subject: BLR-01
+  predicate: observed_load_tph
+  value: 0.46
+  unit: t/h
+  mode: 约 132 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S3，132脱硝）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: §2.3 分炉运行数据（1#/2#/3# 同一画面）
+  conflicts_with: []
+- id: CLM-940072
+  subject: BLR-02
+  predicate: observed_load_tph
+  value: 132.41
+  unit: t/h
+  mode: 约 132 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S3，132脱硝）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: §2.3 分炉运行数据（1#/2#/3# 同一画面）
+  conflicts_with: []
+- id: CLM-940073
+  subject: BLR-03
+  predicate: observed_load_tph
+  value: 126.98
+  unit: t/h
+  mode: 约 132 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S3，132脱硝）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: §2.3 分炉运行数据（1#/2#/3# 同一画面）
+  conflicts_with: []
+- id: CLM-940074
+  subject: BLR-02
+  predicate: observed_NOx_conv_mg_Nm3
+  value: 43.99
+  unit: mg/Nm3
+  mode: 约 132 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S3，132脱硝）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: §2.3 NOx 浓度折算
+  conflicts_with: []
+- id: CLM-940075
+  subject: BLR-02
+  predicate: observed_NH3_slip_ppm
+  value: 1.13
+  unit: ppm
+  mode: 约 132 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S3，132脱硝）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: §2.3 氨逃逸浓度
+  conflicts_with: []
+- id: CLM-940076
+  subject: BLR-02
+  predicate: observed_NH3_flow_L_h
+  value: 154.91
+  unit: L/h
+  mode: 约 132 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S3，132脱硝）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: '§2.2 #2 支路氨水流量'
+  conflicts_with: []
+- id: CLM-940077
+  subject: EQP-SCR
+  predicate: observed_SCR_inlet_T_C
+  value: 380.7
+  unit: ℃
+  mode: 约 132 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S3，132脱硝）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: §2.4 SCR 入口温度（双测点同值）
+  conflicts_with: []
+- id: CLM-940078
+  subject: EQP-SCR
+  predicate: observed_SCR_dP_Pa
+  value: 104.3
+  unit: Pa
+  mode: 约 132 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 三工况结构化快照（S3，132脱硝）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: §2.4 SCR 差压变送器（画面未标单位，按 Pa 记）
+  conflicts_with: []
+- id: CLM-940079
+  subject: BLR-02
+  predicate: observed_coal_flow_tph
+  value: 11.9
+  unit: t/h
+  mode: 约 78 t/h（2# 炉）
+  source: SRC-090
+  locator: §1 工况遥测 case_78（约 78 t/h）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（coal_feeding.total_coal_flow_th）
+  conflicts_with: []
+- id: CLM-940080
+  subject: BLR-02
+  predicate: observed_PA_flow_m3h
+  value: 53347.8
+  unit: m3/h
+  mode: 约 78 t/h（2# 炉）
+  source: SRC-090
+  locator: §1 工况遥测 case_78（约 78 t/h）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（fans_and_air.primary_air_fan.flow_m3h）
+  conflicts_with: []
+- id: CLM-940081
+  subject: BLR-02
+  predicate: observed_SA_flow_m3h
+  value: 11071.5
+  unit: m3/h
+  mode: 约 78 t/h（2# 炉）
+  source: SRC-090
+  locator: §1 工况遥测 case_78（约 78 t/h）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（fans_and_air.secondary_air_fan.flow_m3h）
+  conflicts_with: []
+- id: CLM-940082
+  subject: BLR-02
+  predicate: observed_coal_flow_tph
+  value: 14.0
+  unit: t/h
+  mode: 约 88 t/h（2# 炉）
+  source: SRC-090
+  locator: §1 工况遥测 case_88（约 88 t/h）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（coal_feeding.total_coal_flow_th）
+  conflicts_with: []
+- id: CLM-940083
+  subject: BLR-02
+  predicate: observed_PA_flow_m3h
+  value: 55186.1
+  unit: m3/h
+  mode: 约 88 t/h（2# 炉）
+  source: SRC-090
+  locator: §1 工况遥测 case_88（约 88 t/h）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（fans_and_air.primary_air_fan.flow_m3h）
+  conflicts_with: []
+- id: CLM-940084
+  subject: BLR-02
+  predicate: observed_SA_flow_m3h
+  value: 28582.4
+  unit: m3/h
+  mode: 约 88 t/h（2# 炉）
+  source: SRC-090
+  locator: §1 工况遥测 case_88（约 88 t/h）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（fans_and_air.secondary_air_fan.flow_m3h）
+  conflicts_with: []
+- id: CLM-940085
+  subject: BLR-02
+  predicate: observed_coal_flow_tph
+  value: 14.9
+  unit: t/h
+  mode: 约 96 t/h（2# 炉）
+  source: SRC-090
+  locator: §1 工况遥测 case_96（约 96 t/h）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（coal_feeding.total_coal_flow_th）
+  conflicts_with: []
+- id: CLM-940086
+  subject: BLR-02
+  predicate: observed_PA_flow_m3h
+  value: 57257.9
+  unit: m3/h
+  mode: 约 96 t/h（2# 炉）
+  source: SRC-090
+  locator: §1 工况遥测 case_96（约 96 t/h）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（fans_and_air.primary_air_fan.flow_m3h）
+  conflicts_with: []
+- id: CLM-940087
+  subject: BLR-02
+  predicate: observed_SA_flow_m3h
+  value: 33629.6
+  unit: m3/h
+  mode: 约 96 t/h（2# 炉）
+  source: SRC-090
+  locator: §1 工况遥测 case_96（约 96 t/h）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（fans_and_air.secondary_air_fan.flow_m3h）
+  conflicts_with: []
+- id: CLM-940088
+  subject: BLR-02
+  predicate: observed_coal_flow_tph
+  value: 14.8
+  unit: t/h
+  mode: 约 101 t/h（2# 炉）
+  source: SRC-090
+  locator: §1 工况遥测 case_101（约 101 t/h）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（coal_feeding.total_coal_flow_th）
+  conflicts_with: []
+- id: CLM-940089
+  subject: BLR-02
+  predicate: observed_PA_flow_m3h
+  value: 51012.0
+  unit: m3/h
+  mode: 约 101 t/h（2# 炉）
+  source: SRC-090
+  locator: §1 工况遥测 case_101（约 101 t/h）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（fans_and_air.primary_air_fan.flow_m3h）
+  conflicts_with: []
+- id: CLM-940090
+  subject: BLR-02
+  predicate: observed_SA_flow_m3h
+  value: 27184.6
+  unit: m3/h
+  mode: 约 101 t/h（2# 炉）
+  source: SRC-090
+  locator: §1 工况遥测 case_101（约 101 t/h）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（fans_and_air.secondary_air_fan.flow_m3h）
+  conflicts_with: []
+- id: CLM-940091
+  subject: BLR-02
+  predicate: observed_coal_flow_tph
+  value: 18.9
+  unit: t/h
+  mode: 约 108 t/h（2# 炉）
+  source: SRC-090
+  locator: §1 工况遥测 case_108（约 108 t/h）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（coal_feeding.total_coal_flow_th）
+  conflicts_with: []
+- id: CLM-940092
+  subject: BLR-02
+  predicate: observed_PA_flow_m3h
+  value: 57247.0
+  unit: m3/h
+  mode: 约 108 t/h（2# 炉）
+  source: SRC-090
+  locator: §1 工况遥测 case_108（约 108 t/h）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（fans_and_air.primary_air_fan.flow_m3h）
+  conflicts_with: []
+- id: CLM-940093
+  subject: BLR-02
+  predicate: observed_SA_flow_m3h
+  value: 41620.4
+  unit: m3/h
+  mode: 约 108 t/h（2# 炉）
+  source: SRC-090
+  locator: §1 工况遥测 case_108（约 108 t/h）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（fans_and_air.secondary_air_fan.flow_m3h）
+  conflicts_with: []
+- id: CLM-940094
+  subject: BLR-02
+  predicate: observed_coal_flow_tph
+  value: 19.2
+  unit: t/h
+  mode: 约 140 t/h（2# 炉）
+  source: SRC-090
+  locator: §1 工况遥测 case_140（约 140 t/h）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（coal_feeding.total_coal_flow_th）
+  conflicts_with: []
+- id: CLM-940095
+  subject: BLR-02
+  predicate: observed_PA_flow_m3h
+  value: 60582.9
+  unit: m3/h
+  mode: 约 140 t/h（2# 炉）
+  source: SRC-090
+  locator: §1 工况遥测 case_140（约 140 t/h）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（fans_and_air.primary_air_fan.flow_m3h）
+  conflicts_with: []
+- id: CLM-940096
+  subject: BLR-02
+  predicate: observed_SA_flow_m3h
+  value: 49563.1
+  unit: m3/h
+  mode: 约 140 t/h（2# 炉）
+  source: SRC-090
+  locator: §1 工况遥测 case_140（约 140 t/h）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（fans_and_air.secondary_air_fan.flow_m3h）
+  conflicts_with: []
+- id: CLM-940097
+  subject: BLR-02
+  predicate: observed_steam_flow_tph
+  value: 135.2
+  unit: t/h
+  mode: 约 135 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 全负荷段核心特征演进表（case_135）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 汇总小表面板，转写自标 low confidence
+  conflicts_with: []
+- id: CLM-940098
+  subject: BLR-02
+  predicate: observed_coal_flow_tph
+  value: 18.8
+  unit: t/h
+  mode: 约 135 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 全负荷段核心特征演进表（case_135）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 总给煤量
+  conflicts_with: []
+- id: CLM-940099
+  subject: BLR-02
+  predicate: observed_PA_flow_m3h
+  value: 59798
+  unit: m3/h
+  mode: 约 135 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 全负荷段核心特征演进表（case_135）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 一次风量
+  conflicts_with: []
+- id: CLM-940100
+  subject: BLR-02
+  predicate: observed_SA_flow_m3h
+  value: 49092
+  unit: m3/h
+  mode: 约 135 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 全负荷段核心特征演进表（case_135）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 二次风量
+  conflicts_with: []
+- id: CLM-940101
+  subject: BLR-02
+  predicate: observed_steam_flow_tph
+  value: 138.4
+  unit: t/h
+  mode: 约 138 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 全负荷段核心特征演进表（case_138）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 汇总小表面板，转写自标 low confidence
+  conflicts_with: []
+- id: CLM-940102
+  subject: BLR-02
+  predicate: observed_coal_flow_tph
+  value: 19.3
+  unit: t/h
+  mode: 约 138 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 全负荷段核心特征演进表（case_138）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 总给煤量
+  conflicts_with: []
+- id: CLM-940103
+  subject: BLR-02
+  predicate: observed_PA_flow_m3h
+  value: 60886
+  unit: m3/h
+  mode: 约 138 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 全负荷段核心特征演进表（case_138）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 一次风量
+  conflicts_with: []
+- id: CLM-940104
+  subject: BLR-02
+  predicate: observed_SA_flow_m3h
+  value: 51468
+  unit: m3/h
+  mode: 约 138 t/h（2# 炉）
+  source: SRC-090
+  locator: §2 全负荷段核心特征演进表（case_138）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 二次风量
+  conflicts_with: []
+- id: CLM-940105
+  subject: SYS-DENOX
+  predicate: note_text
+  value: 工艺：氨水卸载泵→1#/2# 储罐→输送泵→三路支路（#1 去 1#-6# 喷枪、#2 去 1#-6# 喷枪、#3 去 1#-8# 喷枪与 SCR）；稀释水：除盐水罐→1#/2#
+    稀释水泵→分三路与氨水混合；压缩空气由母管分三路伴喷
+  unit: ''
+  mode: null
+  source: SRC-090
+  locator: §1 静态工艺拓扑（SNCR/SCR 联合脱硝）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 公用系统，覆盖 1#~3# 炉
+  conflicts_with: []
+- id: CLM-940106
+  subject: SYS-DENOX
+  predicate: process_type
+  value: SNCR + SCR 联合脱硝（1#~3# 炉公用）
+  unit: ''
+  mode: null
+  source: SRC-090
+  locator: §1 静态工艺拓扑
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: ''
+  conflicts_with: []
+- id: CLM-940107
+  subject: SYS-DENOX
+  predicate: branch_count
+  value: 3
+  unit: 个
+  mode: null
+  source: SRC-090
+  locator: §1 ammonia_injection.branches
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 三路喷氨支路：#1/#2/#3
+  conflicts_with: []
+- id: CLM-940108
+  subject: EQP-NH3-TANK
+  predicate: tank_count
+  value: 2
+  unit: 台
+  mode: null
+  source: SRC-090
+  locator: §1 ammonia_storage.nodes
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 1#/2# 氨水溶液储罐
+  conflicts_with: []
+- id: CLM-940109
+  subject: EQP-NH3-UNLOAD
+  predicate: pump_count
+  value: 2
+  unit: 台
+  mode: null
+  source: SRC-090
+  locator: §1 ammonia_storage.nodes
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 1#/2# 氨水卸载泵，并联
+  conflicts_with: []
+- id: CLM-940110
+  subject: EQP-NH3-PUMP
+  predicate: pump_count
+  value: 2
+  unit: 台
+  mode: null
+  source: SRC-090
+  locator: §1 ammonia_injection.nodes
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 1#/2# 氨水输送泵，并联
+  conflicts_with: []
+- id: CLM-940111
+  subject: EQP-DILWATER
+  predicate: pump_count
+  value: 2
+  unit: 台
+  mode: null
+  source: SRC-090
+  locator: §1 dilution_water.nodes
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 1#/2# 稀释水泵，并联
+  conflicts_with: []
+- id: CLM-940112
+  subject: EQP-SNCR-GUN
+  predicate: gun_count
+  value: 6
+  unit: 支
+  mode: null
+  source: SRC-090
+  locator: §1 ammonia_injection.branches#1
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 1# 炉 1#-6# 喷枪
+  conflicts_with: []
+- id: CLM-940113
+  subject: EQP-SNCR-GUN
+  predicate: gun_count
+  value: 6
+  unit: 支
+  mode: null
+  source: SRC-090
+  locator: §1 ammonia_injection.branches#2
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 2# 炉 1#-6# 喷枪
+  conflicts_with: []
+- id: CLM-940114
+  subject: EQP-SNCR-GUN
+  predicate: gun_count
+  value: 8
+  unit: 支
+  mode: null
+  source: SRC-090
+  locator: §1 ammonia_injection.branches#3
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 3# 炉 1#-8# 喷枪
+  conflicts_with: []
+- id: CLM-940115
+  subject: EQP-SCR
+  predicate: note_text
+  value: SCR 进出口温度、差压、入口 O2 与入口 NOx 均有测点；画面无喷氨格栅分区数据
+  unit: ''
+  mode: null
+  source: SRC-090
+  locator: §2.4 SCR 监测与总在线烟气数据
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: ''
+  conflicts_with: []
+- id: CLM-940116
+  subject: BLR-01
+  predicate: note_text
+  value: 三张脱硝画面（78/88/132 t/h）中 1# 炉负荷 0.39~0.47 t/h、O2 12.2~18.45%、压缩空气关闭、氨水与稀释水流量为小幅负值（零漂）、旋风筒温度由
+    509.88℃ 降至 16.43℃，判定为停炉/热备用
+  unit: ''
+  mode: null
+  source: SRC-090
+  locator: §3 Agent 防呆与数据质量提示
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 转写的推断结论，建模时应剔除 1# 炉
+  conflicts_with: []
+- id: CLM-940117
+  subject: BLR-02
+  predicate: note_text
+  value: 2# 炉 78→140 t/h 配风策略：一次风量基本刚性（5.33 万→6.06 万 m³/h），负荷调节主要靠二次风（1.11 万→4.96
+    万 m³/h）；138/140 t/h 工况引风机升至 48 Hz 以上，炉膛顶部负压骤降至 -620~-800 Pa，左侧氧量跳升至 4.8%
+  unit: ''
+  mode: null
+  source: SRC-090
+  locator: §3 关键异常与规律标注
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 转写的规律归纳；具体数值见 dcs_snapshots.csv
+  conflicts_with: []
+- id: CLM-940118
+  subject: BLR-02
+  predicate: note_text
+  value: case_101 旋风分离器出口温度 426.0/463.5℃ 与上游炉膛（约 930℃）及尾部烟道一层（约 810℃）矛盾，判定为热电偶/测点异常而非真实烟温
+  unit: ''
+  mode: null
+  source: SRC-090
+  locator: §3 测点异常标记
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 转写的异常判断
+  conflicts_with: []
+- id: CLM-940119
+  subject: EQP-SCR
+  predicate: unit_anomaly
+  value: SCR 差压画面未标单位，转写按 Pa 记录；SCR 进口温度 320~381℃ 高于排烟温度（130~140℃），布置位置待核对
+  unit: ''
+  mode: null
+  source: SRC-090
+  locator: §2.4 + 3#脱硝 snapshot 数据
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 位置与差压量程待现场确认
+  conflicts_with: []
+- id: CLM-940126
+  subject: DS-DCS-SCREENS
+  predicate: snapshot_count
+  value: 9
+  unit: 个
+  mode: null
+  source: SRC-090
+  locator: transcribed snapshots
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 2#炉-图片信息转写.txt 已转写工况
+  conflicts_with: []

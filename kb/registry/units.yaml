@@ -1,0 +1,18 @@
+# 单位与换算约定（人工维护）
+pressure:
+  gauge: [MPag, kPag]
+  absolute: [MPa, kPa, Pa]
+  rule: 表压必须带 g；原始位号量程未确认表压/绝压时，不换算、不猜。见 docs/plan/05 Q2/Q6。
+temperature: [℃]
+flow: [t/h, Nm3/h, m3/h, L/h]
+power: [kW]
+fraction: ['1', '%']
+count: ['个', '行', '列', '台', '天', 's', '支', '张']
+concentration: [ppm, mg/m3, mg/Nm3]
+electrical: [A, Hz, kW]
+note: |
+  本库只在断言里写单位，不在正文里写裸数字。
+  DCS 画面转写（`kb/registry/dcs_snapshots.csv`）的单位是启发式推断：先看键名后缀（_`t_h`/`_kpa`/`_pct`…），
+  再看关键词（temp→℃、pressure→MPa、opening→%）。因此 CSV 里的 unit 列只是提示，断言里必须写明确单位；
+  已知组态单位错（3# 炉氨水 t/h 实为 L/h）见 Q11。
+  RTO 配置里的 unit 列 0/1 是厂家枚举（未确认极性），不当单位使用。

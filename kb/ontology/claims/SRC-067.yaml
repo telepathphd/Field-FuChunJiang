@@ -1,0 +1,733 @@
+# 人工断言：锅炉铭牌与运行限值（tools/p1_claims_manual.py 生成，可手改后重跑校验）
+source: SRC-067
+claims:
+- id: CLM-910001
+  subject: BLR-01
+  predicate: boiler_model
+  value: UG-110/9.8-M2（109J-SM1），单锅筒横置式、自然循环、全悬吊 π 型
+  unit: ''
+  mode: null
+  source: SRC-067
+  locator: §封面
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 无锡华光锅炉股份有限公司，2011 年 1 月
+  conflicts_with: []
+- id: CLM-910002
+  subject: BLR-02
+  predicate: boiler_model
+  value: UG-110/9.8-M2（109J-SM1），单锅筒横置式、自然循环、全悬吊 π 型
+  unit: ''
+  mode: null
+  source: SRC-067
+  locator: §封面
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 无锡华光锅炉股份有限公司，2011 年 1 月
+  conflicts_with: []
+- id: CLM-910003
+  subject: BLR-01
+  predicate: manufacturer
+  value: 无锡华光锅炉股份有限公司（无锡锅炉厂）
+  unit: ''
+  mode: null
+  source: SRC-067
+  locator: §封面
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910004
+  subject: BLR-02
+  predicate: manufacturer
+  value: 无锡华光锅炉股份有限公司（无锡锅炉厂）
+  unit: ''
+  mode: null
+  source: SRC-067
+  locator: §封面
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910005
+  subject: BLR-01
+  predicate: manufacture_year
+  value: '2011'
+  unit: ''
+  mode: null
+  source: SRC-067
+  locator: §封面
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 说明书日期 2011 年 1 月
+  conflicts_with: []
+- id: CLM-910006
+  subject: BLR-02
+  predicate: manufacture_year
+  value: '2011'
+  unit: ''
+  mode: null
+  source: SRC-067
+  locator: §封面
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 说明书日期 2011 年 1 月
+  conflicts_with: []
+- id: CLM-910007
+  subject: BLR-01
+  predicate: rated_steam_tph
+  value: 110
+  unit: t/h
+  mode: null
+  source: SRC-067
+  locator: §一、锅炉基本特性/1、主要工作参数 额定蒸发量
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910008
+  subject: BLR-02
+  predicate: rated_steam_tph
+  value: 110
+  unit: t/h
+  mode: null
+  source: SRC-067
+  locator: §一、锅炉基本特性/1、主要工作参数 额定蒸发量
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910011
+  subject: BLR-01
+  predicate: max_continuous_steam_tph
+  value: 143
+  unit: t/h
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 连续蒸发量
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910012
+  subject: BLR-02
+  predicate: max_continuous_steam_tph
+  value: 143
+  unit: t/h
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 连续蒸发量
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910015
+  subject: BLR-01
+  predicate: rated_steam_T_C
+  value: 540
+  unit: ℃
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 额定蒸汽温度
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910016
+  subject: BLR-02
+  predicate: rated_steam_T_C
+  value: 540
+  unit: ℃
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 额定蒸汽温度
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910017
+  subject: BLR-01
+  predicate: rated_steam_P_MPag
+  value: 9.8
+  unit: MPag
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 额定蒸汽压力（表压）
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 原文明确为表压
+  conflicts_with: []
+- id: CLM-910018
+  subject: BLR-02
+  predicate: rated_steam_P_MPag
+  value: 9.8
+  unit: MPag
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 额定蒸汽压力（表压）
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 原文明确为表压
+  conflicts_with: []
+- id: CLM-910021
+  subject: BLR-01
+  predicate: feedwater_T_C
+  value: 158
+  unit: ℃
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 给水温度
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910022
+  subject: BLR-02
+  predicate: feedwater_T_C
+  value: 158
+  unit: ℃
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 给水温度
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910023
+  subject: BLR-01
+  predicate: exhaust_gas_T_C
+  value: 136
+  unit: ℃
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 锅炉排烟温度（～136）
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910024
+  subject: BLR-02
+  predicate: exhaust_gas_T_C
+  value: 136
+  unit: ℃
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 锅炉排烟温度（～136）
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910025
+  subject: BLR-01
+  predicate: blowdown_pct
+  value: 2
+  unit: '%'
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 排污率 ≤2
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 上限值
+  conflicts_with: []
+- id: CLM-910026
+  subject: BLR-02
+  predicate: blowdown_pct
+  value: 2
+  unit: '%'
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 排污率 ≤2
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 上限值
+  conflicts_with: []
+- id: CLM-910027
+  subject: BLR-01
+  predicate: air_preheater_inlet_T_C
+  value: 20
+  unit: ℃
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 空预器进风温度
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910028
+  subject: BLR-02
+  predicate: air_preheater_inlet_T_C
+  value: 20
+  unit: ℃
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 空预器进风温度
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910029
+  subject: BLR-01
+  predicate: design_eff_calc_pct
+  value: 89.5
+  unit: '%'
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 锅炉计算热效率
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910030
+  subject: BLR-02
+  predicate: design_eff_calc_pct
+  value: 89.5
+  unit: '%'
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 锅炉计算热效率
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910031
+  subject: BLR-01
+  predicate: design_eff_guar_pct
+  value: 89
+  unit: '%'
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 锅炉保证热效率
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910032
+  subject: BLR-02
+  predicate: design_eff_guar_pct
+  value: 89
+  unit: '%'
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 锅炉保证热效率
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910033
+  subject: BLR-01
+  predicate: fuel_consumption_tph
+  value: 23.85
+  unit: t/h
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 燃料消耗量
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910034
+  subject: BLR-02
+  predicate: fuel_consumption_tph
+  value: 23.85
+  unit: t/h
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 燃料消耗量
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910035
+  subject: BLR-01
+  predicate: primary_hot_air_T_C
+  value: 175
+  unit: ℃
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 一次热风温度
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910036
+  subject: BLR-02
+  predicate: primary_hot_air_T_C
+  value: 175
+  unit: ℃
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 一次热风温度
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910037
+  subject: BLR-01
+  predicate: secondary_hot_air_T_C
+  value: 171
+  unit: ℃
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 二次热风温度
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910038
+  subject: BLR-02
+  predicate: secondary_hot_air_T_C
+  value: 171
+  unit: ℃
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 二次热风温度
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910039
+  subject: BLR-01
+  predicate: air_flow_ratio
+  value: 55：45
+  unit: '%'
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 一、二次风量比
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910040
+  subject: BLR-02
+  predicate: air_flow_ratio
+  value: 55：45
+  unit: '%'
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 一、二次风量比
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910041
+  subject: BLR-01
+  predicate: circulation_ratio
+  value: 20～25
+  unit: '~'
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 循环倍率
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910042
+  subject: BLR-02
+  predicate: circulation_ratio
+  value: 20～25
+  unit: '~'
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 循环倍率
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910043
+  subject: BLR-01
+  predicate: desulf_pct
+  value: 85
+  unit: '%'
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 脱硫效率（钙硫摩尔比 2.5）
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 下限值 ≥85%
+  conflicts_with: []
+- id: CLM-910044
+  subject: BLR-02
+  predicate: desulf_pct
+  value: 85
+  unit: '%'
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数 脱硫效率（钙硫摩尔比 2.5）
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 下限值 ≥85%
+  conflicts_with: []
+- id: CLM-910045
+  subject: BLR-01
+  predicate: limestone_consumption_kgph
+  value: 1925
+  unit: kg/h
+  mode: null
+  source: SRC-067
+  locator: §二/4/(4) 给石灰石
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 按钙硫比 2.5 计算
+  conflicts_with: []
+- id: CLM-910046
+  subject: BLR-02
+  predicate: limestone_consumption_kgph
+  value: 1925
+  unit: kg/h
+  mode: null
+  source: SRC-067
+  locator: §二/4/(4) 给石灰石
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 按钙硫比 2.5 计算
+  conflicts_with: []
+- id: CLM-910047
+  subject: BLR-01
+  predicate: furnace_section
+  value: 7010 mm × 4850 mm（两侧/前后水冷壁中心线）
+  unit: ''
+  mode: null
+  source: SRC-067
+  locator: §1、锅炉基本尺寸
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910048
+  subject: BLR-02
+  predicate: furnace_section
+  value: 7010 mm × 4850 mm（两侧/前后水冷壁中心线）
+  unit: ''
+  mode: null
+  source: SRC-067
+  locator: §1、锅炉基本尺寸
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910049
+  subject: BLR-01
+  predicate: furnace_height_m
+  value: 29
+  unit: m
+  mode: null
+  source: SRC-067
+  locator: §二/1 炉膛水冷壁（布风板至炉膛顶部 29 m）
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910050
+  subject: BLR-02
+  predicate: furnace_height_m
+  value: 29
+  unit: m
+  mode: null
+  source: SRC-067
+  locator: §二/1 炉膛水冷壁（布风板至炉膛顶部 29 m）
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910051
+  subject: BLR-01
+  predicate: drum_spec
+  value: 内径 Ф1600 mm、壁厚 90 mm、全长约 10860 mm、材料 P355GH
+  unit: ''
+  mode: null
+  source: SRC-067
+  locator: §二/3 锅筒及锅筒内部设备
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910052
+  subject: BLR-02
+  predicate: drum_spec
+  value: 内径 Ф1600 mm、壁厚 90 mm、全长约 10860 mm、材料 P355GH
+  unit: ''
+  mode: null
+  source: SRC-067
+  locator: §二/3 锅筒及锅筒内部设备
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910053
+  subject: BLR-01
+  predicate: cyclone_spec
+  value: 2 只 Ф3600 mm 蜗壳式汽冷旋风分离器，工作温度约 910 ℃
+  unit: ''
+  mode: null
+  source: SRC-067
+  locator: §二/2 高效蜗壳式汽冷旋风分离器
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910054
+  subject: BLR-02
+  predicate: cyclone_spec
+  value: 2 只 Ф3600 mm 蜗壳式汽冷旋风分离器，工作温度约 910 ℃
+  unit: ''
+  mode: null
+  source: SRC-067
+  locator: §二/2 高效蜗壳式汽冷旋风分离器
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910055
+  subject: BLR-01
+  predicate: ash_ratio
+  value: '底渣 30% : 飞灰 70%'
+  unit: ''
+  mode: null
+  source: SRC-067
+  locator: §二/4/(3) 排渣装置
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910056
+  subject: BLR-02
+  predicate: ash_ratio
+  value: '底渣 30% : 飞灰 70%'
+  unit: ''
+  mode: null
+  source: SRC-067
+  locator: §二/4/(3) 排渣装置
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910057
+  subject: BLR-01
+  predicate: slag_cooler_tph
+  value: 4
+  unit: t/h
+  mode: null
+  source: SRC-067
+  locator: §二/4/(3) 冷渣机按 4 t/h 配置
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 每台冷渣机
+  conflicts_with: []
+- id: CLM-910058
+  subject: BLR-02
+  predicate: slag_cooler_tph
+  value: 4
+  unit: t/h
+  mode: null
+  source: SRC-067
+  locator: §二/4/(3) 冷渣机按 4 t/h 配置
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 每台冷渣机
+  conflicts_with: []
+- id: CLM-910059
+  subject: BLR-01
+  predicate: design_coal_qnet
+  value: 18860 kJ/kg（收到基低位，设计煤种烟煤）
+  unit: ''
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数/2、设计燃料 煤质表 序号9
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910060
+  subject: BLR-02
+  predicate: design_coal_qnet
+  value: 18860 kJ/kg（收到基低位，设计煤种烟煤）
+  unit: ''
+  mode: null
+  source: SRC-067
+  locator: §1、主要工作参数/2、设计燃料 煤质表 序号9
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-910117
+  subject: BLR-01
+  predicate: windbox_P
+  value: 12000
+  unit: Pa
+  mode: null
+  source: SRC-067
+  locator: §二/4/(3) 排渣装置：通常运行时风室压力 12000Pa
+  confidence: B
+  status: 冲突
+  extracted_by: 人工
+  note: 说明书设计值（改造前口径），与运行规程低床压改造后的值冲突
+  conflicts_with:
+  - CLM-910119
+- id: CLM-910118
+  subject: BLR-02
+  predicate: windbox_P
+  value: 12000
+  unit: Pa
+  mode: null
+  source: SRC-067
+  locator: §二/4/(3) 排渣装置：通常运行时风室压力 12000Pa
+  confidence: B
+  status: 冲突
+  extracted_by: 人工
+  note: 说明书设计值（改造前口径），与运行规程低床压改造后的值冲突
+  conflicts_with:
+  - CLM-910120

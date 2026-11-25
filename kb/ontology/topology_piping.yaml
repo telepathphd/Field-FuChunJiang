@@ -1,0 +1,135 @@
+# 3#炉系统图拓扑草图（由 tools/p1_diagrams.py 生成，待核对原图）
+generated_by: tools/p1_diagrams.py
+note: 3#炉系统图转写的流向草图，不是断言；数值以 claims 为准。所有边待核对原图。
+boiler: BLR-03
+medium:
+  water: 给水
+  steam: 蒸汽
+  flue: 烟气
+  air: 空气
+  coal: 煤
+  ash: 灰渣
+nodes:
+- SYS-STEAMWATER
+- SYS-AIR
+- SYS-COMBUST
+- SYS-BLOWDOWN
+- SYS-SPRAY
+- SYS-SAMPLING
+- HDR-MAIN
+- HDR-BLOWDOWN
+- EQP-ECO
+- EQP-DRUM
+- EQP-WALLSH
+- EQP-LTSH
+- EQP-DESH1
+- EQP-DESH2
+- EQP-HTSH
+- EQP-FURNACE
+- EQP-DISTRIB
+- EQP-WINDBOX
+- EQP-CYCLONE
+- EQP-LOOPSEAL
+- EQP-LOOPFAN
+- EQP-COALFEEDER
+- EQP-SLAGCOOLER
+- EQP-APH-PA
+- EQP-APH-SA
+- EQP-PAF
+- EQP-SAF
+- EQP-IDF
+- EQP-DUST
+- EQP-STACK
+edges:
+- from: EQP-ECO
+  to: EQP-DRUM
+  medium: water
+  pipe: 8-Ø76×6
+  drawing: 152J-7(Q)
+- from: EQP-DRUM
+  to: EQP-WALLSH
+  medium: steam
+  pipe: 3-Ø133×10
+  drawing: 152J-7(Q)
+- from: EQP-WALLSH
+  to: EQP-LTSH
+  medium: steam
+  drawing: 152J-7(Q)
+- from: EQP-LTSH
+  to: EQP-DESH1
+  medium: steam
+  drawing: 152J-7(Q)
+- from: EQP-DESH1
+  to: EQP-DESH2
+  medium: steam
+  pipe: 4 路并行过渡管束
+  drawing: 152J-7(Q)
+- from: EQP-DESH2
+  to: EQP-HTSH
+  medium: steam
+  drawing: 152J-7(Q)
+- from: EQP-HTSH
+  to: HDR-MAIN
+  medium: steam
+  pipe: 6-Ø159×12
+  drawing: 152J-7(Q)
+- from: EQP-PAF
+  to: EQP-APH-PA
+  medium: air
+  drawing: 152J-6(Q)
+- from: EQP-SAF
+  to: EQP-APH-SA
+  medium: air
+  drawing: 152J-6(Q)
+- from: EQP-APH-PA
+  to: EQP-WINDBOX
+  medium: air
+  drawing: 152J-6(Q)
+- from: EQP-APH-SA
+  to: EQP-FURNACE
+  medium: air
+  drawing: 152J-6(Q)
+- from: EQP-WINDBOX
+  to: EQP-DISTRIB
+  medium: air
+  drawing: 152J-10(Q)
+- from: EQP-DISTRIB
+  to: EQP-FURNACE
+  medium: air
+  drawing: 152J-10(Q)
+- from: EQP-COALFEEDER
+  to: EQP-FURNACE
+  medium: coal
+  drawing: 152J-10(Q)
+- from: EQP-FURNACE
+  to: EQP-CYCLONE
+  medium: flue
+  drawing: 152J-10(Q)
+- from: EQP-CYCLONE
+  to: EQP-LOOPSEAL
+  medium: ash
+  drawing: 152J-10(Q)
+- from: EQP-LOOPSEAL
+  to: EQP-FURNACE
+  medium: ash
+  drawing: 152J-10(Q)
+- from: EQP-LOOPFAN
+  to: EQP-LOOPSEAL
+  medium: air
+  drawing: 152J-10(Q)
+- from: EQP-FURNACE
+  to: EQP-SLAGCOOLER
+  medium: ash
+  drawing: 152J-10(Q)
+- from: EQP-CYCLONE
+  to: EQP-DUST
+  medium: flue
+  drawing: 152J-10(Q)
+- from: EQP-DUST
+  to: EQP-IDF
+  medium: flue
+  drawing: 152J-10(Q)
+- from: EQP-IDF
+  to: EQP-STACK
+  medium: flue
+  drawing: 152J-10(Q)

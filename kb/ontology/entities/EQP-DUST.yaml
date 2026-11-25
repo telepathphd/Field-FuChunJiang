@@ -1,0 +1,16 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-DUST
+kind: eqp
+name_cn: 除尘器
+aliases: []
+status: 未知
+note: 尾部烟道之后、引风机之前。
+refs:
+  system:
+  - SYS-COMBUST
+  upstream:
+  - EQP-CYCLONE
+  downstream:
+  - EQP-IDF
+props:
+  drawing: 152J-10(Q)

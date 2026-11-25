@@ -1,0 +1,13 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: SYS-STEAMWATER
+kind: system
+name_cn: 汽水系统
+aliases: []
+status: 未知
+note: 给水→省煤器→汽包→包墙→低温过热器→一级减温→4 路过渡→二级减温→高温过热器→汇汽集箱→主汽
+refs:
+  boiler:
+  - BLR-03
+props:
+  drawing: 152J-7(Q)
+  source: 系统图转写

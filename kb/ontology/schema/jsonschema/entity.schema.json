@@ -1,0 +1,85 @@
+{
+ "$defs": {
+  "EntityKind": {
+   "enum": [
+    "plant",
+    "boiler",
+    "group",
+    "app",
+    "model",
+    "var",
+    "task",
+    "dataset",
+    "tag",
+    "mode",
+    "window",
+    "eqp",
+    "header",
+    "system"
+   ],
+   "title": "EntityKind",
+   "type": "string"
+  }
+ },
+ "additionalProperties": false,
+ "properties": {
+  "id": {
+   "title": "Id",
+   "type": "string"
+  },
+  "kind": {
+   "$ref": "#/$defs/EntityKind"
+  },
+  "name_cn": {
+   "title": "Name Cn",
+   "type": "string"
+  },
+  "aliases": {
+   "items": {
+    "type": "string"
+   },
+   "title": "Aliases",
+   "type": "array"
+  },
+  "status": {
+   "default": "未知",
+   "enum": [
+    "运行",
+    "备用",
+    "停用",
+    "未知"
+   ],
+   "title": "Status",
+   "type": "string"
+  },
+  "note": {
+   "default": "",
+   "title": "Note",
+   "type": "string"
+  },
+  "refs": {
+   "additionalProperties": {
+    "items": {
+     "type": "string"
+    },
+    "type": "array"
+   },
+   "title": "Refs",
+   "type": "object"
+  },
+  "props": {
+   "additionalProperties": {
+    "type": "string"
+   },
+   "title": "Props",
+   "type": "object"
+  }
+ },
+ "required": [
+  "id",
+  "kind",
+  "name_cn"
+ ],
+ "title": "Entity",
+ "type": "object"
+}

@@ -1,0 +1,100 @@
+{
+ "model": "Pressure_changer_gML",
+ "ums_version": "11",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "inlet"
+  },
+  {
+   "id": "2",
+   "port": "outlet"
+  }
+ ],
+ "specification": [
+  {
+   "tag": "ConfigurationMode",
+   "name": "Energy balance",
+   "value": "Isenthalpic"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure",
+   "value": "IP_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure type",
+   "value": "IP_Automatic_Fast"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Mode",
+   "value": "Pressure-driven (flow-driven initialisation)"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Phase",
+   "value": "Liquid"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP.Outlet specification",
+   "value": "SP.Pressure increase"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP.SP_F(1).Flowrate specification",
+   "value": "SP.SP_F(1).Mass_flowrate"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP.Specification mode",
+   "value": "SP.Flowrate"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Dynamics",
+   "value": "Dynamics_Off",
+   "active": "false"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "Flow specified"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "Flow-driven OR Pressure-driven (Flow-driven initialisation)"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "Initialisation procedure specified"
+  },
+  {
+   "tag": "Value",
+   "name": "SP.P_out_spec",
+   "value": "5.001",
+   "uom": "bar"
+  },
+  {
+   "tag": "Value",
+   "name": "SP.PI_spec",
+   "value": "0.001",
+   "uom": "bar"
+  },
+  {
+   "tag": "Value",
+   "name": "SP.SP_F(1).F",
+   "value": "2.5",
+   "uom": "kilogram_per_second"
+  },
+  {
+   "tag": "Include",
+   "name": "SP.SP_F(1).F",
+   "value": "true"
+  }
+ ],
+ "example_unit": "PC_101",
+ "example_file": "AML-ECR/Electrolyser system optimisation.gPJ-PB"
+}

@@ -1,0 +1,12 @@
+# 由 tools/p1_entities.py 生成；手工内容放 props/note。首行改成其他文字即视为人工文件，生成器不再覆盖。
+id: TAG-B03-OPT-PC-DK-AV-14
+kind: tag
+name_cn: B03_OPT_PC_DK.AV_14#
+aliases: []
+status: 未知
+note: 位号含义按缩写推定，待现场确认（docs/plan/05）。
+refs:
+  datasets:
+  - DS-B3R2L
+props:
+  dcs_name: B03_OPT_PC_DK.AV_14#

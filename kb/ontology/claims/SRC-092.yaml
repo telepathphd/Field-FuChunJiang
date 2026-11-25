@@ -1,0 +1,289 @@
+# 由 tools/p7_dwg_109j.py 生成（109J/81J96 图册 DWG 矢量文本直读；数值为图纸印刷值，含义推定见 note）
+source: SRC-092
+claims:
+- id: CLM-950001
+  subject: BLR-01
+  predicate: boiler_series
+  value: 109J
+  unit: ''
+  mode: null
+  source: SRC-092
+  locator: 109J-02锅炉总图 §一、锅炉规范
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 图纸系列号；1#、2# 炉共用
+  conflicts_with: []
+- id: CLM-950002
+  subject: BLR-02
+  predicate: boiler_series
+  value: 109J
+  unit: ''
+  mode: null
+  source: SRC-092
+  locator: 109J-02锅炉总图 §一、锅炉规范
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 图纸系列号；1#、2# 炉共用
+  conflicts_with: []
+- id: CLM-950003
+  subject: BLR-01
+  predicate: drawing_no
+  value: 109J-02
+  unit: ''
+  mode: null
+  source: SRC-092
+  locator: 109J-02锅炉总图 §一、锅炉规范
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 锅炉总图图号
+  conflicts_with: []
+- id: CLM-950004
+  subject: BLR-02
+  predicate: drawing_no
+  value: 109J-02
+  unit: ''
+  mode: null
+  source: SRC-092
+  locator: 109J-02锅炉总图 §一、锅炉规范
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 锅炉总图图号
+  conflicts_with: []
+- id: CLM-950005
+  subject: BLR-01
+  predicate: rated_steam_tph
+  value: 110
+  unit: t/h
+  mode: null
+  source: SRC-092
+  locator: 109J-02锅炉总图 §一、锅炉规范 锅炉蒸发量
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 与 SRC-067 说明书 CLM-910007/910008 的 110 t/h 一致（交叉核实通过）
+  conflicts_with: []
+- id: CLM-950006
+  subject: BLR-02
+  predicate: rated_steam_tph
+  value: 110
+  unit: t/h
+  mode: null
+  source: SRC-092
+  locator: 109J-02锅炉总图 §一、锅炉规范 锅炉蒸发量
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 与 SRC-067 说明书 CLM-910007/910008 的 110 t/h 一致（交叉核实通过）
+  conflicts_with: []
+- id: CLM-950007
+  subject: BLR-01
+  predicate: rated_steam_P_MPag
+  value: 9.8
+  unit: MPag
+  mode: null
+  source: SRC-092
+  locator: 109J-02锅炉总图 §一、锅炉规范 额定蒸汽压力
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 图纸只写 MPa；与说明书 CLM-910017/910018 的 9.8 MPag（表压）一致
+  conflicts_with: []
+- id: CLM-950008
+  subject: BLR-02
+  predicate: rated_steam_P_MPag
+  value: 9.8
+  unit: MPag
+  mode: null
+  source: SRC-092
+  locator: 109J-02锅炉总图 §一、锅炉规范 额定蒸汽压力
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 图纸只写 MPa；与说明书 CLM-910017/910018 的 9.8 MPag（表压）一致
+  conflicts_with: []
+- id: CLM-950009
+  subject: BLR-01
+  predicate: rated_steam_T_C
+  value: 540
+  unit: ℃
+  mode: null
+  source: SRC-092
+  locator: 109J-02锅炉总图 §一、锅炉规范 额定蒸汽温度
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 与说明书 CLM-910015/910016 一致
+  conflicts_with: []
+- id: CLM-950010
+  subject: BLR-02
+  predicate: rated_steam_T_C
+  value: 540
+  unit: ℃
+  mode: null
+  source: SRC-092
+  locator: 109J-02锅炉总图 §一、锅炉规范 额定蒸汽温度
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 与说明书 CLM-910015/910016 一致
+  conflicts_with: []
+- id: CLM-950011
+  subject: BLR-01
+  predicate: feedwater_T_C
+  value: 158
+  unit: ℃
+  mode: null
+  source: SRC-092
+  locator: 109J-02锅炉总图 §一、锅炉规范 给水温度
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 与说明书 CLM-910021/910022 一致；注意 3# 炉为 215℃（CLM-910078），两炉型不同
+  conflicts_with: []
+- id: CLM-950012
+  subject: BLR-02
+  predicate: feedwater_T_C
+  value: 158
+  unit: ℃
+  mode: null
+  source: SRC-092
+  locator: 109J-02锅炉总图 §一、锅炉规范 给水温度
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 与说明书 CLM-910021/910022 一致；注意 3# 炉为 215℃（CLM-910078），两炉型不同
+  conflicts_with: []
+- id: CLM-950013
+  subject: BLR-01
+  predicate: exhaust_gas_T_C
+  value: 136
+  unit: ℃
+  mode: null
+  source: SRC-092
+  locator: 109J-02锅炉总图 §一、锅炉规范 排烟温度（原图写作 ～136）
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 原图为约值（～136）；与说明书 CLM-910023/910024 的 136℃ 一致
+  conflicts_with: []
+- id: CLM-950014
+  subject: BLR-02
+  predicate: exhaust_gas_T_C
+  value: 136
+  unit: ℃
+  mode: null
+  source: SRC-092
+  locator: 109J-02锅炉总图 §一、锅炉规范 排烟温度（原图写作 ～136）
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 原图为约值（～136）；与说明书 CLM-910023/910024 的 136℃ 一致
+  conflicts_with: []
+- id: CLM-950015
+  subject: BLR-01
+  predicate: design_eff_calc_pct
+  value: 89.5
+  unit: '%'
+  mode: null
+  source: SRC-092
+  locator: 109J-02锅炉总图 §一、锅炉规范 锅炉设计效率
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 图纸写“锅炉设计效率 89.5%”；说明书 CLM-910029/910030 为“计算热效率 89.5%”，口径一致
+  conflicts_with: []
+- id: CLM-950016
+  subject: BLR-02
+  predicate: design_eff_calc_pct
+  value: 89.5
+  unit: '%'
+  mode: null
+  source: SRC-092
+  locator: 109J-02锅炉总图 §一、锅炉规范 锅炉设计效率
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 图纸写“锅炉设计效率 89.5%”；说明书 CLM-910029/910030 为“计算热效率 89.5%”，口径一致
+  conflicts_with: []
+- id: CLM-950017
+  subject: BLR-01
+  predicate: overpressure_test_MPag
+  value: 13.6
+  unit: MPag
+  mode: null
+  source: SRC-092
+  locator: 109J-02锅炉总图 §一、锅炉规范 锅炉整体水压试验压力
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 图纸原文 MPa；按整体水压试验表压取 MPag
+  conflicts_with: []
+- id: CLM-950018
+  subject: BLR-02
+  predicate: overpressure_test_MPag
+  value: 13.6
+  unit: MPag
+  mode: null
+  source: SRC-092
+  locator: 109J-02锅炉总图 §一、锅炉规范 锅炉整体水压试验压力
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 图纸原文 MPa；按整体水压试验表压取 MPag
+  conflicts_with: []
+- id: CLM-950019
+  subject: BLR-01
+  predicate: fuel
+  value: 烟煤
+  unit: ''
+  mode: null
+  source: SRC-092
+  locator: 109J-02锅炉总图 §一、锅炉规范 锅炉设计燃料
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 与说明书设计煤种一致；煤质参数见 SRC-067 煤质表
+  conflicts_with: []
+- id: CLM-950020
+  subject: BLR-02
+  predicate: fuel
+  value: 烟煤
+  unit: ''
+  mode: null
+  source: SRC-092
+  locator: 109J-02锅炉总图 §一、锅炉规范 锅炉设计燃料
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 与说明书设计煤种一致；煤质参数见 SRC-067 煤质表
+  conflicts_with: []
+- id: CLM-950021
+  subject: BLR-01
+  predicate: note_text
+  value: 109J-02 总图的锅炉规范 8 项（蒸发量/压力/温度/给水温度/排烟温度/效率/水压试验压力/燃料）与 SRC-067 说明书逐项一致，交叉核实通过
+  unit: ''
+  mode: null
+  source: SRC-092
+  locator: 109J-02锅炉总图 §一、锅炉规范
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 本图册与说明书互证，未发现冲突
+  conflicts_with: []
+- id: CLM-950022
+  subject: BLR-02
+  predicate: note_text
+  value: 109J-02 总图的锅炉规范 8 项（蒸发量/压力/温度/给水温度/排烟温度/效率/水压试验压力/燃料）与 SRC-067 说明书逐项一致，交叉核实通过
+  unit: ''
+  mode: null
+  source: SRC-092
+  locator: 109J-02锅炉总图 §一、锅炉规范
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 本图册与说明书互证，未发现冲突
+  conflicts_with: []

@@ -1,0 +1,16 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-APH-SA
+kind: eqp
+name_cn: 二次风空气预热器
+aliases: []
+status: 未知
+note: 下段→中段→上段三行程；二次热风两侧进风，具体布置由设计院确定。
+refs:
+  system:
+  - SYS-AIR
+  boiler:
+  - BLR-03
+  downstream:
+  - EQP-FURNACE
+props:
+  drawing: 152J-6(Q)

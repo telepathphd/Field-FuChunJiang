@@ -1,0 +1,58 @@
+{
+ "model": "SCR_gML",
+ "ums_version": "1",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "inlet"
+  },
+  {
+   "id": "2",
+   "port": "outlet"
+  }
+ ],
+ "specification": [
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure",
+   "value": "IP_Automatic_Fast"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "spec_SCR_efficiency.Removal specifications",
+   "value": "spec_SCR_efficiency.Removal_efficiency"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "spec_SCR_NH3.Ammonia reagent type",
+   "value": "spec_SCR_NH3.Anhydrous Ammonia"
+  },
+  {
+   "tag": "Value",
+   "name": "MIX.ms.FP(1).PD_spec",
+   "value": "0",
+   "uom": "pascal"
+  },
+  {
+   "tag": "Value",
+   "name": "SOURCE_UREA.pressure",
+   "value": "100000",
+   "uom": "pascal"
+  },
+  {
+   "tag": "Value",
+   "name": "SOURCE_UREA.SP_H.T",
+   "value": "300",
+   "uom": "kelvin"
+  },
+  {
+   "tag": "Value",
+   "name": "spec_SCR_efficiency.NOx_removal_efficiency_spec",
+   "value": "90",
+   "uom": "percent"
+  }
+ ],
+ "example_unit": "SCR",
+ "example_file": "gML Power/PCPP flowsheet.gPJ-PB"
+}

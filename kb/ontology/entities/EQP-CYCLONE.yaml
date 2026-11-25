@@ -1,0 +1,17 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-CYCLONE
+kind: eqp
+name_cn: 旋风分离器
+aliases: []
+status: 未知
+note: 中跨（跨度 6100 mm）布置；分离物料经立管进入返料器，烟气去尾部烟道。
+refs:
+  system:
+  - SYS-COMBUST
+  boiler:
+  - BLR-03
+  downstream:
+  - EQP-LOOPSEAL
+  - EQP-DUST
+props:
+  drawing: 152J-10(Q)

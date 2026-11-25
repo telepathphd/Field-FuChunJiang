@@ -1,0 +1,12 @@
+# 由 tools/p1_dcs_screens.py 生成（DCS 画面转写入库）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-NH3-TANK
+kind: eqp
+name_cn: 氨水溶液储罐（1#/2#）
+aliases: []
+status: 未知
+note: 两台并联，出口汇入氨水输送泵母管；画面有液位/压力/温度与氨泄漏浓度。
+refs:
+  system:
+  - SYS-DENOX
+props:
+  source: DCS 画面转写

@@ -1,0 +1,16 @@
+# 由 tools/p10_denox.py 生成（脱硝工艺图纸 DWG 矢量文本 + 设备清单.xls；1#/2# SNCR，2014 浙江浩普设计）
+source: SRC-132
+claims:
+- id: CLM-960018
+  subject: SYS-DENOX
+  predicate: note_text
+  value: 布置：氨区（氨水罐/卸载泵/输送泵/除盐水罐/稀释水泵/排污泵）与炉区（1#/2# 喷枪与管路）分设；外管网连接氨区与炉区；氨区设喷淋管路与氨泄漏探测；支吊架示意图与管段表给出管道支吊与管段清单
+  unit: ''
+  mode: null
+  source: SRC-132
+  locator: 脱硝布置图 平面/立面 + 图纸目录
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 具体坐标与标高在布置图转写里，未逐点入断言
+  conflicts_with: []

@@ -1,0 +1,17 @@
+# 由 tools/p1_entities.py 生成；手工内容放 props/note。首行改成其他文字即视为人工文件，生成器不再覆盖。
+id: MDL-0203CFBC-CFB0203-BPC6
+kind: model
+name_cn: CFB0203_BPC6
+aliases:
+- CFB0203_BPC6
+status: 未知
+note: ''
+refs:
+  app:
+  - RTO-0203CFBC
+props:
+  original_file: 0203CFBP_0918_2.zip
+  create_time: '2026-09-18T14:33:44.982'
+  inputs: '5'
+  outputs: '3'
+  variant: 0203CFBC__实时优化应用工程20260920102233797

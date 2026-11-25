@@ -1,0 +1,22 @@
+# 文本文件统一由 git 判定换行，二进制文件禁止 diff/合并。
+* text=auto
+
+# 二进制：图纸、模型、压缩包、Office 文档
+*.zip    binary
+*.7z     binary
+*.gz     binary
+*.pdf    binary
+*.doc    binary
+*.docx   binary
+*.xls    binary
+*.xlsx   binary
+*.dwg    binary
+*.dxf    binary
+*.onnx   binary
+*.gPJ-PB binary
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.gif    binary
+*.ico    binary
+*.pyc    binary

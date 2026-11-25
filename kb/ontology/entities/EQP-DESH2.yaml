@@ -1,0 +1,15 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-DESH2
+kind: eqp
+name_cn: 二级喷水减温器（Ø273）
+aliases: []
+status: 未知
+note: 布置在 4 路过渡管束之后、高温过热器之前。
+refs:
+  system:
+  - SYS-STEAMWATER
+  - SYS-SPRAY
+  downstream:
+  - EQP-HTSH
+props:
+  drawing: 152J-7(Q)

@@ -1,0 +1,211 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写，OCR 来源一律 待核/C）
+source: SRC-080
+claims:
+- id: CLM-930001
+  subject: SYS-STEAMWATER
+  predicate: note_text
+  value: 给水→给水操作台→省煤器→汽包→包墙/过渡受热面→低温过热器→一级喷水减温→4 路过渡管束→二级喷水减温→高温过热器→汇汽集箱→主汽阀
+  unit: ''
+  mode: null
+  source: SRC-080
+  locator: §1 主工艺流向拓扑（Mermaid）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: ''
+  conflicts_with: []
+- id: CLM-930004
+  subject: SYS-BLOWDOWN
+  predicate: branch_count
+  value: 8
+  unit: 个
+  mode: null
+  source: SRC-080
+  locator: §2 定期排污与反冲洗系统拓扑图
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 8 路 DN20 排污支管（集中下降管 2、左右水冷壁各 2、前后墙各 1）
+  conflicts_with: []
+- id: CLM-930005
+  subject: SYS-BLOWDOWN
+  predicate: valve_count
+  value: 16
+  unit: 个
+  mode: null
+  source: SRC-080
+  locator: §2 定期排污与反冲洗系统拓扑图
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 每条支路 2 只串联截止阀（14 号阀 J61Y-320 DN20）
+  conflicts_with: []
+- id: CLM-930006
+  subject: SYS-SPRAY
+  predicate: note_text
+  value: 减温水取自给水操作台，经流量计与阀 4/8/14 分别送入一、二级减温器
+  unit: ''
+  mode: null
+  source: SRC-080
+  locator: §2 节点与阀门映射表（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: ''
+  conflicts_with: []
+- id: CLM-930007
+  subject: HDR-MAIN
+  predicate: pipe_spec
+  value: Ø273 汇汽集箱；出口经主汽阀 21（Z962YP-140）
+  unit: ''
+  mode: null
+  source: SRC-080
+  locator: §2 节点与阀门映射表（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: ''
+  conflicts_with: []
+- id: CLM-930008
+  subject: HDR-MAIN
+  predicate: valve_spec
+  value: 安全阀 19（PAT-749 DN65）；反冲洗阀 13（DN50）；疏水 15（DN20）；取样 Ø16×3
+  unit: ''
+  mode: null
+  source: SRC-080
+  locator: §2 节点与阀门映射表（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: ''
+  conflicts_with: []
+- id: CLM-930009
+  subject: HDR-MAIN
+  predicate: thermocouple_count
+  value: 2
+  unit: 个
+  mode: null
+  source: SRC-080
+  locator: §2 热电偶测点配置表
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 汇汽集箱 Ø273 热电偶 2 点
+  conflicts_with: []
+- id: CLM-930010
+  subject: EQP-ECO
+  predicate: pipe_spec
+  value: 主给水 Ø194×15（t>427℃）入口；出口 8-Ø76×6 进汽包；汽包再循环 Ø76×6
+  unit: ''
+  mode: null
+  source: SRC-080
+  locator: §2 节点与阀门映射表（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: ''
+  conflicts_with: []
+- id: CLM-930011
+  subject: EQP-DRUM
+  predicate: pipe_spec
+  value: 饱和蒸汽上下两路 3-Ø133×10
+  unit: ''
+  mode: null
+  source: SRC-080
+  locator: §2 节点与阀门映射表（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: ''
+  conflicts_with: []
+- id: CLM-930012
+  subject: EQP-DRUM
+  predicate: valve_spec
+  value: 安全阀 20（PAT-74144 DN80）；紧急放水 7（DN50）；连续排污 13/14
+  unit: ''
+  mode: null
+  source: SRC-080
+  locator: §2 节点与阀门映射表（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: ''
+  conflicts_with: []
+- id: CLM-930013
+  subject: EQP-WALLSH
+  predicate: pipe_spec
+  value: 接管 3-Ø133×10（来自汽包）
+  unit: ''
+  mode: null
+  source: SRC-080
+  locator: §2 节点与阀门映射表（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: ''
+  conflicts_with: []
+- id: CLM-930014
+  subject: EQP-DESH1
+  predicate: pipe_spec
+  value: Ø273（一级喷水减温器）
+  unit: ''
+  mode: null
+  source: SRC-080
+  locator: §2 节点与阀门映射表（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: ''
+  conflicts_with: []
+- id: CLM-930015
+  subject: EQP-DESH1
+  predicate: thermocouple_count
+  value: 2
+  unit: 个
+  mode: null
+  source: SRC-080
+  locator: §2 热电偶测点配置表
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: ''
+  conflicts_with: []
+- id: CLM-930016
+  subject: EQP-DESH2
+  predicate: pipe_spec
+  value: Ø273（二级喷水减温器）
+  unit: ''
+  mode: null
+  source: SRC-080
+  locator: §2 节点与阀门映射表（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: ''
+  conflicts_with: []
+- id: CLM-930017
+  subject: EQP-DESH2
+  predicate: thermocouple_count
+  value: 2
+  unit: 个
+  mode: null
+  source: SRC-080
+  locator: §2 热电偶测点配置表
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: ''
+  conflicts_with: []
+- id: CLM-930018
+  subject: EQP-HTSH
+  predicate: pipe_spec
+  value: 出口 6-Ø159×12 接汇汽集箱
+  unit: ''
+  mode: null
+  source: SRC-080
+  locator: §2 节点与阀门映射表（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: ''
+  conflicts_with: []

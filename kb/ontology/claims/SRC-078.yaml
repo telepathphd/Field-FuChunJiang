@@ -1,0 +1,94 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写，OCR 来源一律 待核/C）
+source: SRC-078
+claims:
+- id: CLM-930038
+  subject: BLR-03
+  predicate: total_width_mm
+  value: 21100
+  unit: mm
+  mode: null
+  source: SRC-078
+  locator: §2 关键标高与尺寸数据表
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 三跨合计（9400+6100+5600）
+  conflicts_with: []
+- id: CLM-930039
+  subject: BLR-03
+  predicate: furnace_span_mm
+  value: 9400
+  unit: mm
+  mode: null
+  source: SRC-078
+  locator: §2 关键标高与尺寸数据表
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 左跨：炉膛与燃烧室
+  conflicts_with: []
+- id: CLM-930040
+  subject: BLR-03
+  predicate: cyclone_span_mm
+  value: 6100
+  unit: mm
+  mode: null
+  source: SRC-078
+  locator: §2 关键标高与尺寸数据表
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 中跨：旋风分离器与返料器
+  conflicts_with: []
+- id: CLM-930041
+  subject: BLR-03
+  predicate: tail_span_mm
+  value: 5600
+  unit: mm
+  mode: null
+  source: SRC-078
+  locator: §2 关键标高与尺寸数据表
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 右跨：尾部对流烟道
+  conflicts_with: []
+- id: CLM-930042
+  subject: BLR-03
+  predicate: top_elevation_mm
+  value: 42600
+  unit: mm
+  mode: null
+  source: SRC-078
+  locator: §2 关键标高与尺寸数据表
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 锅炉钢架顶板
+  conflicts_with: []
+- id: CLM-930043
+  subject: BLR-03
+  predicate: drum_center_elevation_mm
+  value: 38000
+  unit: mm
+  mode: null
+  source: SRC-078
+  locator: §2 关键标高与尺寸数据表
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 汽包区域标高（另一标注 39300）
+  conflicts_with: []
+- id: CLM-930044
+  subject: BLR-03
+  predicate: operating_floor_mm
+  value: 8000
+  unit: mm
+  mode: null
+  source: SRC-078
+  locator: §2 关键标高与尺寸数据表
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 主运转层
+  conflicts_with: []

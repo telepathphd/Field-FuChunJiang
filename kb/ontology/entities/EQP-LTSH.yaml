@@ -1,0 +1,14 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-LTSH
+kind: eqp
+name_cn: 低温过热器
+aliases: []
+status: 未知
+note: 带自用蒸汽阀 12、放气 17、疏水 14。
+refs:
+  system:
+  - SYS-STEAMWATER
+  downstream:
+  - EQP-DESH1
+props:
+  drawing: 152J-7(Q)

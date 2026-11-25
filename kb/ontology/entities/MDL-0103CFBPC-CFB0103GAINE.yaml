@@ -1,0 +1,17 @@
+# 由 tools/p1_entities.py 生成；手工内容放 props/note。首行改成其他文字即视为人工文件，生成器不再覆盖。
+id: MDL-0103CFBPC-CFB0103GAINE
+kind: model
+name_cn: CFB0103gainE
+aliases:
+- CFB0103gainE
+status: 未知
+note: gainE_q_ss
+refs:
+  app:
+  - RTO-0103CFBPC
+props:
+  original_file: CFB并联_B01+B03_一次风自变量_氧量_CS环境温度 _ gainE_q_ss_no_amb + placeholder_mv.zip
+  create_time: '2026-07-30T17:37:19.224'
+  inputs: '13'
+  outputs: '16'
+  variant: 0103CFBPC__实时优化应用工程20260920102354829

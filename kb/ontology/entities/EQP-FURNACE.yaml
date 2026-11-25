@@ -1,0 +1,17 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-FURNACE
+kind: eqp
+name_cn: 炉膛（燃烧室）
+aliases: []
+status: 未知
+note: 全膜式水冷壁，下部密相区、锥体、布风板与水冷风室；三跨布置的左跨（跨度 9400 mm）。
+refs:
+  system:
+  - SYS-COMBUST
+  - SYS-AIR
+  boiler:
+  - BLR-03
+  downstream:
+  - EQP-CYCLONE
+props:
+  drawing: 152J-10(Q)

@@ -1,0 +1,135 @@
+{
+ "model": "Heater_gML",
+ "ums_version": "15",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "inlet"
+  },
+  {
+   "id": "2",
+   "port": "outlet"
+  },
+  {
+   "id": "3",
+   "port": "setPort",
+   "portFirst": "1"
+  }
+ ],
+ "specification": [
+  {
+   "tag": "ConfigurationMode",
+   "name": "Calculation mode",
+   "value": "Mass_and_energy_balances_only"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HEAT.Duty specification",
+   "value": "HEAT.From bus connection"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HEAT.Low flow protection",
+   "value": "HEAT.Low_flow_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HEAT.Nominal duty type",
+   "value": "HEAT.Heater"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HEAT.Phase",
+   "value": "HEAT.Multiphase"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HEAT.Pressure drop",
+   "value": "HEAT.Pressure drop off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HEAT.Reporting",
+   "value": "HEAT.Reporting Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HEAT.Specifications",
+   "value": "HEAT.Heater_component_on"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HEAT.Thermal specification",
+   "value": "HEAT.Heat duty"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Cost calculations",
+   "value": "Cost_Off",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "HEAT.Use guess for flow-driven mode",
+   "value": "HEAT.FD_Initial_Guess_Yes",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure",
+   "value": "IP_Automatic_Fast",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Mode",
+   "value": "Flow-driven",
+   "active": "false"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "HEAT.IP_Warning_Only"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "HEAT.Mass_and_energy_balances_only"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "HEAT.Mass_and_energy_balances_only OR Design"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "HEAT.Thermal specification active"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "IP_Warning_Only"
+  },
+  {
+   "tag": "Value",
+   "name": "HEAT.PD_spec",
+   "value": "0.1",
+   "uom": "kilopascal"
+  },
+  {
+   "tag": "Value",
+   "name": "HEAT.SP_Q(1).SP_H(1).T",
+   "value": "523.15",
+   "uom": "kelvin"
+  },
+  {
+   "tag": "Include",
+   "name": "HEAT.SP_Q(1).Q",
+   "value": "false"
+  },
+  {
+   "tag": "Include",
+   "name": "HEAT.SP_Q(1).SP_H(1).T",
+   "value": "true"
+  }
+ ],
+ "example_unit": "RecycHeater",
+ "example_file": "Application areas/Carbon capture and storage/Whole chain CCS.gPJ-PB"
+}

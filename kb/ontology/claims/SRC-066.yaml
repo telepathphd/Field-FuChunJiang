@@ -1,0 +1,20 @@
+# 由 tools/p15_equipment_agreements.py 生成（1#/2# 冷渣机与床下点火技术协议；含 SRC-065/066 来源订正）
+source: SRC-066
+claims:
+- id: CLM-980029
+  subject: PLT-FCJ
+  predicate: note_text
+  value: 收资夹“1#、2#炉”下的《锅炉一二次风机和引风机返料风机技术协议》（SRC-066）与《溧阳昆仑给煤机技术协议》（SRC-065）是**溧阳市昆仑热电有限公司
+    3×150t/h 项目**的资料（供方 鞍山风机 / 徐州华能），不是本厂 1#/2# 炉（2×110t/h）的选型：风机协议为一次风机 QALG№20.5D
+    103880 m³/h / 19500 Pa / 710 kW（3 台）、二次风机 QAG-6№15.5D 85000 / 11580 / 400 kW（3
+    台）、引风机 QALY-2№25.5D 175000 / 8510 / 630 kW（6 台）、返料风机 HDSR175 1500 m³/h / 45 kPa
+    / 30 kW（6 台）；给煤机 NJG-30 2~20 t/h 6 台。这些数字**不能**当作富春江 1#/2# 的设备参数
+  unit: ''
+  mode: null
+  source: SRC-066
+  locator: §2 技术要求 2.1~2.4 + 1.1 适用范围
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 按“未确认就标未确认”处理：先按异厂模板资料来源登记，避免污染 1#/2# 风机参数
+  conflicts_with: []

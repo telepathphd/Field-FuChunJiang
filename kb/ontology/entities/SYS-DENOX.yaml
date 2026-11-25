@@ -1,0 +1,19 @@
+# 由 tools/p1_dcs_screens.py 生成（DCS 画面转写入库）；手工内容放 props/note，改首行即视为人工文件。
+id: SYS-DENOX
+kind: system
+name_cn: 脱硝系统（SNCR+SCR 公用）
+aliases: []
+status: 未知
+note: 1#~3# 炉公用：氨水卸载与储存→输送泵→三路支路（#1/#2 去 1#-6# 喷枪，#3 去 1#-8# 喷枪与 SCR）；稀释水由除盐水罐经 1#/2#
+  稀释水泵分三路与氨水混合；压缩空气由母管分三路伴喷。
+refs:
+  plant:
+  - PLT-FCJ
+  boiler:
+  - BLR-01
+  - BLR-02
+  - BLR-03
+props:
+  source: DCS 画面转写
+  medium: 氨水/稀释水/压缩空气
+  drawing: SRC-088 江苏富春江图纸-工艺.zip（脱硝工艺流程图/喷枪图/氨区与喷淋管路布置图）

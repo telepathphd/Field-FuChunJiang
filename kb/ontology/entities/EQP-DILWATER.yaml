@@ -1,0 +1,14 @@
+# 由 tools/p1_dcs_screens.py 生成（DCS 画面转写入库）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-DILWATER
+kind: eqp
+name_cn: 稀释水系统（除盐水罐 + 1#/2# 稀释水泵）
+aliases: []
+status: 未知
+note: 除盐水罐→1#/2# 稀释水泵（并联）→分三路与对应炉氨水支路混合后进喷枪。
+refs:
+  system:
+  - SYS-DENOX
+  downstream:
+  - EQP-SNCR-GUN
+props:
+  source: DCS 画面转写

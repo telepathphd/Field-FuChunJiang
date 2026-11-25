@@ -1,0 +1,210 @@
+{
+ "model": "Source_material_gML",
+ "ums_version": "9",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "outlet"
+  },
+  {
+   "id": "2",
+   "port": "setPort",
+   "portFirst": "1"
+  }
+ ],
+ "specification": [
+  {
+   "tag": "ConfigurationMode",
+   "name": "Component specification",
+   "value": "SP_F_w.Component fractions and overall flowrate"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Composition specification",
+   "value": "SP_F_w.Molar_basis"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Flowrate specification",
+   "value": "SP_F_w.Mass"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Mass accumulation",
+   "value": "Mass_accumulation_Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Mode",
+   "value": "Pressure-driven"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Pressure or flow specified",
+   "value": "Flow_specified"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP_H.Specifications",
+   "value": "SP_H.Specifications_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP_H.Thermal specification",
+   "value": "SP_H.Superheated vapour"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure",
+   "value": "IP_On",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure type",
+   "value": "IP_Automatic_Fast",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Phase",
+   "value": "Multiphase",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP_F_w.Standard_conditions",
+   "value": "SP_F_w.Standard_conditions__1atm_0C",
+   "active": "false"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "Flow specified main"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "Flowrate specification enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "Flowrate specification enabled main"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "not Flow-driven"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "SP_H.Themal specification ModeSet enabled"
+  },
+  {
+   "tag": "Value",
+   "name": "phys_prop",
+   "value": "conversion_example_physprop.pfo"
+  },
+  {
+   "tag": "Value",
+   "name": "pressure",
+   "value": "10",
+   "uom": "bar"
+  },
+  {
+   "tag": "Value",
+   "name": "SP.flow_scale",
+   "value": "10.0",
+   "default": "true",
+   "uom": "kilogram_per_second"
+  },
+  {
+   "tag": "Value",
+   "name": "SP_F_w.CALC_F_v(1).F_v",
+   "value": "1.0",
+   "default": "true",
+   "uom": "cubic_metre_per_hour"
+  },
+  {
+   "tag": "Value",
+   "name": "SP_F_w.CALC_F_v(1).F_v_std",
+   "value": "1.0",
+   "default": "true",
+   "uom": "cubic_metre_per_hour"
+  },
+  {
+   "tag": "Value",
+   "name": "SP_F_w.mass_flowrate",
+   "value": "10.0",
+   "default": "true",
+   "uom": "kilogram_per_second"
+  },
+  {
+   "tag": "DistributedValue",
+   "name": "SP_F_w.mass_fraction",
+   "dimensions": "5",
+   "uom": "kilogram_per_kilogram",
+   "datum_count": 0,
+   "sample": [],
+   "extra_attrs": {
+    "possiblyTruncated": "false"
+   }
+  },
+  {
+   "tag": "Value",
+   "name": "SP_F_w.molar_flowrate_gas_std_volumetric",
+   "value": "1.0",
+   "default": "true",
+   "uom": "standard_cubic_metre_per_hour_1atm_0degC"
+  },
+  {
+   "tag": "DistributedValue",
+   "name": "SP_F_w.molar_fraction",
+   "dimensions": "5",
+   "uom": "mole_per_mole",
+   "datum_count": 5,
+   "sample": [
+    {
+     "indices": "0",
+     "value": "0.2"
+    },
+    {
+     "indices": "1",
+     "value": "0.2"
+    },
+    {
+     "indices": "2",
+     "value": "0.2"
+    }
+   ],
+   "extra_attrs": {
+    "possiblyTruncated": "false"
+   }
+  },
+  {
+   "tag": "Value",
+   "name": "SP_H.delta_T_subcooled",
+   "value": "0",
+   "default": "true",
+   "uom": "kelvin"
+  },
+  {
+   "tag": "Value",
+   "name": "SP_H.delta_T_superheated",
+   "value": "5",
+   "uom": "kelvin"
+  },
+  {
+   "tag": "Value",
+   "name": "SP_H.T",
+   "value": "300.0",
+   "default": "true",
+   "uom": "kelvin"
+  },
+  {
+   "tag": "Include",
+   "name": "SP_F_w.mass_flowrate",
+   "value": "false"
+  }
+ ],
+ "example_unit": "Feed",
+ "example_file": "gML Control/gML Control examples.gPJ-PB"
+}

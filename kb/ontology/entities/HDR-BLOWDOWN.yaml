@@ -1,0 +1,14 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: HDR-BLOWDOWN
+kind: header
+name_cn: 定期排污汇总母管
+aliases: []
+status: 未知
+note: 汇合 8 路 DN20 排污支管，经总阀 32 排出；带反冲洗接口（阀 12）。
+refs:
+  system:
+  - SYS-BLOWDOWN
+  boiler:
+  - BLR-03
+props:
+  drawing: 152J-7(Q)

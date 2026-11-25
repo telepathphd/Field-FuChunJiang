@@ -1,0 +1,79 @@
+{
+ "model": "Blower_gML",
+ "ums_version": "1",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "axis_in"
+  },
+  {
+   "id": "2",
+   "port": "axis_out"
+  },
+  {
+   "id": "3",
+   "port": "inlet"
+  },
+  {
+   "id": "4",
+   "port": "outlet"
+  }
+ ],
+ "specification": [
+  {
+   "tag": "ConfigurationMode",
+   "name": "Boiling point range",
+   "value": "Wide range"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Cost calculations",
+   "value": "Cost_Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Design mode",
+   "value": "Design Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure",
+   "value": "IP_Design_Off_Fast"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Phase",
+   "value": "Multiphase"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP(1).Mode",
+   "value": "SP(1).Flow-driven"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP(1).Outlet specification",
+   "value": "SP(1).Pressure increase"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "THERMO.Low flow protection",
+   "value": "THERMO.Low_flow_On"
+  },
+  {
+   "tag": "Value",
+   "name": "mechanical_eff",
+   "value": "100",
+   "uom": "percent"
+  },
+  {
+   "tag": "Value",
+   "name": "SP(1).PI_spec",
+   "value": "5000",
+   "uom": "pascal"
+  }
+ ],
+ "example_unit": "Blower",
+ "example_file": "gML Power/PCPP flowsheet.gPJ-PB"
+}

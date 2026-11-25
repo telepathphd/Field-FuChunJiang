@@ -1,0 +1,91 @@
+{
+ "model": "Superheater_HRSG_gML",
+ "ums_version": "1",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "inlet_gas"
+  },
+  {
+   "id": "2",
+   "port": "inlet_steam"
+  },
+  {
+   "id": "3",
+   "port": "outlet_gas"
+  },
+  {
+   "id": "4",
+   "port": "outlet_steam"
+  }
+ ],
+ "specification": [
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure",
+   "value": "IP_Automatic_Fast"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP_superheater.Flow configuration",
+   "value": "SP_superheater.Counter-current"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP_superheater.Mode",
+   "value": "SP_superheater.Design"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP_superheater.Pressure drop_steam",
+   "value": "SP_superheater.Pressure drop_steam"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP_superheater.Pressure drop_water",
+   "value": "SP_superheater.Pressure drop_gas"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP_superheater.SP_H.Thermal specification_steam",
+   "value": "SP_superheater.SP_H.Temperature"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP_superheater.Thermal specification",
+   "value": "SP_superheater.Steam side specification"
+  },
+  {
+   "tag": "Value",
+   "name": "SP_superheater.DP_steam",
+   "value": "1",
+   "uom": "bar"
+  },
+  {
+   "tag": "Value",
+   "name": "SP_superheater.SP_H.T",
+   "value": "     847.157",
+   "uom": "kelvin"
+  },
+  {
+   "tag": "DistributedValue",
+   "name": "SP_superheater.U",
+   "dimensions": "2",
+   "uom": "watt_per_square_metre_kelvin",
+   "datum_count": 2,
+   "sample": [
+    {
+     "indices": "0",
+     "value": "33.333"
+    },
+    {
+     "indices": "1",
+     "value": "33.333"
+    }
+   ]
+  }
+ ],
+ "example_unit": "Superheater",
+ "example_file": "Application areas/Carbon capture and storage/Whole chain CCS.gPJ-PB"
+}

@@ -1,0 +1,16 @@
+# 由 tools/p1_entities.py 生成；手工内容放 props/note。首行改成其他文字即视为人工文件，生成器不再覆盖。
+id: GRP-0102
+kind: group
+name_cn: 1#+2# 炉组合
+aliases:
+- '0102'
+status: 运行
+note: RTO 优化应用按炉组合部署，组合内的炉共用一次优化任务。
+refs:
+  boilers:
+  - BLR-01
+  - BLR-02
+  plant:
+  - PLT-FCJ
+props:
+  code: '0102'

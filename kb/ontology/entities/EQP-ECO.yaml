@@ -1,0 +1,16 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-ECO
+kind: eqp
+name_cn: 省煤器
+aliases: []
+status: 未知
+note: 给水经省煤器后以 8-Ø76×6 进入汽包；汽包经 Ø76×6 再循环管回省煤器。
+refs:
+  system:
+  - SYS-STEAMWATER
+  boiler:
+  - BLR-03
+  downstream:
+  - EQP-DRUM
+props:
+  drawing: 152J-7(Q)

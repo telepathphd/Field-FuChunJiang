@@ -1,0 +1,20 @@
+# 由 tools/p1_entities.py 生成；手工内容放 props/note。首行改成其他文字即视为人工文件，生成器不再覆盖。
+id: RTO-0103CFBPC
+kind: app
+name_cn: 0103CFBPC
+aliases:
+- 0103CFBPC
+status: 运行
+note: 厂家实时优化应用工程导出（off_*.csv 配置 + ONNX 模型）。
+refs:
+  boilers:
+  - BLR-01
+  - BLR-03
+  plant:
+  - PLT-FCJ
+  group:
+  - GRP-0103
+props:
+  family: 优化+控制
+  app_name: 0103CFBPC
+  variants: 0103CFBPC__实时优化应用工程20260920102354829

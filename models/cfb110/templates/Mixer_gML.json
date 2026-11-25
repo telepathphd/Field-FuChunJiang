@@ -1,0 +1,177 @@
+{
+ "model": "Mixer_gML",
+ "ums_version": "9",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "inlet",
+   "portFirst": "1"
+  },
+  {
+   "id": "2",
+   "port": "inlet",
+   "portFirst": "2"
+  },
+  {
+   "id": "3",
+   "port": "outlet"
+  }
+ ],
+ "specification": [
+  {
+   "tag": "ConfigurationMode",
+   "name": "Design",
+   "value": "Design_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Dynamics",
+   "value": "Dynamics_Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure",
+   "value": "IP_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure type",
+   "value": "IP_Automatic_Fast"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Mode",
+   "value": "Pressure-driven (flow-driven initialisation)"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Low flow protection",
+   "value": "ms.Low_flow_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Number of outlets",
+   "value": "ms.Single outlet"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Outlet pressure drop",
+   "value": "ms.Outlet_pressure_drop_Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Phase",
+   "value": "ms.Multiphase"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Pressure specification",
+   "value": "ms.Minimum of inlet pressures"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Shape",
+   "value": "ms.SIZE(1).Abstract shape"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.SP_HT.Specification",
+   "value": "ms.SP_HT.holdup_solid_dynamics_Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Specification",
+   "value": "ms.mixer_splitter_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Thermal specification",
+   "value": "ms.Adiabatic operation"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initial conditions",
+   "value": "Steady_state",
+   "active": "false"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Design off OR Dynamics off"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Design_On"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Dynamics_Off"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Enable Sphere option"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Flow-driven OR Design off OR Dynamics off"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.IP options enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Multiphase Option enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.No outlets as initial guess"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.No outlets ModeSet enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Not specified here Options enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Pressure specification ModeSet enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Pressure specification on Initial Guesses tab"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Pressure specification_Not_specified_here Option enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Pressure-driven (flow-driven initialisation)"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Pressure-driven (flow-driven initialisation) AND (Design off OR Dynamics off)"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Robust IP option enabled"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.SIZE(1).SHAPE_GEOM_LEVEL(1).A",
+   "value": "0.5",
+   "uom": "square_metre"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.SIZE(1).SHAPE_GEOM_LEVEL(1).V",
+   "value": "0.2",
+   "uom": "cubic_metre"
+  }
+ ],
+ "example_unit": "Mixer",
+ "example_file": "gML Control/gML Control examples.gPJ-PB"
+}

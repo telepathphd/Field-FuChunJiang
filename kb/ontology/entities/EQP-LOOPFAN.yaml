@@ -1,0 +1,15 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-LOOPFAN
+kind: eqp
+name_cn: 流化风机（罗茨风机，含备用）
+aliases: []
+status: 未知
+note: 为返料箱提供返料风与松动风。
+refs:
+  system:
+  - SYS-AIR
+  - SYS-COMBUST
+  downstream:
+  - EQP-LOOPSEAL
+props:
+  drawing: 152J-10(Q)

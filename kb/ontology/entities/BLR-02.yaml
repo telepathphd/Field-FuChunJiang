@@ -1,0 +1,12 @@
+# 由 tools/p1_entities.py 生成；手工内容放 props/note。首行改成其他文字即视为人工文件，生成器不再覆盖。
+id: BLR-02
+kind: boiler
+name_cn: 2#循环流化床锅炉
+aliases: []
+status: 运行
+note: 铭牌与运行限值来自说明书 docx / 运行规程（2026-11-25）；109J、81J96 图册 11 张 DWG 已于 2026-11-26 转矢量文本并数字化（SRC-091~112）；热力计算书、水循环/阻力计算书仍缺。
+refs:
+  plant:
+  - PLT-FCJ
+props:
+  type: CFB

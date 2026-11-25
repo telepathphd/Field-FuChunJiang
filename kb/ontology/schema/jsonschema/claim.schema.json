@@ -1,0 +1,119 @@
+{
+ "$defs": {
+  "ClaimStatus": {
+   "enum": [
+    "待核",
+    "采用",
+    "弃用",
+    "冲突"
+   ],
+   "title": "ClaimStatus",
+   "type": "string"
+  },
+  "Confidence": {
+   "description": "A 实测或铭牌；B 设计文件或配置导出；C 平衡/推算；D 估计。",
+   "enum": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "title": "Confidence",
+   "type": "string"
+  }
+ },
+ "additionalProperties": false,
+ "properties": {
+  "id": {
+   "title": "Id",
+   "type": "string"
+  },
+  "subject": {
+   "title": "Subject",
+   "type": "string"
+  },
+  "predicate": {
+   "title": "Predicate",
+   "type": "string"
+  },
+  "value": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "integer"
+    },
+    {
+     "type": "number"
+    }
+   ],
+   "title": "Value"
+  },
+  "unit": {
+   "default": "",
+   "title": "Unit",
+   "type": "string"
+  },
+  "mode": {
+   "anyOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "null"
+    }
+   ],
+   "default": null,
+   "title": "Mode"
+  },
+  "source": {
+   "title": "Source",
+   "type": "string"
+  },
+  "locator": {
+   "title": "Locator",
+   "type": "string"
+  },
+  "confidence": {
+   "$ref": "#/$defs/Confidence"
+  },
+  "status": {
+   "$ref": "#/$defs/ClaimStatus",
+   "default": "待核"
+  },
+  "extracted_by": {
+   "default": "脚本",
+   "enum": [
+    "人工",
+    "脚本",
+    "LLM"
+   ],
+   "title": "Extracted By",
+   "type": "string"
+  },
+  "note": {
+   "default": "",
+   "title": "Note",
+   "type": "string"
+  },
+  "conflicts_with": {
+   "items": {
+    "type": "string"
+   },
+   "title": "Conflicts With",
+   "type": "array"
+  }
+ },
+ "required": [
+  "id",
+  "subject",
+  "predicate",
+  "value",
+  "source",
+  "locator",
+  "confidence"
+ ],
+ "title": "Claim",
+ "type": "object"
+}

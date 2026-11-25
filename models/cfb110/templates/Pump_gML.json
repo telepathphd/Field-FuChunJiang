@@ -1,0 +1,236 @@
+{
+ "model": "Pump_gML",
+ "ums_version": "16",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "axis_in"
+  },
+  {
+   "id": "2",
+   "port": "axis_out"
+  },
+  {
+   "id": "3",
+   "port": "inlet"
+  },
+  {
+   "id": "4",
+   "port": "outlet"
+  },
+  {
+   "id": "5",
+   "port": "setPort",
+   "portFirst": "1"
+  }
+ ],
+ "specification": [
+  {
+   "tag": "ConfigurationMode",
+   "name": "Calculation mode",
+   "value": "Mass_and_energy_balances_only"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Cost calculations",
+   "value": "Cost_Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure",
+   "value": "IP_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure type",
+   "value": "IP_Automatic_Fast"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Mode",
+   "value": "Pressure-driven (flow-driven initialisation)"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Pressure/flow propagation",
+   "value": "Upstream and downstream pressures"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP(1).Outlet initial guess specification",
+   "value": "SP(1).Pressure outlet IG"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP(1).Outlet specification (Upstream and downstream pressures)",
+   "value": "SP(1).Flowrate"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP(1).SP_F(1).Flowrate specification",
+   "value": "SP(1).SP_F(1).Mass_flowrate"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Dynamics",
+   "value": "Dynamics_Off",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "interpolation_methods(1).Clip efficiency",
+   "value": "interpolation_methods(1).Clip efficiency: No",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "interpolation_methods(1).Extrapolate efficiency",
+   "value": "interpolation_methods(1).Extrapolate efficiency: Yes",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "interpolation_methods(1).Performance curve flowrate basis",
+   "value": "interpolation_methods(1).Volumetric_m3hr",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "interpolation_methods(1).Performance curve head basis",
+   "value": "interpolation_methods(1).Head (m)",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "interpolation_methods(1).Performance curve specification",
+   "value": "interpolation_methods(1).2-D (Head and efficiency based on flowrate and speed)",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "interpolation_methods(1).Performance curve speed basis",
+   "value": "interpolation_methods(1).Revolutions per minute (RPM)",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "interpolation_methods(1).Performance curve thermodynamic basis",
+   "value": "interpolation_methods(1).Isentropic",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Mechanical losses",
+   "value": "mech_eff",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Pump speed",
+   "value": "Maps - Perfect control",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP(1).Outlet specification",
+   "value": "SP(1).Pressure outlet",
+   "active": "false"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "Design Off OR Maps - Perfect control"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "Initialisation procedure ModeSet enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "NOT Flow-driven AND SP(1).Specifications On"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "Pressure-driven (flow-driven initialisation) AND (Design Off OR interpolation_methods(1).Maps - Perfect control)"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "Pressure-driven (flow-driven initialisation) AND Design Off"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "SP(1).NOT Flow-driven"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "SP(1).Outlet specification (Upstream and downstream pressures) ModeSet enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "SP(1).Outlet/inlet specification ModeSets enabled (externally)"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "SP(1).Power Mode enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "SP(1).Pressure increase Mode enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "SP(1).Pressure increase Mode enabled (externally)"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "SP(1).Pressure ratio Mode enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "SP(1).Pressure-driven (flow-driven initialisation)"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "SP(1).SP_F(1).Specifications On"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "SP(1).Specifications On"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "SP(1).Upstream and downstream pressures"
+  },
+  {
+   "tag": "Value",
+   "name": "axis_in.nu",
+   "value": "16.4752",
+   "uom": "hertz_of_angular_velocity"
+  },
+  {
+   "tag": "Value",
+   "name": "mechanical_eff",
+   "value": "89",
+   "uom": "percent"
+  },
+  {
+   "tag": "Value",
+   "name": "SP(1).P_out_spec",
+   "value": "20",
+   "uom": "bar"
+  },
+  {
+   "tag": "Value",
+   "name": "SP(1).SP_F(1).F",
+   "value": "3.90393",
+   "uom": "kilogram_per_second"
+  },
+  {
+   "tag": "Include",
+   "name": "SP(1).SP_F(1).F",
+   "value": "false"
+  }
+ ],
+ "example_unit": "BP4",
+ "example_file": "gML Separations - Membranes/Reverse osmosis seawater desalination.gPJ-PB"
+}

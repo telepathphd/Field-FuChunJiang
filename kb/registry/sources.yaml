@@ -1,0 +1,1424 @@
+# 来源登记表（由 tools/p1_registry.py 生成，不要手改）
+# 断言通过 SRC-id#定位 指向本表；目录型来源的 sha256 是清单哈希；编号稳定不重排。
+{
+ "generated_by": "tools/p1_registry.py",
+ "generated_at": "2026-11-26T06:10:19",
+ "scan_roots": [
+  "热电0821",
+  "模型开发清单收集2.zip",
+  "raw/extracted/model_dev_list",
+  "raw/extracted/nested"
+ ],
+ "sources": [
+  {
+   "id": "SRC-001",
+   "path": "模型开发清单收集2.zip",
+   "kind": "archive",
+   "bytes": 768781621,
+   "sha256": "bd84814ec13eac4c4b2fbfe606b4f6ba0ceb57f8f909d686d81a1ba1db32edf8",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-002",
+   "path": "热电0821/9.20日志02/0203CFBPC/2026-09-20",
+   "kind": "logdir",
+   "bytes": 676877821,
+   "sha256": "8d8b37a810781dbff3bb179c444133602bb2ff6c1f9bbab4c9b9f67b60f60cc3",
+   "note": "目录哈希=sha256(排序后 name:size 行)，共 8 个日志",
+   "files": 8,
+   "locator": "#dir"
+  },
+  {
+   "id": "SRC-003",
+   "path": "热电0821/9.20日志02/0203CFBP/2026-09-20",
+   "kind": "logdir",
+   "bytes": 676523613,
+   "sha256": "bf8c83829f31b16bfe301e2df3aca116d19ac29c61c029ed76d9e2821893ef8e",
+   "note": "目录哈希=sha256(排序后 name:size 行)，共 8 个日志",
+   "files": 8,
+   "locator": "#dir"
+  },
+  {
+   "id": "SRC-004",
+   "path": "热电0821/9.19日志/0203c/2026-09-19",
+   "kind": "logdir",
+   "bytes": 656028031,
+   "sha256": "02cec8cfd38e0d525da99d655fa4c9fda3e60703759d4317724d6d787c56810e",
+   "note": "目录哈希=sha256(排序后 name:size 行)，共 8 个日志",
+   "files": 8,
+   "locator": "#dir"
+  },
+  {
+   "id": "SRC-005",
+   "path": "热电0821/2026-08-19.zip",
+   "kind": "archive",
+   "bytes": 613714145,
+   "sha256": "7e8a78b4fc860feec83d484d9043b0a50a7cea95b42930cc551a1102c9582ad7",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-006",
+   "path": "热电0821/9.19日志/0203c/2026-09-18",
+   "kind": "logdir",
+   "bytes": 579246437,
+   "sha256": "48b27a5a5447248e54a383fc84f01e5166a9b2a218eba445c4621ef7f781de4a",
+   "note": "目录哈希=sha256(排序后 name:size 行)，共 9 个日志",
+   "files": 9,
+   "locator": "#dir"
+  },
+  {
+   "id": "SRC-007",
+   "path": "热电0821/0203BC日志/2026-09-19",
+   "kind": "logdir",
+   "bytes": 554810733,
+   "sha256": "41c21078f6172822d1d6c0e9e46aaf0d9b41ed854c2823a91b9c002685b6f679",
+   "note": "目录哈希=sha256(排序后 name:size 行)，共 7 个日志",
+   "files": 7,
+   "locator": "#dir"
+  },
+  {
+   "id": "SRC-008",
+   "path": "热电0821/0203B日志/2026-09-19",
+   "kind": "logdir",
+   "bytes": 554561602,
+   "sha256": "be467d8d7d81f9a0f7a0d6253229ad40ce25f46d5cff5c60e0ff7ea3d461976c",
+   "note": "目录哈希=sha256(排序后 name:size 行)，共 7 个日志",
+   "files": 7,
+   "locator": "#dir"
+  },
+  {
+   "id": "SRC-009",
+   "path": "热电0821/0203CFBP_0916.zip",
+   "kind": "archive",
+   "bytes": 435733148,
+   "sha256": "371e310550baf9e31fcebe0c0929c8028236d40e11ecbd89e477f553a2c424cd",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-010",
+   "path": "热电0821/0203BPC/2026-09-18",
+   "kind": "logdir",
+   "bytes": 417303598,
+   "sha256": "ff0e32b6143f53fd0589bd3f6d6bc2f56c54bb9289b80c8b426c744e36fa8861",
+   "note": "目录哈希=sha256(排序后 name:size 行)，共 7 个日志",
+   "files": 7,
+   "locator": "#dir"
+  },
+  {
+   "id": "SRC-011",
+   "path": "热电0821/9.19日志/0203c/2026-09-20",
+   "kind": "logdir",
+   "bytes": 322182861,
+   "sha256": "f3f769a73b3c357ce7e7d9bf49f7c9c6fc7e8d8153bd95133a6b769fe5408064",
+   "note": "目录哈希=sha256(排序后 name:size 行)，共 4 个日志",
+   "files": 4,
+   "locator": "#dir"
+  },
+  {
+   "id": "SRC-012",
+   "path": "热电0821/0203BP/2026-09-18",
+   "kind": "logdir",
+   "bytes": 233485236,
+   "sha256": "ac77789e436cc44d3d0ba34f90fa21b78e8093c4c60c5171babb4d1dbb871712",
+   "note": "目录哈希=sha256(排序后 name:size 行)，共 5 个日志",
+   "files": 5,
+   "locator": "#dir"
+  },
+  {
+   "id": "SRC-013",
+   "path": "热电0821/9.20日志02.zip",
+   "kind": "archive",
+   "bytes": 123331656,
+   "sha256": "0671bef706508c14587b3f86b86640169af4c999c1c1e2e59461a2412ef74cd3",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-014",
+   "path": "热电0821/0203CFBP日志.zip",
+   "kind": "archive",
+   "bytes": 121250999,
+   "sha256": "7a8583fe9f49ae6a51a663f3e4294655411d6cc4638a56f6c1e9743888326689",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-015",
+   "path": "热电0821/9.20日志.zip",
+   "kind": "archive",
+   "bytes": 105086113,
+   "sha256": "a58dc6f31410aaa35d774bc638b979d5d5fa9c02cc87903524273032ab4a6783",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-016",
+   "path": "热电0821/9.19W.zip",
+   "kind": "archive",
+   "bytes": 89116094,
+   "sha256": "9fe18ca61befe631fe80b7872bec50e2d8e1b3fb93715ce47bb7ed3c9df7c924",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-017",
+   "path": "热电0821/9.19日志.zip",
+   "kind": "archive",
+   "bytes": 59504831,
+   "sha256": "b8db4e9529cbc7f772a4aa3e3836c23e28d8fbb6ae6721167acec31e5dbb98e4",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-018",
+   "path": "热电0821/9.19日志(1).zip",
+   "kind": "archive",
+   "bytes": 35353852,
+   "sha256": "f2bb98cac0c7b668258edc618fcf02c75454e24a29abd71ec618688a30d8510c",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-019",
+   "path": "热电0821/脱硫Hysys0716版本-无log-工程.zip",
+   "kind": "archive",
+   "bytes": 26650581,
+   "sha256": "28a6be25cb0ef9563f9bcf4655fa20864a7d3275821a8722d449248481fd269d",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-020",
+   "path": "热电0821/B2 RTO L数据/B2R1L 2026.08.26.14.00.00-2026.09.16.14.00.00.csv",
+   "kind": "dataset",
+   "bytes": 21410391,
+   "sha256": "cd714a0f0b8c2a15952402b9aebb6156d7513405aca231683025f4892a81335b",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-021",
+   "path": "热电0821/B2 RTO L数据/B2R2L 2026.08.26.14.00.00-2026.09.16.14.00.00.csv",
+   "kind": "dataset",
+   "bytes": 21410391,
+   "sha256": "141504bd9203b738e1f5bef9a0b81f1a8744b81f8f1abc55798804ce05d10e9d",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-022",
+   "path": "热电0821/B3 RTO L数据/B3R1L 2026.08.26.14.00.00-2026.09.16.14.00.00.csv",
+   "kind": "dataset",
+   "bytes": 21410391,
+   "sha256": "30b6395ac41439ad42eda57991f47a9c3619f3c62878d577e45831766abc220b",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-023",
+   "path": "热电0821/B3 RTO L数据/B3R2L 2026.08.26.14.00.00-2026.09.16.14.00.00.csv",
+   "kind": "dataset",
+   "bytes": 21410391,
+   "sha256": "dd94adba5dfe8b58e36dfe92fb8821bd3b5a50a8b4354fa4455fe7793f8c9418",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-024",
+   "path": "热电0821/B3 RTO L数据/B3R3L 2026.08.26.14.00.00-2026.09.16.14.00.00.csv",
+   "kind": "dataset",
+   "bytes": 21410391,
+   "sha256": "892b6bf684f611c30f8f6251b9e78a94385264b39cdaf8f61559c735e9466e9e",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-025",
+   "path": "热电0821/B2 RTO L数据/B2R3L 2026.08.26.14.00.00-2026.09.16.14.00.00.csv",
+   "kind": "dataset",
+   "bytes": 21410339,
+   "sha256": "58daa43993fc1231a47bb5ad1ea1d970155bc2c5c636e0c1109658ad017f0f4e",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-026",
+   "path": "热电0821/9.20模型01(1).zip",
+   "kind": "archive",
+   "bytes": 4497254,
+   "sha256": "910a36008449eeb416e9b4bddc8e795f0cac613ff7ca7f12cedaf5ffc7436d82",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-027",
+   "path": "热电0821/实时优化应用工程20260916102733163.zip",
+   "kind": "archive",
+   "bytes": 3038434,
+   "sha256": "3591c16c183f3665fbdd6a6bdfe97607db57b1b38fa926753c2de98ba34f4b99",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-028",
+   "path": "热电0821/full.csv",
+   "kind": "dataset",
+   "bytes": 3022380,
+   "sha256": "ca86a4c2a7fb630c45a9c98fef5011599439841ecbda9a91a42d303a1f418987",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-029",
+   "path": "热电0821/实时优化应用工程20260920102145709_online_adapt.zip",
+   "kind": "archive",
+   "bytes": 1886528,
+   "sha256": "a8b55a24260cf465c28254649473ca34e8906b1e02516b9acce7d4d6a24420bd",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-030",
+   "path": "热电0821/模型文件/0203CFBP/实时优化应用工程20260920102145709_online_adapt.zip",
+   "kind": "archive",
+   "bytes": 1886528,
+   "sha256": "dae560a57b258bb248768e7fa9c280c8aa0f13d551ebbbbe57d66ba8dda71ac4",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-031",
+   "path": "热电0821/实时优化应用工程20260918154827665_online_adapt.zip",
+   "kind": "archive",
+   "bytes": 1878040,
+   "sha256": "7750ee37e441a5dd000f923e7d044d52607adeb2e883ff12cbf7304249aac4fc",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-032",
+   "path": "热电0821/9.20日志02/0203CFBPC/实时优化应用工程20260920172821195.zip",
+   "kind": "archive",
+   "bytes": 1872115,
+   "sha256": "b56074dcbfe9d0417870defda29b8a765cc4b9833296fbf0e41a141c53114ba9",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-033",
+   "path": "热电0821/模型文件/0203CFBC/实时优化应用工程20260920102233797.zip",
+   "kind": "archive",
+   "bytes": 1871959,
+   "sha256": "807b3e111c56086721fa34fae09aa727cb950ac41bdaa0b0476019d3479e6223",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-034",
+   "path": "热电0821/模型文件/0203CFBP/实时优化应用工程20260920102145709.zip",
+   "kind": "archive",
+   "bytes": 1862864,
+   "sha256": "50dd6cf175129613a96daa311bd72ad0ee576222be647b28563c62becb1f5854",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-035",
+   "path": "热电0821/9.20日志02/0203CFBP/实时优化应用工程20260920172748842.zip",
+   "kind": "archive",
+   "bytes": 1862642,
+   "sha256": "ee37c2a688338e79dbec5e3861e41051307b89651d826a6871912e759111e924",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-036",
+   "path": "热电0821/实时优化应用工程20260918154827665_online_fit.zip",
+   "kind": "archive",
+   "bytes": 1861375,
+   "sha256": "943a3d84f60495cc6e36c0de22bfb76853229f28dabb19ff46506a1f6157941c",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-037",
+   "path": "热电0821/实时优化应用工程20260918154827665.zip",
+   "kind": "archive",
+   "bytes": 1854222,
+   "sha256": "5813f219c16c6ae304ce9526f6f32ad8d74ed8c5eecd743753dd758f669e703e",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-038",
+   "path": "热电0821/实时优化应用工程20260825170743532.zip",
+   "kind": "archive",
+   "bytes": 1244070,
+   "sha256": "9be9121d6e8c0b660e8f93667d38ede65f52ae0cdf49003bb3a47fa76b1f054d",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-039",
+   "path": "热电0821/实时优化应用工程20260825113211634.zip",
+   "kind": "archive",
+   "bytes": 1241695,
+   "sha256": "759940cbe72997fd6bcd5df82cee65a77c89aa340436f86d657e8c4adebc4a09",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-040",
+   "path": "热电0821/实时优化应用工程20260824144221693.zip",
+   "kind": "archive",
+   "bytes": 835480,
+   "sha256": "5d55be064166156ffa5fc2632270edd29f7982e32d96b79dbb54e8b5330e28c7",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-041",
+   "path": "热电0821/实时优化应用工程20260824182236387.zip",
+   "kind": "archive",
+   "bytes": 331634,
+   "sha256": "e93ca4cae48f97b12d9746b6af82e882ebbbb7a028ff7941c753b292efed2cc7",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-042",
+   "path": "热电0821/模型文件/0103CFBP/实时优化应用工程20260920102310749.zip",
+   "kind": "archive",
+   "bytes": 311341,
+   "sha256": "2e27c9d240e393ca45efc11f6d0f0b74b60dcc3561ace2edfc91b971e3bdd6a7",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-043",
+   "path": "热电0821/模型文件/0103CFBPC/实时优化应用工程20260920102354829.zip",
+   "kind": "archive",
+   "bytes": 300899,
+   "sha256": "af8b231c8ed4a607e168fcd0b8e6301d12e0e7a9a567cc6aa2eb93175a5a93b2",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-044",
+   "path": "热电0821/9.20模型01.zip",
+   "kind": "archive",
+   "bytes": 147815,
+   "sha256": "66b000b861c8a5453f9b3595f5420d98140dbb195df334a88badb63fb7f4a651",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-045",
+   "path": "热电0821/模型文件/0123CFBPC/实时优化应用工程20260920100718535.zip",
+   "kind": "archive",
+   "bytes": 45939,
+   "sha256": "efa491bb600925ad1666b1dd52394fe11152d7a11109b7cac0cf07c482ac09e3",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-046",
+   "path": "热电0821/模型文件/0123CFBPC/实时优化应用工程20260920100718535_comm.zip",
+   "kind": "archive",
+   "bytes": 45848,
+   "sha256": "50a4b17a10ca49c0529fb3b09bcf76fa6f1fa19d95605a2b5d67be981972145e",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-047",
+   "path": "热电0821/模型文件/0123CFBP/实时优化应用工程20260920100611429.zip",
+   "kind": "archive",
+   "bytes": 39911,
+   "sha256": "392a305bdcf8a5885e73d95df6af4b42a7f596f53941683913e29cadff02620a",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-048",
+   "path": "热电0821/模型文件/0123CFBP/实时优化应用工程20260920100611429_comm.zip",
+   "kind": "archive",
+   "bytes": 39812,
+   "sha256": "595c7e4e96d7057dcbfdf9f860ee515e6f2e1c8e51084c55b2bcab07612dc489",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-049",
+   "path": "热电0821/模型文件/0102CFBPC/实时优化应用工程20260920100549088.zip",
+   "kind": "archive",
+   "bytes": 31529,
+   "sha256": "79fdaa78159c2dd9bd5b73e69e1bcfb079f49cf98f2fe0e9fe4ff719ca39b052",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-050",
+   "path": "热电0821/0123BC控制器/实时优化应用工程20260919210454493.zip",
+   "kind": "archive",
+   "bytes": 30884,
+   "sha256": "94a19a4e1ae9afa5528a704a66fa44a35fb8f38e06f8452b43e098e9927df390",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-051",
+   "path": "热电0821/模型文件/0102CFBP/实时优化应用工程20260920100444277.zip",
+   "kind": "archive",
+   "bytes": 27852,
+   "sha256": "0e7cb1f5c4f297fcd89fc2b37d2f27074c403dbf743cc8a9828e6da19f1baad4",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-052",
+   "path": "热电0821/模型文件/0102CFBP/实时优化应用工程20260920100444277_comm.zip",
+   "kind": "archive",
+   "bytes": 27754,
+   "sha256": "081397d4b048e01f3219cf99e5d868bf7ddde57d06d1d1e516191d1665798049",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-053",
+   "path": "热电0821/0102BC控制器/实时优化应用工程20260919205716253.zip",
+   "kind": "archive",
+   "bytes": 25625,
+   "sha256": "305cf8c4f7de6f59cb9335c7d7d630c7794821b5449bc5b84c9a3ac9ad7cab60",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-054",
+   "path": "热电0821/0123B控制器/实时优化应用工程20260919210134405.zip",
+   "kind": "archive",
+   "bytes": 24850,
+   "sha256": "9e6a17fa025c1a5eea5ce331fa12029138cf16820ceab4845227a57f32bf9834",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-055",
+   "path": "热电0821/0102B控制器/实时优化应用工程20260919205630631.zip",
+   "kind": "archive",
+   "bytes": 21984,
+   "sha256": "daa8e1eb544ba9d7e4724898c9baa7877514d8a7ca83a8c5e2ac11104104cc86",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-056",
+   "path": "热电0821/Model_CFBB010203_20260919.zip",
+   "kind": "archive",
+   "bytes": 8685,
+   "sha256": "0a1ed830341afe08ced5e923d36124546651e67cef4a292da8ea4cf43dbee32f",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-057",
+   "path": "热电0821/Model_CFBB0102_20260919.zip",
+   "kind": "archive",
+   "bytes": 6118,
+   "sha256": "0e8ef35da7b367edb43651aec89fa4a977d2e1efe9b3d30f6b9f29470896895c",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-058",
+   "path": "热电0821/Model_CFBB0103_20260919.zip",
+   "kind": "archive",
+   "bytes": 6111,
+   "sha256": "1840f7e7228c050577fbb3cd7199bdc81dc3b59c0bd3cdf74216a1a34b3b4907",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-059",
+   "path": "热电0821/Model_CFBB0203_原点分段_20260919.zip",
+   "kind": "archive",
+   "bytes": 6095,
+   "sha256": "db6be1e0bdc0039173bafd019358cb9c6446693602324a4d0dfffa71d4d57264",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-060",
+   "path": "热电0821/实时优化应用工程20260824141435605.zip",
+   "kind": "archive",
+   "bytes": 0,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-061",
+   "path": "raw/extracted/model_dev_list/模型开发清单收集/模型开发收资清单(2).xls",
+   "kind": "sheet",
+   "bytes": 26624,
+   "sha256": "3926e963ca729cff88ffe44d915facf21ee5c1f5814824830d8ecee54636940d",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-062",
+   "path": "raw/extracted/model_dev_list/模型开发清单收集/智慧电厂收集资料/1#、2#炉/冷渣机技术协议供参考（江苏富春江发）.doc",
+   "kind": "document",
+   "bytes": 144942,
+   "sha256": "3c00b62b56375b974c472080f26f63aaf0979c0df0459b97ff77cc1b321b66ac",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-063",
+   "path": "raw/extracted/model_dev_list/模型开发清单收集/智慧电厂收集资料/1#、2#炉/冷渣机技术协议供参考（江苏富春江发）.docx",
+   "kind": "document",
+   "bytes": 51398,
+   "sha256": "8048afb591def7cafb7b87f2f7fb04250a5a67aa9c0781abe2ff3af4ab8e8858",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-064",
+   "path": "raw/extracted/model_dev_list/模型开发清单收集/智慧电厂收集资料/1#、2#炉/床下点火说明.docx",
+   "kind": "document",
+   "bytes": 125973,
+   "sha256": "0f6e405af62041bddffb32e48ce402cb14170a67fc40f1228a58d88db3bcbfb6",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-065",
+   "path": "raw/extracted/model_dev_list/模型开发清单收集/智慧电厂收集资料/1#、2#炉/溧阳昆仑给煤机技术协议[2]20120518.docx",
+   "kind": "document",
+   "bytes": 50467,
+   "sha256": "0aa7d20768e0d5f98cdb6bf5d050cbf5e8581b11e5075824cb5ceeba92360c3f",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-066",
+   "path": "raw/extracted/model_dev_list/模型开发清单收集/智慧电厂收集资料/1#、2#炉/锅炉一二次风机和引风机返料风机技术协议(最终)20110331.docx",
+   "kind": "document",
+   "bytes": 83388,
+   "sha256": "6967b0b998f30866fe3d8206365dcdb5eea2e933bd835ece9dd7b0f4a8699695",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-067",
+   "path": "raw/extracted/model_dev_list/模型开发清单收集/智慧电厂收集资料/1#、2#炉/锅炉说明书.docx",
+   "kind": "document",
+   "bytes": 258732,
+   "sha256": "e5c53487fb00bbf3ec9c3bc60a26f2d886b5389dee091fe079607821f0d3c850",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-068",
+   "path": "raw/extracted/model_dev_list/模型开发清单收集/智慧电厂收集资料/3#炉/152J-JS15(Q)安全阀说明书.XLS",
+   "kind": "sheet",
+   "bytes": 286720,
+   "sha256": "6b76f547bbdb4ce3f54056f04708e18cf1cb9b88ccfe937faf110bdbf3c15a26",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-069",
+   "path": "raw/extracted/model_dev_list/模型开发清单收集/智慧电厂收集资料/3#炉/152J-SM1(Q)锅炉说明书.doc",
+   "kind": "document",
+   "bytes": 427547,
+   "sha256": "6662359b47cc2a1302dc1490a20e99390b652b3224a25101d8f845ab2d76b834",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-070",
+   "path": "raw/extracted/model_dev_list/模型开发清单收集/智慧电厂收集资料/3#炉/152J-SM1(Q)锅炉说明书.docx",
+   "kind": "document",
+   "bytes": 246892,
+   "sha256": "33cafc41059e5a63d3e105cd6c3c5658c7d879a6ede68d39ad27e6b59f7d1083",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-071",
+   "path": "raw/extracted/model_dev_list/模型开发清单收集/智慧电厂收集资料/3#炉/152J-SM9(Q)床下点火说明书.docx",
+   "kind": "document",
+   "bytes": 126812,
+   "sha256": "27917b1e94cb8f8944c9eca2a980784bf40ddd7e9dd688502ca601d846750519",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-072",
+   "path": "raw/extracted/model_dev_list/模型开发清单收集/智慧电厂收集资料/3#炉/20002-1 江苏富春江燃油点火说明书.pdf",
+   "kind": "document",
+   "bytes": 570718,
+   "sha256": "34b5a9462c792272fd0922dab3b2d9f535ae02c7f90494fd20ff5ecdffb70d8f",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-073",
+   "path": "raw/extracted/model_dev_list/模型开发清单收集/智慧电厂收集资料/3#炉/江苏富春江环保热电锅炉运行规程（最终试行版）...许建烨.docx",
+   "kind": "document",
+   "bytes": 3593375,
+   "sha256": "75fadb0c30499d4d0817592cb065d880e25ff139527c3d66a4f316d96ea0856d",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-074",
+   "path": "raw/extracted/model_dev_list/模型开发清单收集/智慧电厂收集资料/3#炉/3#炉系统图/152J-01(Q)锅炉总图.PDF",
+   "kind": "document",
+   "bytes": 263939,
+   "sha256": "0aa012361315ef9c530532e8d2b26526d950ff68c28a8abf2b765b6869e6184f",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-075",
+   "path": "raw/extracted/model_dev_list/模型开发清单收集/智慧电厂收集资料/3#炉/3#炉系统图/152J-10(Q)锅炉燃烧系统图.PDF",
+   "kind": "document",
+   "bytes": 81415,
+   "sha256": "489476fe196ba2569b23410d52013a02bb4419ef7efba4da3c7ea3ca5e7a463d",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-076",
+   "path": "raw/extracted/model_dev_list/模型开发清单收集/智慧电厂收集资料/3#炉/3#炉系统图/152J-7(Q)汽水系统图.PDF",
+   "kind": "document",
+   "bytes": 336372,
+   "sha256": "09c493690c0869c0a7b92c6c9ed5ccc3109808fc2a7fc8fe7052ecdda12f0fdc",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-077",
+   "path": "raw/extracted/model_dev_list/模型开发清单收集/智慧电厂收集资料/3#炉/3#炉系统图/4.3配风系统图.PDF",
+   "kind": "document",
+   "bytes": 129289,
+   "sha256": "1de1cfe306253d7a8cfa1d15ef30b363b3c0d165e69717a6bf77cb5a3dbe33fc",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-078",
+   "path": "raw/extracted/model_dev_list/模型开发清单收集/智慧电厂收集资料/3#炉/3#炉系统图/152J-01(Q)锅炉总图.md",
+   "kind": "transcription",
+   "bytes": 4511,
+   "sha256": "d01ff47ba9eb311aa7f36310c2f4ecc2d2233cca2bcb6e9f91a126cd40deb653",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-079",
+   "path": "raw/extracted/model_dev_list/模型开发清单收集/智慧电厂收集资料/3#炉/3#炉系统图/152J-10(Q)锅炉燃烧系统图.yaml",
+   "kind": "transcription",
+   "bytes": 3414,
+   "sha256": "40190b8fb1f6cacba0ddf4dd37abc40f74b9a8ebef0c968f7264726f075f5503",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-080",
+   "path": "raw/extracted/model_dev_list/模型开发清单收集/智慧电厂收集资料/3#炉/3#炉系统图/152J-7(Q)汽水系统图.md",
+   "kind": "transcription",
+   "bytes": 13029,
+   "sha256": "9e499920ba9872ae8e58e04c47e24fbbd9f3ec640c43b611a899ac0a9fb2d53a",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-081",
+   "path": "raw/extracted/model_dev_list/模型开发清单收集/智慧电厂收集资料/3#炉/3#炉系统图/4.3配风系统图.md",
+   "kind": "transcription",
+   "bytes": 4548,
+   "sha256": "f19db963adbdff49b0a74b80c7d0740008ac1cf09840f57362518911e6cb6846",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-082",
+   "path": "raw/extracted/nested/10.21 运行参数.zip",
+   "kind": "archive",
+   "bytes": 166084843,
+   "sha256": "17917a8337e595c70c9eb3ae5d43eef2fd14193bffb4d03913c72a41b3069d6d",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-083",
+   "path": "raw/extracted/nested/2#炉.zip",
+   "kind": "archive",
+   "bytes": 14286082,
+   "sha256": "0d68a882ecc94c9d8234dada680026d498bda68b5f0265132780c19f05d770a1",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-084",
+   "path": "raw/extracted/nested/3#炉参数.zip",
+   "kind": "archive",
+   "bytes": 40163171,
+   "sha256": "250405084fb2204129d9f50e0c4c9cbf98d11b3f190059b9fb03226586718363",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-085",
+   "path": "raw/extracted/nested/3号炉汽水系统.yaml",
+   "kind": "transcription",
+   "bytes": 9556,
+   "sha256": "61ce7dd801979eb07663d5eab3453ab043977b73ae1a9ff6092028b5a4b1c676",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-086",
+   "path": "raw/extracted/nested/3号炉燃烧系统.yaml",
+   "kind": "transcription",
+   "bytes": 11879,
+   "sha256": "7a0a418249305f73090a3bc61dd41068beef7100b78b5365acfa416fb9e21d0a",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-087",
+   "path": "raw/extracted/nested/3号炉脱硝系统.yaml",
+   "kind": "transcription",
+   "bytes": 6379,
+   "sha256": "536ae049ee45beae7cf16d672587684457485af60fef4d641a3f4113a0d182ce",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-088",
+   "path": "raw/extracted/nested/江苏富春江图纸-工艺.zip",
+   "kind": "archive",
+   "bytes": 11964123,
+   "sha256": "f7b1a64a95c26433a6951d4ca9d69002b4b1460c7eb190881c64a46b312c18b9",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-089",
+   "path": "raw/extracted/nested/锅炉系统图.zip",
+   "kind": "archive",
+   "bytes": 7099855,
+   "sha256": "88da60573567f8a5fdd28dd1459695f0a05d68cf607988507df168e27eccadce",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-090",
+   "path": "raw/extracted/nested/2#炉-图片信息转写.txt",
+   "kind": "transcription",
+   "bytes": 32793,
+   "sha256": "2a67725315c73eb840afde704c56dd7fefbfca96501a035495012f9cdaea729b",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-091",
+   "path": "raw/extracted/nested/锅炉系统图/109J-02锅炉总图.dwg",
+   "kind": "drawing",
+   "bytes": 3186766,
+   "sha256": "4769143e92712146d123685cc16adcc3cd9a95ac5cfc12754bca2675780ddcaa",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-092",
+   "path": "raw/extracted/nested/锅炉系统图/109J-02锅炉总图.md",
+   "kind": "transcription",
+   "bytes": 3920,
+   "sha256": "437551aad9ab6b1a44dbc9ba4ad18e2de77a5fce2bbf5e4f92a5f2770956be40",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-093",
+   "path": "raw/extracted/nested/锅炉系统图/109J-10燃烧系统图.dwg",
+   "kind": "drawing",
+   "bytes": 109235,
+   "sha256": "c62582b145de95db9dc6163dfbc1b74b76b0667b846e221a3d494c7c48a1bfd2",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-094",
+   "path": "raw/extracted/nested/锅炉系统图/109J-10燃烧系统图.md",
+   "kind": "transcription",
+   "bytes": 4524,
+   "sha256": "45fba2406d8b75149cd6ba24c71e25e1f88c2f26f21a136f1abee1ab970b9b8b",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-095",
+   "path": "raw/extracted/nested/锅炉系统图/109J-1基础负荷图.dwg",
+   "kind": "drawing",
+   "bytes": 2191243,
+   "sha256": "3d65ed3f5967535b23c1973f290eaad893abd2054334fe699083401dec54c506",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-096",
+   "path": "raw/extracted/nested/锅炉系统图/109J-1基础负荷图.md",
+   "kind": "transcription",
+   "bytes": 9745,
+   "sha256": "a54e648ccf54edc5475e0d1960e7797ca0c021ce00b70fb40908ebaf80c3753a",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-097",
+   "path": "raw/extracted/nested/锅炉系统图/109J-2热膨胀系统图.dwg",
+   "kind": "drawing",
+   "bytes": 3168106,
+   "sha256": "7034718f0ebf5233d02fc7f732cda169bce206f04ac10e357da582883ac59c10",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-098",
+   "path": "raw/extracted/nested/锅炉系统图/109J-2热膨胀系统图.md",
+   "kind": "transcription",
+   "bytes": 26818,
+   "sha256": "7d43fb8291f9fb83bed6ffe95f375ea4cdf0494c2a3684c40caf040c78bd1000",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-099",
+   "path": "raw/extracted/nested/锅炉系统图/109J-3点火系统测点布置图.dwg",
+   "kind": "drawing",
+   "bytes": 81788,
+   "sha256": "3f7b1dd96d14276084a9cea20c2fb58dd90a9ca90832e644dc269d2300a2749e",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-100",
+   "path": "raw/extracted/nested/锅炉系统图/109J-3点火系统测点布置图.md",
+   "kind": "transcription",
+   "bytes": 8905,
+   "sha256": "f5f85ead0d2b44032c50bc723c238f1545de3af6f67c2bcbfb7eed9a8cf55388",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-101",
+   "path": "raw/extracted/nested/锅炉系统图/109J-4烟风道接口图.dwg",
+   "kind": "drawing",
+   "bytes": 3714818,
+   "sha256": "55b8b4990309154b9f2b28915b9c2172dc08be511b2ccb4806f522259c4e24d3",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-102",
+   "path": "raw/extracted/nested/锅炉系统图/109J-4烟风道接口图.md",
+   "kind": "transcription",
+   "bytes": 7925,
+   "sha256": "fd5986cc49f2105c04917907cd6dfefad8e553bb996a5f31cf319ea4666fdca5",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-103",
+   "path": "raw/extracted/nested/锅炉系统图/109J-6配风系统图.dwg",
+   "kind": "drawing",
+   "bytes": 164941,
+   "sha256": "1dd78ceee8a6689decba1cb05521a2f3c46336e63e24eee92761c620256fa7bc",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-104",
+   "path": "raw/extracted/nested/锅炉系统图/109J-6配风系统图.md",
+   "kind": "transcription",
+   "bytes": 7000,
+   "sha256": "067d3deabfe43f23cec80f0e5bbf5ac49918863fbe5993ed6e7a1e939147666a",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-105",
+   "path": "raw/extracted/nested/锅炉系统图/109J-7汽水系统图.dwg",
+   "kind": "drawing",
+   "bytes": 417313,
+   "sha256": "8edf7e0189c158c6753d8979a01900c3447792e5f71ecd631e504dfe8e8e5dc8",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-106",
+   "path": "raw/extracted/nested/锅炉系统图/109J-7汽水系统图.md",
+   "kind": "transcription",
+   "bytes": 33385,
+   "sha256": "ef4c44e7141f0661d52d4a2ac8bb2ba066edcdb8bc47658ad5d01d1c53176f4c",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-107",
+   "path": "raw/extracted/nested/锅炉系统图/109J-8运转层开孔图.dwg",
+   "kind": "drawing",
+   "bytes": 1288453,
+   "sha256": "1d04b970df749e73b4bffb4ed65f7f4f9f8c7f10403e162311725a7c5434e707",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-108",
+   "path": "raw/extracted/nested/锅炉系统图/109J-8运转层开孔图.md",
+   "kind": "transcription",
+   "bytes": 1360,
+   "sha256": "9fe6b3c220ec1689f015f01968604d1dbae7ac3cef0a9ce456a44f61d768c349",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-109",
+   "path": "raw/extracted/nested/锅炉系统图/109J-9测点布置图.dwg",
+   "kind": "drawing",
+   "bytes": 2454657,
+   "sha256": "fa139bd78a1765b6a60345377e88a152d12eb5ddbd6d22c91035793685d60a0d",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-110",
+   "path": "raw/extracted/nested/锅炉系统图/109J-9测点布置图.md",
+   "kind": "transcription",
+   "bytes": 19350,
+   "sha256": "2a3390079efa4db2089fcefee13bb7a172ce3e661102bf4794e72418d867ed84",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-111",
+   "path": "raw/extracted/nested/锅炉系统图/81J96-0(Ⅰ)锅炉人孔门.dwg",
+   "kind": "drawing",
+   "bytes": 3216908,
+   "sha256": "c2e87b3a72219cce155ef4e0e46170d47a52ccc16cc80bb3e7286553d0873018",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-112",
+   "path": "raw/extracted/nested/锅炉系统图/81J96-0(Ⅰ)锅炉人孔门.md",
+   "kind": "transcription",
+   "bytes": 7969,
+   "sha256": "4e37b2161b878d260949b1c4c314250f25fc86b56fb087213e3ff7ecca669453",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-113",
+   "path": "raw/extracted/nested/脱硝工艺图纸/分离器开孔图.dwg",
+   "kind": "drawing",
+   "bytes": 1179840,
+   "sha256": "13753ad1b45b829c9f3265fc2cc2ba3f165d59039fcb3e810bd4ebd966d597f0",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-114",
+   "path": "raw/extracted/nested/脱硝工艺图纸/分离器开孔图.md",
+   "kind": "transcription",
+   "bytes": 5198,
+   "sha256": "63b424e9e5800dca3b881b83ca896d4f2f1081125accba8cd21904a293140b15",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-115",
+   "path": "raw/extracted/nested/脱硝工艺图纸/喷枪图.dwg",
+   "kind": "drawing",
+   "bytes": 1073952,
+   "sha256": "b8cd2507b4280bce5e9845471ee54b755219150e519c1e7521a939645f658b3b",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-116",
+   "path": "raw/extracted/nested/脱硝工艺图纸/喷枪图.md",
+   "kind": "transcription",
+   "bytes": 5653,
+   "sha256": "f3c607beaaa9fc7df7b787940d7386aa3579067fffbe84149eff6560623e96d3",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-117",
+   "path": "raw/extracted/nested/脱硝工艺图纸/喷淋管路布置图.dwg",
+   "kind": "drawing",
+   "bytes": 158080,
+   "sha256": "a93d8f7461177f9bf6199283c73ff93b96687bba5e473716ae288dddde027ee8",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-118",
+   "path": "raw/extracted/nested/脱硝工艺图纸/喷淋管路布置图.md",
+   "kind": "transcription",
+   "bytes": 7446,
+   "sha256": "f49b67e063d9807429bd1cb948894a38a01c150a2da001bba3d0e3f7741457c1",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-119",
+   "path": "raw/extracted/nested/脱硝工艺图纸/图例说明.dwg",
+   "kind": "drawing",
+   "bytes": 1127552,
+   "sha256": "4f508c97a50a517548ecb3af48a6e3895ecd9b6a5830f6338c9b9dc396bcde95",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-120",
+   "path": "raw/extracted/nested/脱硝工艺图纸/图例说明.md",
+   "kind": "transcription",
+   "bytes": 9864,
+   "sha256": "800b1faceed7b89ba7102625fef1ecc4c7da3c278bbca35c822fc6765354a28e",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-121",
+   "path": "raw/extracted/nested/脱硝工艺图纸/图纸目录.dwg",
+   "kind": "drawing",
+   "bytes": 235424,
+   "sha256": "0fc019f02735764e1b0d1c786b5ade776c827abb4cb4fbe4fa8d201094e0952e",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-122",
+   "path": "raw/extracted/nested/脱硝工艺图纸/图纸目录.md",
+   "kind": "transcription",
+   "bytes": 6372,
+   "sha256": "42847749aededad4bd692e5e996e180142ef908201a0edb61150db0f7e89a418",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-123",
+   "path": "raw/extracted/nested/脱硝工艺图纸/外管路布置图.dwg",
+   "kind": "drawing",
+   "bytes": 184864,
+   "sha256": "92fa38a4c4796ac2a12e872a4398393389fdaef9f5d161bfda7f7c79804a193f",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-124",
+   "path": "raw/extracted/nested/脱硝工艺图纸/外管路布置图.md",
+   "kind": "transcription",
+   "bytes": 6132,
+   "sha256": "9b0ac4d2f4ac29c4db7f46ecf81cf422f7c69ab5ca898c3e75b356f98d12002f",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-125",
+   "path": "raw/extracted/nested/脱硝工艺图纸/支吊架示意图.dwg",
+   "kind": "drawing",
+   "bytes": 127552,
+   "sha256": "fadf1d27ca1601fd9979013d449899f18bbc8b1692f844142ed73480ed9cc272",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-126",
+   "path": "raw/extracted/nested/脱硝工艺图纸/支吊架示意图.md",
+   "kind": "transcription",
+   "bytes": 4830,
+   "sha256": "81e790801ae5831808a2655e02ff3b76b97ebef91be38fc4442209539c1ce82d",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-127",
+   "path": "raw/extracted/nested/脱硝工艺图纸/氨区管路布置图.dwg",
+   "kind": "drawing",
+   "bytes": 202880,
+   "sha256": "59cd927f77b9dd5a86e21d082bd34a3d50a11bb7a02ae961f79b719bbd199960",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-128",
+   "path": "raw/extracted/nested/脱硝工艺图纸/氨区管路布置图.md",
+   "kind": "transcription",
+   "bytes": 11363,
+   "sha256": "b910932d832aa2e9c275d5d544a9d1b82546e28dd9c4831af1801083c1f9d1ce",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-129",
+   "path": "raw/extracted/nested/脱硝工艺图纸/江苏富春江热电脱硝工艺流程图.dwg",
+   "kind": "drawing",
+   "bytes": 1282624,
+   "sha256": "f6f11fa7a18d311d88286effe55da3f71e18b33adfde5e093e560cfbe079414f",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-130",
+   "path": "raw/extracted/nested/脱硝工艺图纸/江苏富春江热电脱硝工艺流程图.md",
+   "kind": "transcription",
+   "bytes": 18490,
+   "sha256": "e0e5058f45aab9f5e5cb393da61f0be928e46d2f4129b60452cd3a24ad84bd19",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-131",
+   "path": "raw/extracted/nested/脱硝工艺图纸/江苏富春环保脱硝布置图.dwg",
+   "kind": "drawing",
+   "bytes": 5819264,
+   "sha256": "ea657d6273cb1604b0489a0ceff2732e14ea0750be5e1cd8ab0ddb6057363697",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-132",
+   "path": "raw/extracted/nested/脱硝工艺图纸/江苏富春环保脱硝布置图.md",
+   "kind": "transcription",
+   "bytes": 46969,
+   "sha256": "6b36cfff874be80d096093bbbfc41d0c1218e8d5ad0b62cded4979cad5c68770",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-133",
+   "path": "raw/extracted/nested/脱硝工艺图纸/泵安装图.dwg",
+   "kind": "drawing",
+   "bytes": 590560,
+   "sha256": "36fa824b6772e98cf566b902fc3fb8b105fc149ec4a3253f933ed1558d54fb65",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-134",
+   "path": "raw/extracted/nested/脱硝工艺图纸/泵安装图.md",
+   "kind": "transcription",
+   "bytes": 23673,
+   "sha256": "ad045e5e550f5d9899b6d9827655ad555d88a78f918c4036b74e613cd90b2f33",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-135",
+   "path": "raw/extracted/nested/脱硝工艺图纸/炉区管路布置图.dwg",
+   "kind": "drawing",
+   "bytes": 284544,
+   "sha256": "d883c2aa964fdfa8a81324ed344342edb2a0ebcc3e0faeaa49b1da8320947550",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-136",
+   "path": "raw/extracted/nested/脱硝工艺图纸/炉区管路布置图.md",
+   "kind": "transcription",
+   "bytes": 10972,
+   "sha256": "a59daffbd3f6269979d8053a97d44492cd3988c71a6fa2269aad5da4556f8444",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-137",
+   "path": "raw/extracted/nested/脱硝工艺图纸/管段材料表.dwg",
+   "kind": "drawing",
+   "bytes": 1253568,
+   "sha256": "3e7a5814ab5b8c6ac98262784bd747eaf127efdfe16423ffee29550766182f02",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-138",
+   "path": "raw/extracted/nested/脱硝工艺图纸/管段材料表.md",
+   "kind": "transcription",
+   "bytes": 68756,
+   "sha256": "2ce759856ad522538864c3a7a35d7ee6919cc2f555d0a2675dab57f4f1c9c6a6",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-139",
+   "path": "raw/extracted/nested/脱硝工艺图纸/综合材料表.dwg",
+   "kind": "drawing",
+   "bytes": 257184,
+   "sha256": "c293d331adc69675a68ec02c508657290ea78b8d8abd15d6c093f3b5584633ba",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-140",
+   "path": "raw/extracted/nested/脱硝工艺图纸/综合材料表.md",
+   "kind": "transcription",
+   "bytes": 38010,
+   "sha256": "371ddccf61df813729bd6d85eec61dbe3c7ea08fad04f623e74538bddba1c2df",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-141",
+   "path": "raw/extracted/nested/脱硝工艺图纸/设备清单.xls",
+   "kind": "sheet",
+   "bytes": 15872,
+   "sha256": "4a4292749241dd54851982a9371bf0972412905ec75d4d6d90a150319ee00e88",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  }
+ ]
+}

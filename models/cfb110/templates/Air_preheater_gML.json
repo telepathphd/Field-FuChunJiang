@@ -1,0 +1,33 @@
+{
+ "model": "Air_preheater_gML",
+ "ums_version": "1",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "inlet_air"
+  },
+  {
+   "id": "2",
+   "port": "inlet_steam"
+  },
+  {
+   "id": "3",
+   "port": "outlet_air"
+  },
+  {
+   "id": "4",
+   "port": "outlet_steam"
+  }
+ ],
+ "specification": [
+  {
+   "tag": "Value",
+   "name": "T_air_out",
+   "value": "30",
+   "uom": "degree_celsius"
+  }
+ ],
+ "example_unit": "AH1",
+ "example_file": "gML Utilities/Chemical plant utility system.gPJ-PB"
+}

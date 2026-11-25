@@ -1,0 +1,4 @@
+# app=热电0821 variant=实时优化应用工程20260824144221693 script=steamlow
+# sha256=ee4c011498fb7cb3fd65461887634e9485b36c4da415828d6f07c27bad330809
+
+x1=x2+x3+x4+x5-10;

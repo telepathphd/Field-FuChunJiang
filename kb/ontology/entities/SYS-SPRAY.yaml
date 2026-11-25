@@ -1,0 +1,13 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: SYS-SPRAY
+kind: system
+name_cn: 喷水减温系统
+aliases: []
+status: 未知
+note: 减温水取自给水操作台，经流量计与阀 4/8/14 分别进入一级、二级减温器
+refs:
+  boiler:
+  - BLR-03
+props:
+  drawing: 152J-7(Q)
+  source: 系统图转写

@@ -1,0 +1,97 @@
+{
+ "model": "Economiser_HRSG_gML",
+ "ums_version": "2",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "inlet_gas"
+  },
+  {
+   "id": "2",
+   "port": "inlet_water"
+  },
+  {
+   "id": "3",
+   "port": "outlet_gas"
+  },
+  {
+   "id": "4",
+   "port": "outlet_water"
+  }
+ ],
+ "specification": [
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure",
+   "value": "IP_Automatic_Robust_Design"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP_economiser.Flow configuration",
+   "value": "SP_economiser.Counter-current"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP_economiser.Mode",
+   "value": "SP_economiser.Design"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP_economiser.Pressure_spec_gas",
+   "value": "SP_economiser.Pressure_drop_gas"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP_economiser.Pressure_spec_water",
+   "value": "SP_economiser.Pressure_drop_water"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP_economiser.SP_H.Thermal_specification_water",
+   "value": "SP_economiser.SP_H.Temperature"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP_economiser.Thermal specification",
+   "value": "SP_economiser.Water side specification"
+  },
+  {
+   "tag": "Value",
+   "name": "SP_economiser.A",
+   "value": "22329.4 ",
+   "uom": "square_metre"
+  },
+  {
+   "tag": "Value",
+   "name": "SP_economiser.DP_steam",
+   "value": "1E5",
+   "uom": "pascal"
+  },
+  {
+   "tag": "Value",
+   "name": "SP_economiser.SP_H.T",
+   "value": " 620.464",
+   "uom": "kelvin"
+  },
+  {
+   "tag": "DistributedValue",
+   "name": "SP_economiser.U",
+   "dimensions": "2",
+   "uom": "watt_per_square_metre_kelvin",
+   "datum_count": 2,
+   "sample": [
+    {
+     "indices": "0",
+     "value": "47.61905"
+    },
+    {
+     "indices": "1",
+     "value": "47.61905"
+    }
+   ]
+  }
+ ],
+ "example_unit": "Economiser",
+ "example_file": "Application areas/Carbon capture and storage/Whole chain CCS.gPJ-PB"
+}

@@ -1,0 +1,13 @@
+# 由 tools/p1_entities.py 生成；手工内容放 props/note。首行改成其他文字即视为人工文件，生成器不再覆盖。
+id: VAR-FEEDWATER-TEMP
+kind: var
+name_cn: feedwater_temp
+aliases:
+- B01_feedwater_temp
+- B02_feedwater_temp
+- B03_feedwater_temp
+status: 未知
+note: 语义按厂家变量命名推定；中文含义与单位待现场确认（docs/plan/05）。
+refs: {}
+props:
+  symbols: B01_feedwater_temp, B02_feedwater_temp, B03_feedwater_temp

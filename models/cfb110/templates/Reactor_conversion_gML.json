@@ -1,0 +1,208 @@
+{
+ "model": "Reactor_conversion_gML",
+ "ums_version": "3",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "Inlet"
+  },
+  {
+   "id": "2",
+   "port": "Outlet"
+  }
+ ],
+ "specification": [
+  {
+   "tag": "ConfigurationMode",
+   "name": "KIN(1).Conversion specification mode",
+   "value": "KIN(1).Parallel conversions"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Design",
+   "value": "ms.Design_Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Low flow protection",
+   "value": "ms.Low_flow_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Mode",
+   "value": "ms.Flow-driven"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Number of outlets",
+   "value": "ms.Single outlet"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Outlet pressure drop",
+   "value": "ms.Outlet_pressure_drop_Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Phase",
+   "value": "ms.Vapour"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Pressure specification",
+   "value": "ms.Minimum of inlet pressures"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.SP_CAT_REAC(1).Specifications",
+   "value": "ms.SP_CAT_REAC(1).spec_reactor_catalytic_Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.SP_HT.Specification",
+   "value": "ms.SP_HT.holdup_solid_dynamics_Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Specification",
+   "value": "ms.mixer_splitter_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Thermal specification",
+   "value": "ms.SP_Q(1).SP_H(1).Temperature"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Reactions",
+   "value": "Reactions On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Report conversion?",
+   "value": "No"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Report vapour fraction?",
+   "value": "No_vap_fraction"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "KIN(1).On"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Design off OR Dynamics off"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Flow-driven AND (Design off OR Dynamics off)"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Flow-driven OR Design off OR Dynamics off"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Flow-driven OR Steady_state"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Multiphase Option enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.No outlets ModeSet enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Not adiabatic operation"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Pressure specification ModeSet enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Pressure specification on Pressure tab"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Pressure specification_Not_specified_here Option enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.SP_Q(1).energy_specification_mode_sel set to output_spec"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.SP_Q(1).SP_H(1).delta_T_superheated and SP_Q(1).SP_H(1).delta_T_subcooled set to 0"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.use_sp_q set to 1"
+  },
+  {
+   "tag": "DistributedValue",
+   "name": "KIN(1).base_component",
+   "dimensions": "1",
+   "uom": null,
+   "datum_count": 1,
+   "sample": [
+    {
+     "indices": "0",
+     "value": "[\"hydrogen\"]"
+    }
+   ]
+  },
+  {
+   "tag": "DistributedValue",
+   "name": "KIN(1).conversion_input",
+   "dimensions": "1",
+   "uom": "percent",
+   "datum_count": 1,
+   "sample": [
+    {
+     "indices": "0",
+     "value": "35"
+    }
+   ]
+  },
+  {
+   "tag": "Value",
+   "name": "KIN(1).Reactions",
+   "value": "[\"HBR_Reaction\"]"
+  },
+  {
+   "tag": "DistributedValue",
+   "name": "KIN(1).S",
+   "dimensions": "5,1",
+   "uom": null,
+   "datum_count": 5,
+   "sample": [
+    {
+     "indices": "0,0",
+     "value": "0"
+    },
+    {
+     "indices": "1,0",
+     "value": "-1"
+    },
+    {
+     "indices": "2,0",
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "tag": "Value",
+   "name": "ms.SP_Q(1).SP_H(1).T",
+   "value": "450",
+   "uom": "degree_celsius"
+  }
+ ],
+ "example_unit": "HBR",
+ "example_file": "AML-ECR/Green ammonia production.gPJ-PB"
+}

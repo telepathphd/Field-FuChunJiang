@@ -1,0 +1,14 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-HTSH
+kind: eqp
+name_cn: 高温过热器
+aliases: []
+status: 未知
+note: 出口以 6-Ø159×12 接汇汽集箱。
+refs:
+  system:
+  - SYS-STEAMWATER
+  downstream:
+  - HDR-MAIN
+props:
+  drawing: 152J-7(Q)

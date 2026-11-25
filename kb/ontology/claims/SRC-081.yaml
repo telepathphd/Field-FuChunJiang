@@ -1,0 +1,42 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写，OCR 来源一律 待核/C）
+source: SRC-081
+claims:
+- id: CLM-930002
+  subject: SYS-AIR
+  predicate: note_text
+  value: 一次风机/二次风机各 50%Q；送煤风 3×0.5%Q、播煤风 3×0.5%Q、密封风 1%Q 取自一次风；罗茨风机供返料风与松动风
+  unit: ''
+  mode: null
+  source: SRC-081
+  locator: §2 系统风路拓扑与风量分配
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: ''
+  conflicts_with: []
+- id: CLM-930034
+  subject: EQP-PAF
+  predicate: air_share_pct
+  value: 50
+  unit: '%'
+  mode: null
+  source: SRC-081
+  locator: §2 系统风路拓扑与风量分配
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 占总风量 50%Q 量级
+  conflicts_with: []
+- id: CLM-930035
+  subject: EQP-SAF
+  predicate: air_share_pct
+  value: 50
+  unit: '%'
+  mode: null
+  source: SRC-081
+  locator: §2 系统风路拓扑与风量分配
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 占总风量 50%Q 量级
+  conflicts_with: []

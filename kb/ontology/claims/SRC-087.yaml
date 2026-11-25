@@ -1,0 +1,237 @@
+# 由 tools/p1_dcs_screens.py 生成（DCS 画面转写；所有读数 待核）
+source: SRC-087
+claims:
+- id: CLM-940034
+  subject: SYS-DENOX
+  predicate: unit_anomaly
+  value: 旧版组态画面(snapshot_1至4)中3#炉氨水瞬时流量单位误标为't/h'、累积量误标为't'，根据新版画面(snapshot_5)核实实际单位应为'L/h'与'L'，本YAML已统一按实际物理单位记录。
+  unit: ''
+  mode: null
+  source: SRC-087
+  locator: system_context.data_notes[1]
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 转写自述的组态单位/支路对应问题，需点表确认
+  conflicts_with: []
+- id: CLM-940035
+  subject: SYS-DENOX
+  predicate: unit_anomaly
+  value: 压缩空气支路(#3)对应去往1#-8#喷枪；最下方稀释水支路对应3#炉SNCR。
+  unit: ''
+  mode: null
+  source: SRC-087
+  locator: system_context.data_notes[2]
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 转写自述的组态单位/支路对应问题，需点表确认
+  conflicts_with: []
+- id: CLM-940036
+  subject: BLR-03
+  predicate: observed_NOx_conv_mg_Nm3
+  value: 19.39
+  unit: mg/Nm3
+  mode: 给水200℃，130 T/H 负荷工况
+  source: SRC-087
+  locator: snapshot_1（给水200℃ 130负荷脱销png.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（折算基准按 DCS 折算值，基准氧量待确认）
+  conflicts_with: []
+- id: CLM-940037
+  subject: BLR-03
+  predicate: observed_NH3_slip_ppm
+  value: 0.39
+  unit: ppm
+  mode: 给水200℃，130 T/H 负荷工况
+  source: SRC-087
+  locator: snapshot_1（给水200℃ 130负荷脱销png.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（氨逃逸）
+  conflicts_with: []
+- id: CLM-940038
+  subject: BLR-03
+  predicate: observed_NH3_flow_L_h
+  value: 289.47
+  unit: L/h
+  mode: 给水200℃，130 T/H 负荷工况
+  source: SRC-087
+  locator: snapshot_1（给水200℃ 130负荷脱销png.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数；旧版组态标 t/h，按 L/h 口径记录（见 unit_anomaly）
+  conflicts_with: []
+- id: CLM-940039
+  subject: BLR-03
+  predicate: observed_NOx_conv_mg_Nm3
+  value: 18.72
+  unit: mg/Nm3
+  mode: 150 T/H 负荷工况
+  source: SRC-087
+  locator: snapshot_2（3#炉150 脱硝.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（折算基准按 DCS 折算值，基准氧量待确认）
+  conflicts_with: []
+- id: CLM-940040
+  subject: BLR-03
+  predicate: observed_NH3_slip_ppm
+  value: 0.56
+  unit: ppm
+  mode: 150 T/H 负荷工况
+  source: SRC-087
+  locator: snapshot_2（3#炉150 脱硝.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（氨逃逸）
+  conflicts_with: []
+- id: CLM-940041
+  subject: BLR-03
+  predicate: observed_NH3_flow_L_h
+  value: 183.83
+  unit: L/h
+  mode: 150 T/H 负荷工况
+  source: SRC-087
+  locator: snapshot_2（3#炉150 脱硝.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数；旧版组态标 t/h，按 L/h 口径记录（见 unit_anomaly）
+  conflicts_with: []
+- id: CLM-940042
+  subject: BLR-03
+  predicate: observed_NOx_conv_mg_Nm3
+  value: 21.05
+  unit: mg/Nm3
+  mode: 153 T/H 负荷工况，SCR入口温度约350℃
+  source: SRC-087
+  locator: snapshot_3（23.8.27（脱硝 SCR 进口温度386 350）.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（折算基准按 DCS 折算值，基准氧量待确认）
+  conflicts_with: []
+- id: CLM-940043
+  subject: BLR-03
+  predicate: observed_NH3_slip_ppm
+  value: 0.4
+  unit: ppm
+  mode: 153 T/H 负荷工况，SCR入口温度约350℃
+  source: SRC-087
+  locator: snapshot_3（23.8.27（脱硝 SCR 进口温度386 350）.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（氨逃逸）
+  conflicts_with: []
+- id: CLM-940044
+  subject: BLR-03
+  predicate: observed_NH3_flow_L_h
+  value: 195.73
+  unit: L/h
+  mode: 153 T/H 负荷工况，SCR入口温度约350℃
+  source: SRC-087
+  locator: snapshot_3（23.8.27（脱硝 SCR 进口温度386 350）.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数；旧版组态标 t/h，按 L/h 口径记录（见 unit_anomaly）
+  conflicts_with: []
+- id: CLM-940045
+  subject: BLR-03
+  predicate: observed_NOx_conv_mg_Nm3
+  value: 20.8
+  unit: mg/Nm3
+  mode: 158.8 T/H 负荷工况（新版DCS界面）
+  source: SRC-087
+  locator: snapshot_4（0f7e4bc617eafc2f7964cee6b8833a7.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（折算基准按 DCS 折算值，基准氧量待确认）
+  conflicts_with: []
+- id: CLM-940046
+  subject: BLR-03
+  predicate: observed_NH3_slip_ppm
+  value: 0.52
+  unit: ppm
+  mode: 158.8 T/H 负荷工况（新版DCS界面）
+  source: SRC-087
+  locator: snapshot_4（0f7e4bc617eafc2f7964cee6b8833a7.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（氨逃逸）
+  conflicts_with: []
+- id: CLM-940047
+  subject: BLR-03
+  predicate: observed_NH3_flow_L_h
+  value: 266.0
+  unit: L/h
+  mode: 158.8 T/H 负荷工况（新版DCS界面）
+  source: SRC-087
+  locator: snapshot_4（0f7e4bc617eafc2f7964cee6b8833a7.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数；旧版组态标 t/h，按 L/h 口径记录（见 unit_anomaly）
+  conflicts_with: []
+- id: CLM-940048
+  subject: BLR-03
+  predicate: observed_NOx_conv_mg_Nm3
+  value: 8.12
+  unit: mg/Nm3
+  mode: 160.5 T/H 高负荷工况，高氨水量与较高氨逃逸
+  source: SRC-087
+  locator: snapshot_5（0a0f6bb988852e8109bb74bab49d44c.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（折算基准按 DCS 折算值，基准氧量待确认）
+  conflicts_with: []
+- id: CLM-940049
+  subject: BLR-03
+  predicate: observed_NH3_slip_ppm
+  value: 1.34
+  unit: ppm
+  mode: 160.5 T/H 高负荷工况，高氨水量与较高氨逃逸
+  source: SRC-087
+  locator: snapshot_5（0a0f6bb988852e8109bb74bab49d44c.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（氨逃逸）
+  conflicts_with: []
+- id: CLM-940050
+  subject: BLR-03
+  predicate: observed_NH3_flow_L_h
+  value: 348.49
+  unit: L/h
+  mode: 160.5 T/H 高负荷工况，高氨水量与较高氨逃逸
+  source: SRC-087
+  locator: snapshot_5（0a0f6bb988852e8109bb74bab49d44c.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数；旧版组态标 t/h，按 L/h 口径记录（见 unit_anomaly）
+  conflicts_with: []
+- id: CLM-940125
+  subject: DS-DCS-SCREENS
+  predicate: snapshot_count
+  value: 5
+  unit: 个
+  mode: null
+  source: SRC-087
+  locator: transcribed snapshots
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 3号炉脱硝系统.yaml 已转写工况
+  conflicts_with: []

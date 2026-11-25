@@ -1,0 +1,20 @@
+# 由 tools/p1_entities.py 生成；手工内容放 props/note。首行改成其他文字即视为人工文件，生成器不再覆盖。
+id: RTO-0102BC
+kind: app
+name_cn: 0102BC控制器
+aliases:
+- 0102BC控制器
+status: 运行
+note: 厂家实时优化应用工程导出（off_*.csv 配置 + ONNX 模型）。
+refs:
+  boilers:
+  - BLR-01
+  - BLR-02
+  plant:
+  - PLT-FCJ
+  group:
+  - GRP-0102
+props:
+  family: 控制器(BC)
+  app_name: 0102BC控制器
+  variants: 0102BC控制器__实时优化应用工程20260919205716253

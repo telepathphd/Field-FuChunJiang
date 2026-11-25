@@ -1,0 +1,143 @@
+{
+ "model": "Cooler_gML",
+ "ums_version": "15",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "energy_out",
+   "portFirst": "1"
+  },
+  {
+   "id": "2",
+   "port": "inlet"
+  },
+  {
+   "id": "3",
+   "port": "outlet"
+  }
+ ],
+ "specification": [
+  {
+   "tag": "ConfigurationMode",
+   "name": "Calculation mode",
+   "value": "Mass_and_energy_balances_only"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "COOL.Nominal duty type",
+   "value": "COOL.Cooler"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "COOL.Phase",
+   "value": "COOL.Multiphase"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "COOL.Pressure drop",
+   "value": "COOL.Pressure drop on"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "COOL.Pressure specification",
+   "value": "COOL.Pressure drop"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "COOL.Reporting",
+   "value": "COOL.Reporting Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "COOL.Specifications",
+   "value": "COOL.Heater_component_on"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "COOL.Thermal specification",
+   "value": "COOL.SP_Q(1).SP_H(1).Temperature"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "COOL.Duty specification",
+   "value": "COOL.From energy connection",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "COOL.Low flow protection",
+   "value": "COOL.Low_flow_On",
+   "active": "false"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "COOL.IP_Warning_Only"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "COOL.Mass_and_energy_balances_only"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "COOL.Mass_and_energy_balances_only OR Design"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "COOL.Pressure specification on"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "COOL.Thermal specification active"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "IP_Warning_Only"
+  },
+  {
+   "tag": "Value",
+   "name": "COOL.flow_scale",
+   "value": "10.0",
+   "default": "true",
+   "uom": "kilogram_per_second"
+  },
+  {
+   "tag": "Value",
+   "name": "COOL.PD_spec",
+   "value": "1",
+   "uom": "bar"
+  },
+  {
+   "tag": "Value",
+   "name": "COOL.small_mass_flowrate",
+   "value": "1.0E-9",
+   "default": "true",
+   "uom": "kilogram_per_second"
+  },
+  {
+   "tag": "Value",
+   "name": "COOL.SP_Q(1).Q",
+   "value": "-50",
+   "uom": "kilojoule_per_second"
+  },
+  {
+   "tag": "Value",
+   "name": "COOL.SP_Q(1).SP_H(1).T",
+   "value": "300.0",
+   "default": "true",
+   "uom": "kelvin"
+  },
+  {
+   "tag": "Include",
+   "name": "COOL.flow_scale",
+   "value": "false"
+  },
+  {
+   "tag": "Include",
+   "name": "COOL.SP_Q(1).SP_H(1).T",
+   "value": "false"
+  }
+ ],
+ "example_unit": "Cooler02d",
+ "example_file": "gML Basics/gML Basics examples.gPJ-PB"
+}

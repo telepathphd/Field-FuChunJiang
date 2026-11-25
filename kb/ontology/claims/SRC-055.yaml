@@ -1,0 +1,120 @@
+# 由 tools/p1_claims.py 生成；改断言请改生成逻辑或在该文件手改后重跑校验。
+source: SRC-055
+claims:
+- subject: MDL-0102B-CFBP0102
+  predicate: input_count
+  value: 5
+  unit: 个
+  mode: null
+  source: SRC-055
+  locator: off_model_basic_info.csv
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: ''
+  conflicts_with: []
+  id: CLM-000230
+- subject: MDL-0102B-CFBP0102
+  predicate: model_form
+  value: ONNX 神经网络代理模型（ROM）
+  unit: ''
+  mode: null
+  source: SRC-055
+  locator: model/*.onnx
+  confidence: C
+  status: 采用
+  extracted_by: 脚本
+  note: 导出目录 model/ 下为 ONNX 文件；配置只记路径，不记权重
+  conflicts_with: []
+  id: CLM-000231
+- subject: MDL-0102B-CFBP0102
+  predicate: output_count
+  value: 2
+  unit: 个
+  mode: null
+  source: SRC-055
+  locator: off_model_basic_info.csv
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: ''
+  conflicts_with: []
+  id: CLM-000232
+- subject: RTO-0102B
+  predicate: family
+  value: 控制器(B)
+  unit: ''
+  mode: null
+  source: SRC-055
+  locator: off_object_basic_info.csv
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 应用工程族别，按工程名后缀判定；命名含义待确认（docs/plan/05 Q1）
+  conflicts_with: []
+  id: CLM-000233
+- subject: RTO-0102B
+  predicate: model_count
+  value: 1
+  unit: 个
+  mode: null
+  source: SRC-055
+  locator: off_model_basic_info.csv
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 只数代表性导出 0102B控制器__实时优化应用工程20260919205630631 内的模型
+  conflicts_with: []
+  id: CLM-000234
+- subject: RTO-0102B
+  predicate: script_count
+  value: 0
+  unit: 个
+  mode: null
+  source: SRC-055
+  locator: off_calculation_script_info.csv
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 代表性导出 0102B控制器__实时优化应用工程20260919205630631；脚本原文在 kb/sources/rto_scripts/
+  conflicts_with: []
+  id: CLM-000235
+- subject: RTO-0102B
+  predicate: task_count
+  value: 1
+  unit: 个
+  mode: null
+  source: SRC-055
+  locator: off_task_config.csv
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 代表性导出 0102B控制器__实时优化应用工程20260919205630631
+  conflicts_with: []
+  id: CLM-000236
+- subject: RTO-0102B
+  predicate: var_count
+  value: 7
+  unit: 个
+  mode: null
+  source: SRC-055
+  locator: off_variable_info.csv
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 该对象全部导出变体的变量并集；代表性导出 0102B控制器__实时优化应用工程20260919205630631
+  conflicts_with: []
+  id: CLM-000237
+- subject: RTO-0102B
+  predicate: variant_count
+  value: 1
+  unit: 个
+  mode: null
+  source: SRC-055
+  locator: kb/registry/rto_apps.csv
+  confidence: C
+  status: 采用
+  extracted_by: 脚本
+  note: 同一对象在资料里的导出次数（含 _comm/_online_adapt 变体）
+  conflicts_with: []
+  id: CLM-000238

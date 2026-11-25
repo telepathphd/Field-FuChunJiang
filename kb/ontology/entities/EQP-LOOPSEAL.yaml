@@ -1,0 +1,16 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-LOOPSEAL
+kind: eqp
+name_cn: 返料器（回料阀）
+aliases: []
+status: 未知
+note: 返料风与松动风由罗茨风机提供。
+refs:
+  system:
+  - SYS-COMBUST
+  boiler:
+  - BLR-03
+  downstream:
+  - EQP-FURNACE
+props:
+  drawing: 152J-10(Q)

@@ -1,0 +1,14 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-WALLSH
+kind: eqp
+name_cn: 包墙/过渡受热面
+aliases: []
+status: 未知
+note: 汽包出来的饱和蒸汽先经包墙（汽冷包墙）再过低温过热器。
+refs:
+  system:
+  - SYS-STEAMWATER
+  downstream:
+  - EQP-LTSH
+props:
+  drawing: 152J-7(Q)

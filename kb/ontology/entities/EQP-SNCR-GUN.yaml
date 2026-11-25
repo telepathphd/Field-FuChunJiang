@@ -1,0 +1,17 @@
+# 由 tools/p1_dcs_screens.py 生成（DCS 画面转写入库）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-SNCR-GUN
+kind: eqp
+name_cn: SNCR 喷枪（含压缩空气伴喷）
+aliases: []
+status: 未知
+note: 1#、2# 炉各 1#-6# 喷枪，3# 炉 1#-8# 喷枪；压缩空气分三路伴喷。喷枪布置位置待核对。
+refs:
+  system:
+  - SYS-DENOX
+  upstream:
+  - EQP-NH3-PUMP
+  - EQP-DILWATER
+  downstream:
+  - EQP-FURNACE
+props:
+  source: DCS 画面转写

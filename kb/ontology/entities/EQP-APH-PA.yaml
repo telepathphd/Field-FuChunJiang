@@ -1,0 +1,16 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-APH-PA
+kind: eqp
+name_cn: 一次风空气预热器
+aliases: []
+status: 未知
+note: 下段→中段→上段三行程；风侧阻力测点为空预器进口压力。
+refs:
+  system:
+  - SYS-AIR
+  boiler:
+  - BLR-03
+  downstream:
+  - EQP-WINDBOX
+props:
+  drawing: 152J-6(Q)

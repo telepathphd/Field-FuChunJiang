@@ -1,0 +1,16 @@
+# 由 tools/p1_dcs_screens.py 生成（DCS 画面转写入库）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-NH3-PUMP
+kind: eqp
+name_cn: 氨水输送泵（1#/2#）
+aliases: []
+status: 未知
+note: 两台并联，向三路喷氨支路供氨水。
+refs:
+  system:
+  - SYS-DENOX
+  upstream:
+  - EQP-NH3-TANK
+  downstream:
+  - EQP-SNCR-GUN
+props:
+  source: DCS 画面转写

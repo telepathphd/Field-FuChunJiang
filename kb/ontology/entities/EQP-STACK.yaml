@@ -1,0 +1,14 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-STACK
+kind: eqp
+name_cn: 烟囱
+aliases: []
+status: 未知
+note: ''
+refs:
+  system:
+  - SYS-COMBUST
+  upstream:
+  - EQP-IDF
+props:
+  drawing: 152J-10(Q)

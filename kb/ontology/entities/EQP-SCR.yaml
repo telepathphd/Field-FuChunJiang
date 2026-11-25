@@ -1,0 +1,14 @@
+# 由 tools/p1_dcs_screens.py 生成（DCS 画面转写入库）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-SCR
+kind: eqp
+name_cn: SCR 反应器
+aliases: []
+status: 未知
+note: 有进出口温度、差压、入口 O2 与入口 NOx 测点；进口温度 320~381℃，高于排烟温度，疑位于尾部烟道高温段与低温省煤器之间，位置待核对。
+refs:
+  system:
+  - SYS-DENOX
+  upstream:
+  - EQP-LTSH
+props:
+  source: DCS 画面转写

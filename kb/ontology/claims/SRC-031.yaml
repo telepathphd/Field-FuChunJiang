@@ -1,0 +1,42 @@
+# 由 tools/p1_claims.py 生成；改断言请改生成逻辑或在该文件手改后重跑校验。
+source: SRC-031
+claims:
+- subject: MDL-0821-CFB0203-BPC7
+  predicate: input_count
+  value: 15
+  unit: 个
+  mode: null
+  source: SRC-031
+  locator: off_model_basic_info.csv
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: ''
+  conflicts_with: []
+  id: CLM-000050
+- subject: MDL-0821-CFB0203-BPC7
+  predicate: model_form
+  value: ONNX 神经网络代理模型（ROM）
+  unit: ''
+  mode: null
+  source: SRC-031
+  locator: model/*.onnx
+  confidence: C
+  status: 采用
+  extracted_by: 脚本
+  note: 导出目录 model/ 下为 ONNX 文件；配置只记路径，不记权重
+  conflicts_with: []
+  id: CLM-000051
+- subject: MDL-0821-CFB0203-BPC7
+  predicate: output_count
+  value: 3
+  unit: 个
+  mode: null
+  source: SRC-031
+  locator: off_model_basic_info.csv
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: ''
+  conflicts_with: []
+  id: CLM-000052

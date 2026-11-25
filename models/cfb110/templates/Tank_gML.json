@@ -1,0 +1,259 @@
+{
+ "model": "Tank_gML",
+ "ums_version": "22",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "inlet"
+  },
+  {
+   "id": "2",
+   "port": "outlet"
+  }
+ ],
+ "specification": [
+  {
+   "tag": "ConfigurationMode",
+   "name": "Dynamics",
+   "value": "Dynamics_Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Heat losses to surroundings",
+   "value": "Heat losses Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure",
+   "value": "IP_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure type",
+   "value": "IP_Automatic_Fast"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Mode",
+   "value": "Flow-driven"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Design",
+   "value": "ms.Design_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Heat duty specification",
+   "value": "ms.Perfect control"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Include effect of hydrostatic pressure",
+   "value": "ms.static_PD_off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Liquid low level protection",
+   "value": "ms.Low_liquid_protection_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Low flow protection",
+   "value": "ms.Low_flow_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Orientation",
+   "value": "ms.SIZE(1).DRUM_GEOM_LEVEL(1).LEVEL_DRUM(1).Vertical"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Shape",
+   "value": "ms.SIZE(1).Drum"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.SP_LEVEL(1).Liquid level fraction specification basis",
+   "value": "ms.SP_LEVEL(1).Liquid level fraction"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Specification",
+   "value": "ms.mixer_splitter_On_tank"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Specification of length (tan-to-tan) of vessel",
+   "value": "ms.SIZE(1).DRUM_GEOM_LEVEL(1).GEOM_DRUM.Length"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Specification of radius of cylindrical part of vessel",
+   "value": "ms.SIZE(1).DRUM_GEOM_LEVEL(1).GEOM_DRUM.Diameter"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Thermal specification",
+   "value": "ms.SP_Q(1).SP_H(1).Temperature"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Vapour low level protection",
+   "value": "ms.Low_vapour_protection_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Vessel heads",
+   "value": "ms.SIZE(1).DRUM_GEOM_LEVEL(1).GEOM_DRUM.Flat"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Warn if liquid level specification inconsistent with energy balance",
+   "value": "use_check_is_vle_warning_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Heat duty source",
+   "value": "ms.SP_Q(1).Heat duty Specified here",
+   "active": "false"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "Initialisation procedure active"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Adiabatic operation Option enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Dynamics off OR Steady-state initial conditions"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Dynamics_Off"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Flow-driven"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Heat duty specification active"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.mixer_splitter_On OR mixer_splitter_On_tank"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.NOT (Flow-driven AND Dynamics)"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Not Adiabatic Operation"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Saturated liquid Option enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.SIZE(1).Sphere option enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.SP_HT.holdup_solid_dynamics_Off"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.SP_IC(1).spec_ic_Off_tank"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.SP_LEVEL(1).Liquid level fraction specification basis enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.SP_LEVEL(1).Liquid level fraction specification basis enabled as operation"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.SP_LEVEL(1).Liquid level fraction specification basis enabled as operation with full options"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.SP_LEVEL(1).Liquid mass fraction enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.SP_Q(1).energy_specification_mode_sel set to output_spec"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.SP_Q(1).SP_H(1).delta_T_superheated and SP_Q(1).SP_H(1).delta_T_subcooled set to 0"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.static_PD_off_flow_driven"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Subcooled liquid Option enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.use_sp_q set to 1"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.SIZE(1).DRUM_GEOM_LEVEL(1).GEOM_DRUM.L",
+   "value": "2.5",
+   "uom": "metre"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.SP_LEVEL(1).LLevF",
+   "value": "0.5",
+   "uom": "metre_per_metre"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.SP_LEVEL(1).LMassF",
+   "value": "0.",
+   "uom": "kilogram_per_kilogram"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.SP_Q(1).Q",
+   "value": "-68",
+   "uom": "kilojoule_per_second"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.SP_Q(1).SP_H(1).T",
+   "value": "300",
+   "uom": "kelvin"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.SP_TANK(1).P",
+   "value": "2",
+   "uom": "bar"
+  },
+  {
+   "tag": "Include",
+   "name": "ms.SP_LEVEL(1).LLevF",
+   "value": "true"
+  },
+  {
+   "tag": "Include",
+   "name": "ms.SP_LEVEL(1).LMassF",
+   "value": "true"
+  }
+ ],
+ "example_unit": "Tank1d",
+ "example_file": "gML Basics/gML Basics examples.gPJ-PB"
+}

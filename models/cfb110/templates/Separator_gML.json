@@ -1,0 +1,586 @@
+{
+ "model": "Separator_gML",
+ "ums_version": "21",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "inlet"
+  },
+  {
+   "id": "2",
+   "port": "liquid_outlet"
+  },
+  {
+   "id": "3",
+   "port": "setport",
+   "portFirst": "1"
+  },
+  {
+   "id": "4",
+   "port": "setport",
+   "portFirst": "2"
+  },
+  {
+   "id": "5",
+   "port": "vapour_outlet"
+  }
+ ],
+ "specification": [
+  {
+   "tag": "ConfigurationMode",
+   "name": "Design",
+   "value": "Design_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Dynamics",
+   "value": "Dynamics_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Heat losses to surroundings",
+   "value": "Heat losses On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initial conditions",
+   "value": "Dynamic"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure",
+   "value": "IP_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure type",
+   "value": "IP_Automatic_Robust"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Mode",
+   "value": "Pressure-driven (flow-driven initialisation)"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Drum overall specification",
+   "value": "ms.SIZE(1).DRUM_GEOM_LEVEL(1).GEOM_DRUM.Volume"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Heat duty specification",
+   "value": "ms.Adiabatic operation"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Incipient phase composition",
+   "value": "ms.Bubble / dew composition"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Include effect of hydrostatic pressure",
+   "value": "ms.static_PD_on"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Initial flowrate",
+   "value": "ms.FP(1).Inlet_Flowrate_Guess"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Liquid low level protection",
+   "value": "ms.Low_liquid_protection_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Low flow protection",
+   "value": "ms.Low_flow_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Orientation",
+   "value": "ms.SIZE(1).DRUM_GEOM_LEVEL(1).LEVEL_DRUM(1).Vertical"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Outlet composition protection",
+   "value": "ms.Switch composition between liquid and vapour"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Outlet flowrates",
+   "value": "ms.flowrates_depend_on_vessel_state"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Shape",
+   "value": "ms.SIZE(1).Drum"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.SP_HT.Area for heat transfer",
+   "value": "ms.SP_HT.Equal to unit area"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.SP_HT.Heat transfer coefficient",
+   "value": "ms.SP_HT.Specify_k"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.SP_IC(1).Holdup specification",
+   "value": "ms.SP_IC(1).Mass_basis"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.SP_IC(1).Initial holdup",
+   "value": "ms.SP_IC(1).Composition (w) and intensive variable (P,T,H)"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.SP_IC(1).Initial thermal specification",
+   "value": "ms.SP_IC(1).SP_H.liquid level fraction"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.SP_IC(1).Intensive variable specification",
+   "value": "ms.SP_IC(1).Pressure_intensive"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Specification",
+   "value": "ms.mixer_splitter_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Specification of length (tan-to-tan) of vessel",
+   "value": "ms.SIZE(1).DRUM_GEOM_LEVEL(1).GEOM_DRUM.Length"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Specification of radius of cylindrical part of vessel",
+   "value": "ms.SIZE(1).DRUM_GEOM_LEVEL(1).GEOM_DRUM.Determine from volume / area specification"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Use_sump",
+   "value": "ms.Use_sump_off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Vapour low level protection",
+   "value": "ms.Low_vapour_protection_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Vessel heads",
+   "value": "ms.SIZE(1).DRUM_GEOM_LEVEL(1).GEOM_DRUM.Flat"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.VLE determination method",
+   "value": "ms.Flash (UVFlash method)"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "WALL_AMBIENT(1).Dynamics",
+   "value": "WALL_AMBIENT(1).Dynamics_Off"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "WALL_AMBIENT(1).SIZE(1).DRUM_GEOM(1).DRUM_OUTER.Specification of radius of cylindrical part of vessel",
+   "value": "WALL_AMBIENT(1).SIZE(1).DRUM_GEOM(1).Thickness"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "WALL_AMBIENT(1).SP_HT_OUTSIDE.Heat transfer coefficient",
+   "value": "WALL_AMBIENT(1).SP_HT_OUTSIDE.Specify_k"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Warn if liquid level specification inconsistent with energy balance",
+   "value": "use_check_is_vle_warning_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Heat duty source",
+   "value": "ms.SP_Q(1).Heat duty Specified here",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Liquid level specification (flow-driven)",
+   "value": "ms.Level_specified (flow-driven)",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Liquid level specification (other)",
+   "value": "ms.Level_specified (other)",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Liquid level specification (static PD off)",
+   "value": "ms.Level_from_connection_controlled",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Liquid surface pressure specification",
+   "value": "ms.Minimum of inlet pressures",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.SP_LEVEL(1).Liquid level fraction specification basis",
+   "value": "ms.SP_LEVEL(1).Liquid level fraction",
+   "active": "false"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "ms.Thermal specification",
+   "value": "ms.SP_Q(1).SP_H(1).Temperature",
+   "active": "false"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "Design AND Adiabatic"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "Heat losses on AND Design"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "Initialisation procedure active"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Adiabatic operation Option enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Common mode for Composition and (intensive variable or volume)"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Design on and HT on"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Design_On"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Dynamic"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Dynamics_On"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Heat duty specification active"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Initialisation procedure ModeSet active"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Length or radius determined from volume or surface area"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.mixer_splitter_on AND Dynamics on"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.mixer_splitter_on AND flowrates_depend_on_vessel_state"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.mixer_splitter_On OR mixer_splitter_On_tank"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Multiple inlets"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.NOT (Flow-driven AND Dynamics)"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.NOT Flow-driven"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Not SP_IC(1).Enthalpy_intensive"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Not SP_IC(1).Temperature_intensive"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Pressure-driven (flow-driven initialisation)"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Pressure-driven (flow-driven initialisation)_dynamic_IC"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Saturated vapour Option enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.SIZE(1).Sphere option enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.SP_HT.holdup_solid_dynamics_On"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.SP_IC(1).Dynamic_fixed_V"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.SP_IC(1).SP_H.Specifications_On"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.SP_IC(1).SP_H.Themal specification ModeSet enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.SP_IC(1).spec_ic_fixed_volume_On"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.static_PD_on OR Level_from_connection_controlled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.static_PD_on_pressure_driven_FD_init_dynamic_IC"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Superheated vapour Option enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.Vapour fraction Option enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "ms.volume_fraction_factor_PMAs enabled"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "NOT Flow-driven"
+  },
+  {
+   "tag": "Value",
+   "name": "AMBIENT.T",
+   "value": "5",
+   "uom": "degree_celsius"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.enthalpy_scale",
+   "value": "10000.0",
+   "default": "true"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.flow_scale",
+   "value": "10.0",
+   "default": "true",
+   "uom": "kilogram_per_second"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.low_flow_inlet",
+   "value": "1",
+   "default": "true"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.PD.liquid_volume_fraction_factor",
+   "value": "10.0",
+   "default": "true"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.PD.small_liquid_volume_fraction",
+   "value": "1.0E-7",
+   "default": "true",
+   "uom": "cubic_metre_per_cubic_metre"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.PD.small_vapour_volume_fraction",
+   "value": "0.001",
+   "default": "true",
+   "uom": "cubic_metre_per_cubic_metre"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.PD.vapour_volume_fraction_factor",
+   "value": "10.0",
+   "default": "true"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.SIZE(1).DRUM_GEOM_LEVEL(1).GEOM_DRUM.d",
+   "value": "200000 ",
+   "uom": "metre"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.SIZE(1).DRUM_GEOM_LEVEL(1).GEOM_DRUM.L",
+   "value": "49.12",
+   "uom": "metre"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.SIZE(1).DRUM_GEOM_LEVEL(1).GEOM_DRUM.V",
+   "value": "200000",
+   "uom": "cubic_metre"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.small_mass_flowrate",
+   "value": "1.0E-9",
+   "default": "true",
+   "uom": "kilogram_per_second"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.SP_HT.k",
+   "value": "0.7",
+   "uom": "watt_per_square_metre_kelvin"
+  },
+  {
+   "tag": "DistributedValue",
+   "name": "ms.SP_IC(1).M_extensive",
+   "dimensions": "4",
+   "uom": "kilogram",
+   "datum_count": 4,
+   "sample": [
+    {
+     "indices": "0",
+     "value": "53843.26"
+    },
+    {
+     "indices": "1",
+     "value": "7738694.5"
+    },
+    {
+     "indices": "2",
+     "value": "5646.9253"
+    }
+   ]
+  },
+  {
+   "tag": "DistributedValue",
+   "name": "ms.SP_IC(1).M_m_extensive",
+   "dimensions": "0",
+   "uom": "mole",
+   "datum_count": 0,
+   "sample": []
+  },
+  {
+   "tag": "Value",
+   "name": "ms.SP_IC(1).P",
+   "value": "1.44",
+   "uom": "bar"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.SP_IC(1).SP_H.LLF",
+   "value": "0.4",
+   "uom": "metre_per_metre"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.SP_IC(1).SP_H.T",
+   "value": "115.25 {115.199356}",
+   "uom": "kelvin"
+  },
+  {
+   "tag": "DistributedValue",
+   "name": "ms.SP_IC(1).w_spec",
+   "dimensions": "4",
+   "uom": "kilogram_per_kilogram",
+   "datum_count": 4,
+   "sample": [
+    {
+     "indices": "0",
+     "value": "0.068249665"
+    },
+    {
+     "indices": "1",
+     "value": "0.9317479"
+    },
+    {
+     "indices": "2",
+     "value": "2.42E-06"
+    }
+   ]
+  },
+  {
+   "tag": "Value",
+   "name": "ms.SP_LEVEL(1).LLevF",
+   "value": "0.9",
+   "uom": "metre_per_metre"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.SP_Q(1).Q",
+   "value": "500",
+   "uom": "kilowatt"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.SP_Q(1).SP_H(1).delta_T_subcooled",
+   "value": "10",
+   "uom": "kelvin"
+  },
+  {
+   "tag": "Value",
+   "name": "ms.stream_no_for_phys_prop",
+   "value": "1",
+   "default": "true"
+  },
+  {
+   "tag": "Value",
+   "name": "WALL_AMBIENT(1).SIZE(1).DRUM_GEOM(1).d_w",
+   "value": "1",
+   "uom": "metre"
+  },
+  {
+   "tag": "Value",
+   "name": "WALL_AMBIENT(1).SP_HT_OUTSIDE.k",
+   "value": "10",
+   "uom": "watt_per_square_metre_kelvin"
+  },
+  {
+   "tag": "Include",
+   "name": "AMBIENT.T",
+   "value": "false"
+  },
+  {
+   "tag": "Include",
+   "name": "WALL_AMBIENT(1).SP_HT_OUTSIDE.k",
+   "value": "true"
+  }
+ ],
+ "example_unit": "LNG_Carrier_tank",
+ "example_file": "Application areas/Natural gas/BOG reliquefaction.gPJ-PB"
+}

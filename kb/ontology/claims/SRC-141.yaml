@@ -1,0 +1,160 @@
+# 由 tools/p10_denox.py 生成（脱硝工艺图纸 DWG 矢量文本 + 设备清单.xls；1#/2# SNCR，2014 浙江浩普设计）
+source: SRC-141
+claims:
+- id: CLM-960005
+  subject: EQP-NH3-TANK
+  predicate: capacity_m3
+  value: 35
+  unit: m3
+  mode: null
+  source: SRC-141
+  locator: 设备一览表 TX14002S-J0102 序号1.1 氨水罐 AMWT001/002
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 两台并联，组合件；与 DCS 画面“两台并联”一致
+  conflicts_with: []
+- id: CLM-960006
+  subject: EQP-NH3-TANK
+  predicate: set_count
+  value: 2
+  unit: 套
+  mode: null
+  source: SRC-141
+  locator: 设备一览表 TX14002S-J0102 序号1.1
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-960007
+  subject: EQP-NH3-PUMP
+  predicate: pump_flow_m3h
+  value: 1.0
+  unit: m3/h
+  mode: null
+  source: SRC-141
+  locator: 设备一览表 TX14002S-J0102 序号1.3 氨水输送泵 AMWP003/004
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 扬程 H=150m；2 台一用一备
+  conflicts_with: []
+- id: CLM-960008
+  subject: EQP-NH3-PUMP
+  predicate: pump_head_m
+  value: 150
+  unit: m
+  mode: null
+  source: SRC-141
+  locator: 设备一览表 TX14002S-J0102 序号1.3
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-960009
+  subject: EQP-NH3-PUMP
+  predicate: unit_count
+  value: 2
+  unit: 台
+  mode: null
+  source: SRC-141
+  locator: 设备一览表 TX14002S-J0102 序号1.3
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 一用一备
+  conflicts_with: []
+- id: CLM-960010
+  subject: EQP-NH3-PUMP
+  predicate: note_text
+  value: 卸载泵 AMWP001/002：30 m³/h、H=20m、2 台；排污泵 AMWP005：15 m³/h、H=20m、1 台
+  unit: ''
+  mode: null
+  source: SRC-141
+  locator: 设备一览表 TX14002S-J0102 序号1.2 / 4.1
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 同一实体下并列记录三组泵，避免再拆实体
+  conflicts_with: []
+- id: CLM-960011
+  subject: EQP-DILWATER
+  predicate: capacity_m3
+  value: 6
+  unit: m3
+  mode: null
+  source: SRC-141
+  locator: 设备一览表 TX14002S-J0102 序号2.1 除盐水罐 WT001
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 稀释水来自除盐水，非工艺软化水
+  conflicts_with: []
+- id: CLM-960012
+  subject: EQP-DILWATER
+  predicate: pump_flow_m3h
+  value: 3.0
+  unit: m3/h
+  mode: null
+  source: SRC-141
+  locator: 设备一览表 TX14002S-J0102 序号2.2 稀释水泵 WP001/002
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 扬程 H=150m；2 台一用一备
+  conflicts_with: []
+- id: CLM-960013
+  subject: EQP-DILWATER
+  predicate: pump_head_m
+  value: 150
+  unit: m
+  mode: null
+  source: SRC-141
+  locator: 设备一览表 TX14002S-J0102 序号2.2
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-960014
+  subject: EQP-DILWATER
+  predicate: unit_count
+  value: 2
+  unit: 台
+  mode: null
+  source: SRC-141
+  locator: 设备一览表 TX14002S-J0102 序号2.2
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 一用一备
+  conflicts_with: []
+- id: CLM-960015
+  subject: EQP-SNCR-GUN
+  predicate: set_count
+  value: 14
+  unit: 套
+  mode: null
+  source: SRC-141
+  locator: 设备一览表 TX14002S-J0102 序号3.1 喷枪
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: 设备表写“14 套，两套，含备品备件”；DCS 画面为 1#/2# 各 1#-6# 喷枪（12 支）+ 3# 1#-8#，14 套中在役 12 支
+    + 备品 2 支的对应关系待现场核对
+  conflicts_with: []
+- id: CLM-960017
+  subject: SYS-DENOX
+  predicate: set_count
+  value: 1
+  unit: 套
+  mode: null
+  source: SRC-141
+  locator: 设备一览表 TX14002S-J0102 序号4.2 洗眼装置
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 其它项：洗眼装置 1、喷淋装置 1、检修平台 2、管道阀门 2 套
+  conflicts_with: []

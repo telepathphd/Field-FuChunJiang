@@ -1,0 +1,111 @@
+# 由 tools/p14_safety_ignition.py 生成（安全阀计算书 XLS + 燃油点火说明书 PDF 文本层）
+source: SRC-068
+claims:
+- id: CLM-970001
+  subject: BLR-03
+  predicate: rated_steam_tph
+  value: 150
+  unit: t/h
+  mode: null
+  source: SRC-068
+  locator: 安全阀计算书 计算书页 序号1 锅炉额定蒸发量 D=150000 kg/h
+  confidence: B
+  status: 冲突
+  extracted_by: 人工
+  note: 计算书以 150 t/h 为额定蒸发量、165 t/h 为最大连续蒸发量；与铭牌 110 t/h（CLM-910072，SRC-070）差 40 t/h。150/165
+    的比例（1.1）比 110/165（1.5）更符合常规，怀疑铭牌蒸发量抄录或口径有误，向厂家确认（Q3）。本条按冲突并列，不覆盖铭牌值
+  conflicts_with:
+  - CLM-910072
+- id: CLM-970002
+  subject: BLR-03
+  predicate: max_continuous_steam_tph
+  value: 165
+  unit: t/h
+  mode: null
+  source: SRC-068
+  locator: 安全阀计算书 计算书页 序号2 最大连续蒸发量 D=165000 kg/h
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 与运行规程 SRC-073 的 165 t/h 一致，互为印证
+  conflicts_with: []
+- id: CLM-970003
+  subject: BLR-03
+  predicate: drum_P_MPag
+  value: 10.75
+  unit: MPag
+  mode: null
+  source: SRC-068
+  locator: 安全阀计算书 计算书页 序号4 锅筒工作压力 Pg2=10.75 MPa
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 计算书口径为锅筒工作压力（含汽水阻力 10.75）；运行规程汽包压力 10.8（CLM-910?，SRC-073），两者相差 0.05 MPa，属工作压力与运行压力不同口径，不按冲突处理
+  conflicts_with: []
+- id: CLM-970004
+  subject: BLR-03
+  predicate: safety_valve_set_P_MPag
+  value: 10.29
+  unit: MPag
+  mode: null
+  source: SRC-068
+  locator: 安全阀计算书 计算书页 序号5 汇汽集箱安全阀整定压力 P1=1.08×Pg1
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 1.08×9.8=10.58，计算书取 10.29（另一口径 1.05×9.8）；本值以计算书为准
+  conflicts_with: []
+- id: CLM-970005
+  subject: BLR-03
+  predicate: safety_valve_set_P_MPag
+  value: 11.64
+  unit: MPag
+  mode: null
+  source: SRC-068
+  locator: 安全阀计算书 计算书页 序号6 锅筒安全阀整定压力 P2=1.08×Pg2
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 1.08×10.75=11.61，计算书取 11.64；对应锅筒安全阀
+  conflicts_with: []
+- id: CLM-970006
+  subject: BLR-03
+  predicate: valve_spec
+  value: 汇汽集箱安全阀 P54110V DN65（1 只）；汽包安全阀 PN200 DN80（1 只）
+  unit: ''
+  mode: null
+  source: SRC-068
+  locator: 安全阀计算书 计算书页 序号9~10 安全阀型式
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 每处各 1 只，共 2 只；与 1#/2# 109J 图册的 4 只（各 2 只）不同
+  conflicts_with: []
+- id: CLM-970007
+  subject: BLR-03
+  predicate: note_text
+  value: 安全阀排汽量：汇汽集箱 68689 kg/h + 汽包 119400 kg/h = 188089 kg/h，大于最大连续蒸发量 165000 kg/h，计算书判定“满足”（序号13~14）
+  unit: ''
+  mode: null
+  source: SRC-068
+  locator: 安全阀计算书 计算书页 序号11~14
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 这是 Q3 待补的“安全门起座/回座压力与流量”的流量半边
+  conflicts_with: []
+- id: CLM-970008
+  subject: BLR-03
+  predicate: note_text
+  value: 安全阀整定压力规则按工作压力的 1.08 倍取（Pg1 汇汽集箱 9.8→10.29 实际取 1.05 档；Pg2 锅筒 10.75→11.64）。用同一规则反算
+    1#/2# 炉（109J）：锅筒工作压力 10.9 → 1.08×10.9≈11.77，与 109J-7 图纸的 11.78 MPa 吻合；汇汽集箱 9.8
+    → 1.05~1.08 档 ≈ 10.29~10.58，与图纸的 10.29/10.58 两只吻合
+  unit: ''
+  mode: null
+  source: SRC-068
+  locator: 安全阀计算书 计算书页 序号5~6 + 109J-7 对照
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 跨机型交叉核实：1#/2# 图纸的 4 个整定压力由此解释
+  conflicts_with: []

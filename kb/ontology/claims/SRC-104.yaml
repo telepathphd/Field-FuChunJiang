@@ -1,0 +1,107 @@
+# 由 tools/p7_dwg_109j.py 生成（109J/81J96 图册 DWG 矢量文本直读；数值为图纸印刷值，含义推定见 note）
+source: SRC-104
+claims:
+- id: CLM-950065
+  subject: BLR-01
+  predicate: air_share_pct
+  value: 55~60
+  unit: '%'
+  mode: null
+  source: SRC-104
+  locator: 109J-6配风系统图 系统标注 + 技术要求 一次风支路
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 图纸标“55~60%Q”；Q 为锅炉总风量（技5）
+  conflicts_with: []
+- id: CLM-950066
+  subject: BLR-02
+  predicate: air_share_pct
+  value: 55~60
+  unit: '%'
+  mode: null
+  source: SRC-104
+  locator: 109J-6配风系统图 系统标注 + 技术要求 一次风支路
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 图纸标“55~60%Q”；Q 为锅炉总风量（技5）
+  conflicts_with: []
+- id: CLM-950067
+  subject: BLR-01
+  predicate: air_share_pct
+  value: 40~45
+  unit: '%'
+  mode: null
+  source: SRC-104
+  locator: 109J-6配风系统图 系统标注 + 技术要求 二次风支路
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 图纸标“40~45%Q”；与 109J-4 的技1“一次风55%/二次风45%”同量级
+  conflicts_with: []
+- id: CLM-950068
+  subject: BLR-02
+  predicate: air_share_pct
+  value: 40~45
+  unit: '%'
+  mode: null
+  source: SRC-104
+  locator: 109J-6配风系统图 系统标注 + 技术要求 二次风支路
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 图纸标“40~45%Q”；与 109J-4 的技1“一次风55%/二次风45%”同量级
+  conflicts_with: []
+- id: CLM-950069
+  subject: BLR-01
+  predicate: note_text
+  value: 配风支路：一次风分送煤风/播煤风/辅助送煤风/看火孔用风/密封(火检冷却)风；返料风与松动风由罗茨风机供（含备用）；一次风、二次风空预器各分上/中/下三段，二次热风可单侧或两侧进风
+  unit: ''
+  mode: null
+  source: SRC-104
+  locator: 109J-6配风系统图 系统标注 + 技术要求
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 技1/技3/技9：风门由设计院布置，电动风门
+  conflicts_with: []
+- id: CLM-950070
+  subject: BLR-02
+  predicate: note_text
+  value: 配风支路：一次风分送煤风/播煤风/辅助送煤风/看火孔用风/密封(火检冷却)风；返料风与松动风由罗茨风机供（含备用）；一次风、二次风空预器各分上/中/下三段，二次热风可单侧或两侧进风
+  unit: ''
+  mode: null
+  source: SRC-104
+  locator: 109J-6配风系统图 系统标注 + 技术要求
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 技1/技3/技9：风门由设计院布置，电动风门
+  conflicts_with: []
+- id: CLM-950071
+  subject: BLR-01
+  predicate: note_text
+  value: 109J-6 技4：图中示出测压点位置，其余温度/流量测点按 109J-9 测点布置图或由设计院设计；技1：设计院应布置一次风量、二次风量及返料风量的测量
+  unit: ''
+  mode: null
+  source: SRC-104
+  locator: 109J-6配风系统图 技术要求 1/4
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-950072
+  subject: BLR-02
+  predicate: note_text
+  value: 109J-6 技4：图中示出测压点位置，其余温度/流量测点按 109J-9 测点布置图或由设计院设计；技1：设计院应布置一次风量、二次风量及返料风量的测量
+  unit: ''
+  mode: null
+  source: SRC-104
+  locator: 109J-6配风系统图 技术要求 1/4
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []

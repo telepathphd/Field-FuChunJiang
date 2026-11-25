@@ -1,0 +1,16 @@
+# 由 tools/p1_dcs_screens.py 生成（DCS 画面转写；所有读数 待核）
+source: SRC-084
+claims:
+- id: CLM-940122
+  subject: DS-DCS-SCREENS
+  predicate: screen_count
+  value: 25
+  unit: 张
+  mode: null
+  source: SRC-084
+  locator: zip 内截图张数
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 3#炉参数.zip
+  conflicts_with: []

@@ -1,0 +1,18 @@
+# 由 tools/p10_denox.py 生成（脱硝工艺图纸 DWG 矢量文本 + 设备清单.xls；1#/2# SNCR，2014 浙江浩普设计）
+source: SRC-130
+claims:
+- id: CLM-960004
+  subject: SYS-DENOX
+  predicate: note_text
+  value: 流程：罐车卸氨 → 氨水卸载泵(AMWP001/002) → 氨水罐(AMWT001/002) → 氨水输送泵(AMWP003/004，一用一备)
+    → 计量模块柜 → 喷枪(14 套) 喷入炉膛；稀释水：除盐水罐(WT001) → 稀释水泵(WP001/002，一用一备) → 与氨水混合；另有压缩空气伴喷、氨泄漏仪
+    HA001/HA002、安全喷淋与洗眼装置、排污泵 AMWP005
+  unit: ''
+  mode: null
+  source: SRC-130
+  locator: 工艺流程图 主流程与位号
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []

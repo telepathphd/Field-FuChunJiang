@@ -1,0 +1,13 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: SYS-AIR
+kind: system
+name_cn: 配风系统
+aliases: []
+status: 未知
+note: 一次风、二次风各 50%Q；送煤风/播煤风各 3×0.5%Q；密封风 1%Q；罗茨风机供返料风与松动风
+refs:
+  boiler:
+  - BLR-03
+props:
+  drawing: 152J-6(Q)
+  source: 系统图转写

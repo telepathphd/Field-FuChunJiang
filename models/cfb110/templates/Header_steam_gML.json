@@ -1,0 +1,68 @@
+{
+ "model": "Header_steam_gML",
+ "ums_version": "1",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "inlet_steam",
+   "portFirst": "\"AB2_HP\""
+  },
+  {
+   "id": "2",
+   "port": "inlet_steam",
+   "portFirst": "\"B1_HP\""
+  },
+  {
+   "id": "3",
+   "port": "inlet_steam",
+   "portFirst": "\"Purchase steam HP\""
+  },
+  {
+   "id": "4",
+   "port": "outlet_steam",
+   "portFirst": "\"HPTG1002\""
+  },
+  {
+   "id": "5",
+   "port": "outlet_steam",
+   "portFirst": "\"HP_MPTG1001\""
+  },
+  {
+   "id": "6",
+   "port": "outlet_steam",
+   "portFirst": "\"KTG1001\""
+  },
+  {
+   "id": "7",
+   "port": "outlet_steam",
+   "portFirst": "\"LetdownEjector\""
+  }
+ ],
+ "specification": [
+  {
+   "tag": "Value",
+   "name": "p",
+   "value": "650",
+   "uom": "psi"
+  },
+  {
+   "tag": "Value",
+   "name": "T",
+   "value": "750",
+   "uom": "degree_fahrenheit"
+  },
+  {
+   "tag": "Include",
+   "name": "p",
+   "value": "true"
+  },
+  {
+   "tag": "Include",
+   "name": "T",
+   "value": "true"
+  }
+ ],
+ "example_unit": "HP_header",
+ "example_file": "gML Utilities/Refinery utility system.gPJ-PB"
+}

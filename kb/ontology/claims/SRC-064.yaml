@@ -1,0 +1,189 @@
+# 由 tools/p15_equipment_agreements.py 生成（1#/2# 冷渣机与床下点火技术协议；含 SRC-065/066 来源订正）
+source: SRC-064
+claims:
+- id: CLM-980015
+  subject: BLR-01
+  predicate: oil_flow_kgph
+  value: 600
+  unit: kg/h
+  mode: null
+  source: SRC-064
+  locator: §2 结构与系统要求 / §5 运行操作说明 2.6 油枪每支油量 600Kg/h
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 每支油枪 600 kg/h；两支合计 1200 kg/h，与 109J-4 烟风道接口图“两只燃烧器燃油量合计1200Kg/h”互证
+  conflicts_with: []
+- id: CLM-980016
+  subject: BLR-01
+  predicate: unit_count
+  value: 2
+  unit: 台
+  mode: null
+  source: SRC-064
+  locator: §2 结构与系统要求 / §5 运行操作说明 2.4 采用两台燃烧器并排布置
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 两台燃烧器并排，接风室前热风道的一次风管直径 1200 mm
+  conflicts_with: []
+- id: CLM-980017
+  subject: BLR-01
+  predicate: tube_diameter_mm
+  value: 1200
+  unit: mm
+  mode: null
+  source: SRC-064
+  locator: §2 结构与系统要求 / §5 运行操作说明 2.4 一次风管直径 1200mm
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-980018
+  subject: BLR-01
+  predicate: oil_P_MPag
+  value: 0~2.5
+  unit: MPag
+  mode: null
+  source: SRC-064
+  locator: §2 结构与系统要求 / §5 运行操作说明 2.6 油管路油压 0~2.5MPa
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 与 109J-4 技3“燃油压力 2.0-2.5MPa”一致；雾化要求阀后压力 >1.0MPa
+  conflicts_with: []
+- id: CLM-980019
+  subject: BLR-01
+  predicate: oil_pump_P_MPag
+  value: 3.0
+  unit: MPag
+  mode: null
+  source: SRC-064
+  locator: §2 结构与系统要求 / §5 运行操作说明 油泵工作压力建议 3.0MPa
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 油泵型式为螺杆泵或齿轮泵
+  conflicts_with: []
+- id: CLM-980020
+  subject: BLR-01
+  predicate: excess_air_alpha
+  value: 1.8
+  unit: '1'
+  mode: null
+  source: SRC-064
+  locator: §2 结构与系统要求 / §5 运行操作说明 5.2 点火过程维持过剩空气系数 1.8 左右
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 点火阶段 α≈1.8 高于额定负荷 1.2（CLM-910110）
+  conflicts_with: []
+- id: CLM-980021
+  subject: BLR-01
+  predicate: note_text
+  value: 点火操作要点：点火床料含碳量 ≤2%；点火前关一次风主风门（留漏风）、燃烧风大进风管开度约 30%；引风机维持炉膛出口负压约 100 Pa；油枪前油压
+    ≥1.0 MPa；油枪雾化片 Φ1.8/2.0/2.4/2.6 逐级试验；点火失败立即停油、通风 5 min，三次不成功须断电 15 min；点火后 2 h
+    为预热阶段，风室热烟气温度控制在 700℃ 以上（上限数字在 docx 抽取中缺失，需回原文）
+  unit: ''
+  mode: null
+  source: SRC-064
+  locator: §2 结构与系统要求 / §5 运行操作说明
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: 部分数值在 docx 转文本时随公式/图片丢失（如床料厚度、各阶段温度上限），需回原 .docx 核对
+  conflicts_with: []
+- id: CLM-980022
+  subject: BLR-02
+  predicate: oil_flow_kgph
+  value: 600
+  unit: kg/h
+  mode: null
+  source: SRC-064
+  locator: §2 结构与系统要求 / §5 运行操作说明 2.6 油枪每支油量 600Kg/h
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 每支油枪 600 kg/h；两支合计 1200 kg/h，与 109J-4 烟风道接口图“两只燃烧器燃油量合计1200Kg/h”互证
+  conflicts_with: []
+- id: CLM-980023
+  subject: BLR-02
+  predicate: unit_count
+  value: 2
+  unit: 台
+  mode: null
+  source: SRC-064
+  locator: §2 结构与系统要求 / §5 运行操作说明 2.4 采用两台燃烧器并排布置
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 两台燃烧器并排，接风室前热风道的一次风管直径 1200 mm
+  conflicts_with: []
+- id: CLM-980024
+  subject: BLR-02
+  predicate: tube_diameter_mm
+  value: 1200
+  unit: mm
+  mode: null
+  source: SRC-064
+  locator: §2 结构与系统要求 / §5 运行操作说明 2.4 一次风管直径 1200mm
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-980025
+  subject: BLR-02
+  predicate: oil_P_MPag
+  value: 0~2.5
+  unit: MPag
+  mode: null
+  source: SRC-064
+  locator: §2 结构与系统要求 / §5 运行操作说明 2.6 油管路油压 0~2.5MPa
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 与 109J-4 技3“燃油压力 2.0-2.5MPa”一致；雾化要求阀后压力 >1.0MPa
+  conflicts_with: []
+- id: CLM-980026
+  subject: BLR-02
+  predicate: oil_pump_P_MPag
+  value: 3.0
+  unit: MPag
+  mode: null
+  source: SRC-064
+  locator: §2 结构与系统要求 / §5 运行操作说明 油泵工作压力建议 3.0MPa
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 油泵型式为螺杆泵或齿轮泵
+  conflicts_with: []
+- id: CLM-980027
+  subject: BLR-02
+  predicate: excess_air_alpha
+  value: 1.8
+  unit: '1'
+  mode: null
+  source: SRC-064
+  locator: §2 结构与系统要求 / §5 运行操作说明 5.2 点火过程维持过剩空气系数 1.8 左右
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 点火阶段 α≈1.8 高于额定负荷 1.2（CLM-910110）
+  conflicts_with: []
+- id: CLM-980028
+  subject: BLR-02
+  predicate: note_text
+  value: 点火操作要点：点火床料含碳量 ≤2%；点火前关一次风主风门（留漏风）、燃烧风大进风管开度约 30%；引风机维持炉膛出口负压约 100 Pa；油枪前油压
+    ≥1.0 MPa；油枪雾化片 Φ1.8/2.0/2.4/2.6 逐级试验；点火失败立即停油、通风 5 min，三次不成功须断电 15 min；点火后 2 h
+    为预热阶段，风室热烟气温度控制在 700℃ 以上（上限数字在 docx 抽取中缺失，需回原文）
+  unit: ''
+  mode: null
+  source: SRC-064
+  locator: §2 结构与系统要求 / §5 运行操作说明
+  confidence: B
+  status: 待核
+  extracted_by: 人工
+  note: 部分数值在 docx 转文本时随公式/图片丢失（如床料厚度、各阶段温度上限），需回原 .docx 核对
+  conflicts_with: []

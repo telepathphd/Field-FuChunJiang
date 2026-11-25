@@ -1,0 +1,16 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: EQP-SAF
+kind: eqp
+name_cn: 二次风机
+aliases: []
+status: 未知
+note: 承担约 50% 总风量；去二次风箱与后墙二次风。
+refs:
+  system:
+  - SYS-AIR
+  boiler:
+  - BLR-03
+  downstream:
+  - EQP-APH-SA
+props:
+  drawing: 152J-6(Q)

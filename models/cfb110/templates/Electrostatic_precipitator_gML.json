@@ -1,0 +1,54 @@
+{
+ "model": "Electrostatic_precipitator_gML",
+ "ums_version": "1",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "Inlet"
+  },
+  {
+   "id": "2",
+   "port": "inlet"
+  },
+  {
+   "id": "3",
+   "port": "Outlet"
+  },
+  {
+   "id": "4",
+   "port": "outlet"
+  }
+ ],
+ "specification": [
+  {
+   "tag": "ConfigurationMode",
+   "name": "Ash removal specification",
+   "value": "Efficiency"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure",
+   "value": "IP_Automatic_Fast"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Pressure specification",
+   "value": "Pressure drop"
+  },
+  {
+   "tag": "Value",
+   "name": "calc_ash.eta",
+   "value": "99.5",
+   "uom": "percent"
+  },
+  {
+   "tag": "Value",
+   "name": "cs.PD_specs",
+   "value": "1500",
+   "uom": "pascal"
+  }
+ ],
+ "example_unit": "ESP",
+ "example_file": "gML Power/PCPP flowsheet.gPJ-PB"
+}

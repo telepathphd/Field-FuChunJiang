@@ -1,0 +1,181 @@
+{
+ "model": "Recycle_breaker_gML",
+ "ums_version": "4",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "inlet"
+  },
+  {
+   "id": "2",
+   "port": "outlet"
+  }
+ ],
+ "specification": [
+  {
+   "tag": "ConfigurationMode",
+   "name": "Component specification",
+   "value": "SP_F_w.Component fractions and overall flowrate"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Composition specification",
+   "value": "SP_F_w.Mass_basis"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Flowrate specification",
+   "value": "SP_F_w.Mass"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initial flow",
+   "value": "Specified flow and composition"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure",
+   "value": "IP_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure type",
+   "value": "IP_Automatic_Robust"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Operation mode",
+   "value": "ClosedCase"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Phase",
+   "value": "Multiphase"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "SP_H.Thermal specification",
+   "value": "SP_H.Temperature"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Component flowrate specification",
+   "value": "SP_F_w.Mass_flowrate",
+   "active": "false"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "IP_On OR OpenCase"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "SP_H.Specifications_On"
+  },
+  {
+   "tag": "ActiveMode",
+   "mode": "SP_H.Themal specification ModeSet enabled"
+  },
+  {
+   "tag": "Value",
+   "name": "damping_factor",
+   "value": "0.25",
+   "default": "true"
+  },
+  {
+   "tag": "Value",
+   "name": "enthalpy_scale",
+   "value": "1000.0",
+   "default": "true"
+  },
+  {
+   "tag": "Value",
+   "name": "epsilon_limit",
+   "value": "1.0E-4",
+   "default": "true"
+  },
+  {
+   "tag": "Value",
+   "name": "flow_scale",
+   "value": "10.0",
+   "default": "true",
+   "uom": "kilogram_per_second"
+  },
+  {
+   "tag": "Value",
+   "name": "max_counter",
+   "value": "1000",
+   "default": "true"
+  },
+  {
+   "tag": "Value",
+   "name": "pressure",
+   "value": "     5.00873",
+   "uom": "bar"
+  },
+  {
+   "tag": "DistributedValue",
+   "name": "SP_F_w.component_mass_flowrate",
+   "dimensions": "4",
+   "uom": "kilogram_per_second",
+   "datum_count": 4,
+   "sample": [
+    {
+     "indices": "0",
+     "value": "0"
+    },
+    {
+     "indices": "1",
+     "value": "1"
+    },
+    {
+     "indices": "2",
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "tag": "Value",
+   "name": "SP_F_w.mass_flowrate",
+   "value": "     2.45268",
+   "uom": "kilogram_per_second"
+  },
+  {
+   "tag": "DistributedValue",
+   "name": "SP_F_w.mass_fraction",
+   "dimensions": "3",
+   "uom": "kilogram_per_kilogram",
+   "datum_count": 3,
+   "sample": [
+    {
+     "indices": "0",
+     "value": "0.00816978"
+    },
+    {
+     "indices": "1",
+     "value": "0.991830"
+    },
+    {
+     "indices": "2",
+     "value": "5.84530E-07"
+    }
+   ],
+   "extra_attrs": {
+    "possiblyTruncated": "false"
+   }
+  },
+  {
+   "tag": "Value",
+   "name": "SP_H.T",
+   "value": "350",
+   "uom": "kelvin"
+  },
+  {
+   "tag": "Include",
+   "name": "pressure",
+   "value": "false"
+  }
+ ],
+ "example_unit": "RB_water_anode",
+ "example_file": "AML-ECR/Electrolyser system optimisation.gPJ-PB"
+}

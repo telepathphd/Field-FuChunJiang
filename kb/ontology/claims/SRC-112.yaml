@@ -1,0 +1,55 @@
+# 由 tools/p7_dwg_109j.py 生成（109J/81J96 图册 DWG 矢量文本直读；数值为图纸印刷值，含义推定见 note）
+source: SRC-112
+claims:
+- id: CLM-950155
+  subject: BLR-01
+  predicate: test_sleeve_count
+  value: 36
+  unit: 个
+  mode: null
+  source: SRC-112
+  locator: 81J96-0(Ⅰ)锅炉人孔门 技术要求 技4
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 技4：炉膛处测试套管共 36 点，安装时向下倾斜 30°；技8：水冷风室处现场开 6-Ø58 孔
+  conflicts_with: []
+- id: CLM-950156
+  subject: BLR-02
+  predicate: test_sleeve_count
+  value: 36
+  unit: 个
+  mode: null
+  source: SRC-112
+  locator: 81J96-0(Ⅰ)锅炉人孔门 技术要求 技4
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 技4：炉膛处测试套管共 36 点，安装时向下倾斜 30°；技8：水冷风室处现场开 6-Ø58 孔
+  conflicts_with: []
+- id: CLM-950157
+  subject: BLR-01
+  predicate: note_text
+  value: 门孔：人孔门 500×350、防爆门 Ø450/Ø550、测试孔若干；技3：锅炉本体测点布置详见 81J-9(Ⅰ)；技2：所有膜式壁处门类支架必须密封焊接
+  unit: ''
+  mode: null
+  source: SRC-112
+  locator: 81J96-0(Ⅰ)锅炉人孔门 技术要求 技1~技8
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-950158
+  subject: BLR-02
+  predicate: note_text
+  value: 门孔：人孔门 500×350、防爆门 Ø450/Ø550、测试孔若干；技3：锅炉本体测点布置详见 81J-9(Ⅰ)；技2：所有膜式壁处门类支架必须密封焊接
+  unit: ''
+  mode: null
+  source: SRC-112
+  locator: 81J96-0(Ⅰ)锅炉人孔门 技术要求 技1~技8
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []

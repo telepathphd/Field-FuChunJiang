@@ -1,0 +1,250 @@
+# 由 tools/p1_dcs_screens.py 生成（DCS 画面转写；所有读数 待核）
+source: SRC-085
+claims:
+- id: CLM-940001
+  subject: BLR-03
+  predicate: observed_steam_flow_tph
+  value: 130.2
+  unit: t/h
+  mode: 约 132 t/h（给水 200℃）
+  source: SRC-085
+  locator: snap_01_load130（给水200℃ 130负荷汽水png.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（main_steam.outlet_flow），未与点表复核
+  conflicts_with: []
+- id: CLM-940002
+  subject: BLR-03
+  predicate: observed_steam_T_C
+  value: 535.1
+  unit: ℃
+  mode: 约 132 t/h（给水 200℃）
+  source: SRC-085
+  locator: snap_01_load130（给水200℃ 130负荷汽水png.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（main_steam.outlet_temp），未与点表复核
+  conflicts_with: []
+- id: CLM-940003
+  subject: BLR-03
+  predicate: observed_drum_P_MPa
+  value: 9.9
+  unit: MPa
+  mode: 约 132 t/h（给水 200℃）
+  source: SRC-085
+  locator: snap_01_load130（给水200℃ 130负荷汽水png.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（steam_drum.pressure[0]），未与点表复核；压力表压/绝压未标（Q6）
+  conflicts_with: []
+- id: CLM-940004
+  subject: BLR-03
+  predicate: observed_steam_flow_tph
+  value: 150.6
+  unit: t/h
+  mode: 约 152 t/h
+  source: SRC-085
+  locator: snap_02_load150（3#炉150 汽水.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（main_steam.outlet_flow），未与点表复核
+  conflicts_with: []
+- id: CLM-940005
+  subject: BLR-03
+  predicate: observed_steam_T_C
+  value: 534.9
+  unit: ℃
+  mode: 约 152 t/h
+  source: SRC-085
+  locator: snap_02_load150（3#炉150 汽水.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（main_steam.outlet_temp），未与点表复核
+  conflicts_with: []
+- id: CLM-940006
+  subject: BLR-03
+  predicate: observed_drum_P_MPa
+  value: 9.8
+  unit: MPa
+  mode: 约 152 t/h
+  source: SRC-085
+  locator: snap_02_load150（3#炉150 汽水.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（steam_drum.pressure[0]），未与点表复核；压力表压/绝压未标（Q6）
+  conflicts_with: []
+- id: CLM-940007
+  subject: BLR-03
+  predicate: observed_steam_flow_tph
+  value: 149.3
+  unit: t/h
+  mode: 约 154 t/h
+  source: SRC-085
+  locator: snap_03_20230812（b7e09092692399c114cedfe8e803e32.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（main_steam.outlet_flow），未与点表复核
+  conflicts_with: []
+- id: CLM-940008
+  subject: BLR-03
+  predicate: observed_steam_T_C
+  value: 532.0
+  unit: ℃
+  mode: 约 154 t/h
+  source: SRC-085
+  locator: snap_03_20230812（b7e09092692399c114cedfe8e803e32.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（main_steam.outlet_temp），未与点表复核
+  conflicts_with: []
+- id: CLM-940009
+  subject: BLR-03
+  predicate: observed_drum_P_MPa
+  value: 9.74
+  unit: MPa
+  mode: 约 154 t/h
+  source: SRC-085
+  locator: snap_03_20230812（b7e09092692399c114cedfe8e803e32.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（steam_drum.pressure[0]），未与点表复核；压力表压/绝压未标（Q6）
+  conflicts_with: []
+- id: CLM-940010
+  subject: BLR-03
+  predicate: observed_steam_flow_tph
+  value: 152.3
+  unit: t/h
+  mode: 约 152 t/h
+  source: SRC-085
+  locator: snap_04_20230827（23.8.27（汽水）.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（main_steam.outlet_flow），未与点表复核
+  conflicts_with: []
+- id: CLM-940011
+  subject: BLR-03
+  predicate: observed_steam_T_C
+  value: 539.1
+  unit: ℃
+  mode: 约 152 t/h
+  source: SRC-085
+  locator: snap_04_20230827（23.8.27（汽水）.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（main_steam.outlet_temp），未与点表复核
+  conflicts_with: []
+- id: CLM-940012
+  subject: BLR-03
+  predicate: observed_drum_P_MPa
+  value: 9.9
+  unit: MPa
+  mode: 约 152 t/h
+  source: SRC-085
+  locator: snap_04_20230827（23.8.27（汽水）.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（steam_drum.pressure[0]），未与点表复核；压力表压/绝压未标（Q6）
+  conflicts_with: []
+- id: CLM-940013
+  subject: BLR-03
+  predicate: observed_steam_flow_tph
+  value: 159.6
+  unit: t/h
+  mode: 约 163 t/h
+  source: SRC-085
+  locator: snap_05_20230901（0590bbd18ed7ec5e6618b18082d50bf.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（main_steam.outlet_flow），未与点表复核
+  conflicts_with: []
+- id: CLM-940014
+  subject: BLR-03
+  predicate: observed_steam_T_C
+  value: 535.2
+  unit: ℃
+  mode: 约 163 t/h
+  source: SRC-085
+  locator: snap_05_20230901（0590bbd18ed7ec5e6618b18082d50bf.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（main_steam.outlet_temp），未与点表复核
+  conflicts_with: []
+- id: CLM-940015
+  subject: BLR-03
+  predicate: observed_drum_P_MPa
+  value: 10.03
+  unit: MPa
+  mode: 约 163 t/h
+  source: SRC-085
+  locator: snap_05_20230901（0590bbd18ed7ec5e6618b18082d50bf.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（steam_drum.pressure[0]），未与点表复核；压力表压/绝压未标（Q6）
+  conflicts_with: []
+- id: CLM-940016
+  subject: BLR-03
+  predicate: observed_steam_flow_tph
+  value: 164.6
+  unit: t/h
+  mode: 约 168 t/h
+  source: SRC-085
+  locator: snap_06_20230913（2f5f8c327ff6aae8776a27f704024dd.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（main_steam.outlet_flow），未与点表复核
+  conflicts_with: []
+- id: CLM-940017
+  subject: BLR-03
+  predicate: observed_steam_T_C
+  value: 535.6
+  unit: ℃
+  mode: 约 168 t/h
+  source: SRC-085
+  locator: snap_06_20230913（2f5f8c327ff6aae8776a27f704024dd.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（main_steam.outlet_temp），未与点表复核
+  conflicts_with: []
+- id: CLM-940018
+  subject: BLR-03
+  predicate: observed_drum_P_MPa
+  value: 10.08
+  unit: MPa
+  mode: 约 168 t/h
+  source: SRC-085
+  locator: snap_06_20230913（2f5f8c327ff6aae8776a27f704024dd.jpg）
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 画面读数（steam_drum.pressure[0]），未与点表复核；压力表压/绝压未标（Q6）
+  conflicts_with: []
+- id: CLM-940123
+  subject: DS-DCS-SCREENS
+  predicate: snapshot_count
+  value: 6
+  unit: 个
+  mode: null
+  source: SRC-085
+  locator: transcribed snapshots
+  confidence: B
+  status: 待核
+  extracted_by: LLM
+  note: 3号炉汽水系统.yaml 已转写工况
+  conflicts_with: []

@@ -1,0 +1,13 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写）；手工内容放 props/note，改首行即视为人工文件。
+id: SYS-BLOWDOWN
+kind: system
+name_cn: 定期排污系统
+aliases: []
+status: 未知
+note: 8 路 DN20 支管、每条 2 只串联截止阀；经定排母管与总阀 32 排出
+refs:
+  boiler:
+  - BLR-03
+props:
+  drawing: 152J-7(Q)
+  source: 系统图转写

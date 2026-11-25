@@ -1,0 +1,71 @@
+# 由 tools/p14_safety_ignition.py 生成（安全阀计算书 XLS + 燃油点火说明书 PDF 文本层）
+source: SRC-072
+claims:
+- id: CLM-970009
+  subject: BLR-03
+  predicate: note_text
+  value: 点火系统由 DHK-II 就地点火控制柜、JGD-20 高能点火装置、JDTZ-300 电动推进装置、JHJ-Ⅰ-2 火焰检测装置、机械雾化油枪
+    JJYQ-600 组成（江阴创捷电气）；为 DCS 提供无源触点动作信号
+  unit: ''
+  mode: null
+  source: SRC-072
+  locator: 第 3 页 一、系统组成
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 与 109J-3（1#/2#）的床下点火测点表互为对照：1#/2# 油枪为机械雾化、油压 2.0~2.5MPa
+  conflicts_with: []
+- id: CLM-970010
+  subject: BLR-03
+  predicate: note_text
+  value: 点火控制三种方式：就地手操、远方盘面点动、远方 DCS 程控；可实现就地/远方切换、火焰监视与运行工况指示
+  unit: ''
+  mode: null
+  source: SRC-072
+  locator: 第 3 页 二、系统主要控制逻辑
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-970011
+  subject: BLR-03
+  predicate: note_text
+  value: 点火系统工作条件：控制/油阀/点火 AC220V，推进器电机 AC380V，额定功率 1.5 kW；就地控制柜环境温度 ≤50℃、点火器与推进器
+    ≤80℃，海拔 ≤1000 m
+  unit: ''
+  mode: null
+  source: SRC-072
+  locator: 第 3 页 三、工作条件
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-970012
+  subject: BLR-03
+  predicate: note_text
+  value: 点火操作时序：吹扫点火管路 2~3 min → 进点火枪 → 开油阀并点火 → 火检亮后伴烧 10 s → 退点火枪；油枪停投后必须吹扫；温度超
+    850℃ 需报警（后者见 109J-3 注5）
+  unit: ''
+  mode: null
+  source: SRC-072
+  locator: 第 4 页 五、操作过程
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []
+- id: CLM-970013
+  subject: BLR-03
+  predicate: note_text
+  value: 就地控制柜外形 1400×650×400 mm（防尘防水柜式），防爆/仪控接口详见说明书附图（原理图与端子连接图）
+  unit: ''
+  mode: null
+  source: SRC-072
+  locator: 第 5 页 六、安装
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: ''
+  conflicts_with: []

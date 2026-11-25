@@ -1,0 +1,17 @@
+# 由 tools/p1_entities.py 生成；手工内容放 props/note。首行改成其他文字即视为人工文件，生成器不再覆盖。
+id: MDL-0203CFBPC-CFB0203-BPC5
+kind: model
+name_cn: CFB0203_BPC5
+aliases:
+- CFB0203_BPC5
+status: 未知
+note: ''
+refs:
+  app:
+  - RTO-0203CFBPC
+props:
+  original_file: Model0203CFBP_不看二次风03_线性.zip
+  create_time: '2026-09-18T10:17:50.287'
+  inputs: '5'
+  outputs: '2'
+  variant: 0203CFBPC__实时优化应用工程20260920172821195

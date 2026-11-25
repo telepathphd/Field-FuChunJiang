@@ -1,0 +1,237 @@
+# 由 tools/p1_diagrams.py 生成（3#炉系统图转写，OCR 来源一律 待核/C）
+source: SRC-079
+claims:
+- id: CLM-930003
+  subject: SYS-COMBUST
+  predicate: note_text
+  value: 煤→煤仓→给煤机×3→炉膛；物料经旋风分离器、返料器循环回炉膛；烟气经尾部烟道→除尘器→引风机→烟囱
+  unit: ''
+  mode: null
+  source: SRC-079
+  locator: §1 系统拓扑与工艺流程
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: ''
+  conflicts_with: []
+- id: CLM-930019
+  subject: EQP-COALFEEDER
+  predicate: capacity_tph
+  value: 12
+  unit: t/h
+  mode: null
+  source: SRC-079
+  locator: §2 核心设备与烟风参数（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 单台出力
+  conflicts_with: []
+- id: CLM-930020
+  subject: EQP-COALFEEDER
+  predicate: unit_count
+  value: 3
+  unit: 台
+  mode: null
+  source: SRC-079
+  locator: §2 核心设备与烟风参数（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: ''
+  conflicts_with: []
+- id: CLM-930021
+  subject: EQP-COALFEEDER
+  predicate: redundancy
+  value: 2 台运行（24 t/h）即可满足满负荷
+  unit: ''
+  mode: null
+  source: SRC-079
+  locator: §2 核心设备与烟风参数（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: ''
+  conflicts_with: []
+- id: CLM-930022
+  subject: EQP-SLAGCOOLER
+  predicate: capacity_tph
+  value: 3
+  unit: t/h
+  mode: null
+  source: SRC-079
+  locator: §2 核心设备与烟风参数（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 单台处理量
+  conflicts_with: []
+- id: CLM-930023
+  subject: EQP-SLAGCOOLER
+  predicate: unit_count
+  value: 3
+  unit: 台
+  mode: null
+  source: SRC-079
+  locator: §2 核心设备与烟风参数（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: ''
+  conflicts_with: []
+- id: CLM-930024
+  subject: EQP-SLAGCOOLER
+  predicate: inlet_T_C
+  value: 900
+  unit: ℃
+  mode: null
+  source: SRC-079
+  locator: §2 核心设备与烟风参数（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 炉膛排渣温度
+  conflicts_with: []
+- id: CLM-930025
+  subject: EQP-SLAGCOOLER
+  predicate: outlet_T_C
+  value: 150
+  unit: ℃
+  mode: null
+  source: SRC-079
+  locator: §2 核心设备与烟风参数（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 冷却后排出温度要求
+  conflicts_with: []
+- id: CLM-930026
+  subject: EQP-SLAGCOOLER
+  predicate: redundancy
+  value: 1 台运行（3 t/h）即可满足满负荷
+  unit: ''
+  mode: null
+  source: SRC-079
+  locator: §2 核心设备与烟风参数（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: ''
+  conflicts_with: []
+- id: CLM-930027
+  subject: EQP-LOOPFAN
+  predicate: flow_nm3h
+  value: 600
+  unit: Nm3/h
+  mode: null
+  source: SRC-079
+  locator: §2 核心设备与烟风参数（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 单台风量
+  conflicts_with: []
+- id: CLM-930028
+  subject: EQP-LOOPFAN
+  predicate: pressure_kpa
+  value: 45
+  unit: kPa
+  mode: null
+  source: SRC-079
+  locator: §2 核心设备与烟风参数（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: ''
+  conflicts_with: []
+- id: CLM-930029
+  subject: EQP-LOOPFAN
+  predicate: unit_count
+  value: 3
+  unit: 台
+  mode: null
+  source: SRC-079
+  locator: §2 核心设备与烟风参数（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 共 3 台，其中 1 台备用
+  conflicts_with: []
+- id: CLM-930030
+  subject: EQP-APH-PA
+  predicate: flow_nm3h
+  value: 65000
+  unit: Nm3/h
+  mode: null
+  source: SRC-079
+  locator: §2 核心设备与烟风参数（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 设计煤种；校核煤种 66500 Nm³/h
+  conflicts_with: []
+- id: CLM-930031
+  subject: EQP-APH-PA
+  predicate: resistance_pa
+  value: 10000
+  unit: Pa
+  mode: null
+  source: SRC-079
+  locator: §2 核心设备与烟风参数（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 风侧阻力，按空预器进口压力计；未含储备系数
+  conflicts_with: []
+- id: CLM-930032
+  subject: EQP-APH-SA
+  predicate: flow_nm3h
+  value: 65000
+  unit: Nm3/h
+  mode: null
+  source: SRC-079
+  locator: §2 核心设备与烟风参数（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 设计煤种；校核煤种 66500 Nm³/h
+  conflicts_with: []
+- id: CLM-930033
+  subject: EQP-APH-SA
+  predicate: resistance_pa
+  value: 8000
+  unit: Pa
+  mode: null
+  source: SRC-079
+  locator: §2 核心设备与烟风参数（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 风侧阻力，按空预器进口压力计
+  conflicts_with: []
+- id: CLM-930036
+  subject: EQP-IDF
+  predicate: flow_nm3h
+  value: 146000
+  unit: Nm3/h
+  mode: null
+  source: SRC-079
+  locator: §2 核心设备与烟风参数（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 设计煤种烟气量；校核 149000 Nm³/h；不含 SCR 阻力
+  conflicts_with: []
+- id: CLM-930037
+  subject: EQP-IDF
+  predicate: resistance_pa
+  value: 3800
+  unit: Pa
+  mode: null
+  source: SRC-079
+  locator: §2 核心设备与烟风参数（YAML）
+  confidence: C
+  status: 待核
+  extracted_by: LLM
+  note: 烟侧阻力，按空预器出口压力计
+  conflicts_with: []

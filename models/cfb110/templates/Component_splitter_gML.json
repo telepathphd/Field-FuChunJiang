@@ -1,0 +1,101 @@
+{
+ "model": "Component_splitter_gML",
+ "ums_version": "5",
+ "spec_version": "7",
+ "ports": [
+  {
+   "id": "1",
+   "port": "inlet"
+  },
+  {
+   "id": "2",
+   "port": "outlet",
+   "portFirst": "1"
+  },
+  {
+   "id": "3",
+   "port": "outlet",
+   "portFirst": "2"
+  },
+  {
+   "id": "4",
+   "port": "setPort",
+   "portFirst": "1"
+  }
+ ],
+ "specification": [
+  {
+   "tag": "ConfigurationMode",
+   "name": "Low flow protection",
+   "value": "Low_flow_On"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Outlet specification",
+   "value": "Split fractions"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Pressure specification",
+   "value": "Same as inlet"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Stream specification",
+   "value": "Specify all streams except last"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Temperature specification",
+   "value": "Same as inlet temperature"
+  },
+  {
+   "tag": "ConfigurationMode",
+   "name": "Initialisation procedure",
+   "value": "IP_Automatic_Fast",
+   "active": "false"
+  },
+  {
+   "tag": "Value",
+   "name": "flow_scale",
+   "value": "10.0",
+   "default": "true",
+   "uom": "kilogram_per_second"
+  },
+  {
+   "tag": "Value",
+   "name": "MB.small_mass_flowrate",
+   "value": "1.0E-9",
+   "default": "true",
+   "uom": "kilogram_per_second"
+  },
+  {
+   "tag": "DistributedValue",
+   "name": "MB.spec_split_fraction",
+   "dimensions": "3,1",
+   "uom": "fraction",
+   "datum_count": 2,
+   "sample": [
+    {
+     "indices": "0,0",
+     "value": "0"
+    },
+    {
+     "indices": "2,0",
+     "value": "0"
+    }
+   ],
+   "extra_attrs": {
+    "possiblyTruncated": "false"
+   }
+  },
+  {
+   "tag": "Value",
+   "name": "stream_index_for_bus",
+   "value": "1",
+   "default": "true"
+  }
+ ],
+ "example_unit": "Water_adsorption",
+ "example_file": "AML-ECR/Electrolyser system optimisation.gPJ-PB"
+}

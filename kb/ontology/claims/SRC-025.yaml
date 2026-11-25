@@ -1,0 +1,55 @@
+# 由 tools/p1_claims.py 生成；改断言请改生成逻辑或在该文件手改后重跑校验。
+source: SRC-025
+claims:
+- subject: DS-B2R3L
+  predicate: column_count
+  value: 6
+  unit: 列
+  mode: null
+  source: SRC-025
+  locator: '#首行表头'
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: 不含时间段列
+  conflicts_with: []
+  id: CLM-000021
+- subject: DS-B2R3L
+  predicate: row_count
+  value: 90721
+  unit: 行
+  mode: null
+  source: SRC-025
+  locator: '#数据行计数'
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: ''
+  conflicts_with: []
+  id: CLM-000022
+- subject: DS-B2R3L
+  predicate: sample_interval_s
+  value: 20
+  unit: s
+  mode: null
+  source: SRC-025
+  locator: '#相邻时间戳差'
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: 时间戳 26/08/26 14:00:00 -> 26/08/26 14:00:20
+  conflicts_with: []
+  id: CLM-000023
+- subject: DS-B2R3L
+  predicate: span_days
+  value: 21
+  unit: 天
+  mode: null
+  source: SRC-025
+  locator: '#文件名时间范围'
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: 2026.08.26 14:00:00 - 2026.09.16 14:00:00
+  conflicts_with: []
+  id: CLM-000024

@@ -1,0 +1,16 @@
+# 由 tools/p1_entities.py 生成；手工内容放 props/note。首行改成其他文字即视为人工文件，生成器不再覆盖。
+id: PLT-FCJ
+kind: plant
+name_cn: 江苏富春江环保热电
+aliases:
+- 富春江热电
+- 热电0821
+status: 运行
+note: 现场工程主体。三台循环流化床锅炉，RTO 按炉组合部署。
+refs:
+  boilers:
+  - BLR-01
+  - BLR-02
+  - BLR-03
+props:
+  site: 江苏
