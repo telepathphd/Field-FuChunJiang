@@ -1,0 +1,105 @@
+{
+  "id": "BLR-01",
+  "name": "1# CFB (UG-110/9.8-M2, 109J-SM1)",
+  "family": "A",
+  "topology": {
+    "sh_stages": 2,
+    "eco_groups": 1,
+    "scr": false,
+    "low_eco": true,
+    "aph_groups": 1
+  },
+  "design": {
+    "steam_tph": 143,
+    "eta": 0.895,
+    "alpha": 1.2,
+    "pa_share": 0.55,
+    "fw_T_C": 158,
+    "fw_P_bar": 114,
+    "steam_P_bar": 99,
+    "drum_P_MPag": 10.9,
+    "ash_return": 0.985,
+    "air_T_C": 20,
+    "hot_air_PA_C": 175,
+    "hot_air_SA_C": 171,
+    "exhaust_T_C": 136,
+    "design_coal_tph": 23.85,
+    "mcr_tph": 143,
+    "rated_tph": 110,
+    "leak_frac": 0.03,
+    "note": "与 2# 同型号同参数（差异仅投产日期，设计说明书同册 SRC-067）；设计点 143 t/h 与煤耗 23.85 t/h 自洽（η=89.5%）"
+  },
+  "coal": {
+    "basis": "1#/2# 设计煤种（烟煤）SRC-067 §1/2，CLM-910060",
+    "Car": 47,
+    "Har": 3.5,
+    "Oar": 5.6,
+    "Nar": 1,
+    "Sar": 1,
+    "Mar": 8.25,
+    "Aar": 33.65,
+    "Qnet_kJ_kg": 18860,
+    "pseudo": {
+      "H_over_C": 0.886,
+      "O_over_C": 0.0894,
+      "N_over_C": 0.0182,
+      "S_over_C": 0.008,
+      "MW": 14.8272,
+      "hf_J_mol": -21711,
+      "cp_J_molK": 22.2,
+      "o2_per_coal": 1.1848
+    }
+  },
+  "ht": {
+    "BED_HX": {
+      "A_m2": 1550,
+      "U": 39.7,
+      "T_h_guess_K": 1223.15
+    },
+    "SH_FURN": {
+      "A_m2": 590,
+      "U": 50,
+      "T_h_guess_K": 1241.15
+    },
+    "SH_BACK": {
+      "A_m2": 780,
+      "U": 50,
+      "T_h_guess_K": 1006.15
+    },
+    "ECO": {
+      "A_m2": 1980,
+      "U": 50,
+      "T_h_guess_K": 586.15
+    },
+    "APH_PA": {
+      "T_cold_out_C": 155
+    },
+    "APH_SA": {
+      "T_cold_out_C": 153
+    },
+    "LOW_ECO": {
+      "T_out_C": 136
+    },
+    "pressure": {
+      "BED_DP_kPa": -7,
+      "SA_NOZ_kPa": -7,
+      "FURN_DP_kPa": -0.5,
+      "SH_DP_kPa": -0.1,
+      "ECO_DP_kPa": -0.1,
+      "APH_DP_kPa": -0.25,
+      "SEAL_kPa": 7,
+      "ID_FAN_kPa": 1.3
+    }
+  },
+  "evidence": {
+    "nameplate": "SRC-067",
+    "limits": "SRC-073",
+    "dcs": "none (dcs_snapshots only BLR-02/03)",
+    "series": "B01R1 22 tags 2025-12-09~2026-06-06",
+    "runlog": "0103CFBP"
+  },
+  "verification": {
+    "anchors": [],
+    "note": "锚点待 kb/registry/boiler_steady_points.csv 生成后回填（按 10 t/h 档取 2 点）"
+  }
+}

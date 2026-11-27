@@ -1,0 +1,192 @@
+{
+  "id": "BLR-03",
+  "name": "3# CFB (UG-110/9.8-M, 152J-SM1(Q))",
+  "family": "B",
+  "topology": {
+    "sh_stages": 3,
+    "eco_groups": 2,
+    "scr": true,
+    "low_eco": true,
+    "aph_groups": 1
+  },
+  "design": {
+    "steam_tph": 150,
+    "eta": 0.924,
+    "alpha": 1.16,
+    "pa_share": 0.5,
+    "fw_T_C": 215,
+    "fw_P_bar": 114,
+    "steam_P_bar": 99,
+    "drum_P_MPag": 10.8,
+    "ash_return": 0.99341,
+    "air_T_C": 35,
+    "hot_air_PA_C": 159,
+    "hot_air_SA_C": 164,
+    "exhaust_T_C": 140,
+    "design_coal_tph": 19.7,
+    "mcr_tph": 165,
+    "rated_tph": 150,
+    "leak_frac": 0.03,
+    "furn_hx": false,
+    "furn_hx_mode": "duty",
+    "furn_duty_kW": 0.0,
+    "spray1_tph": 0.0,
+    "spray2_tph": 0.0,
+    "_wip": "第二蒸发面已改为「定热负荷对」（--furn-hx --furn-hx-mode duty --furn-q kW）并三工况 verified；一/二减喷水用 --spray1/--spray2（--t-spray1/--t-spray2 为汽线冷却器口径）。默认仍关闭（furn_hx=false, furn_duty_kW=0）以保持既有对拍可复现，见 README「两段蒸发 + 减温水：定热负荷对跑通」",
+    "note": "铭牌 110 t/h 与煤耗/现场负荷不自洽（见 docs/plan/07 §4.1），按 150 t/h 建；MCR 165 t/h"
+  },
+  "coal": {
+    "basis": "3# 设计煤种（蒙煤）SRC-070 §2，CLM-910090（4994 kcal/kg 换算）",
+    "Car": 54.6,
+    "Har": 3.7,
+    "Oar": 9.71,
+    "Nar": 0.85,
+    "Sar": 0.47,
+    "Mar": 16.08,
+    "Aar": 14.59,
+    "Qnet_kJ_kg": 20909,
+    "pseudo": {
+      "H_over_C": 0.8066,
+      "O_over_C": 0.1334,
+      "N_over_C": 0.0133,
+      "S_over_C": 0.0032,
+      "MW": 15.237,
+      "hf_J_mol": -32700,
+      "cp_J_molK": 22.9,
+      "o2_per_coal": 1.1382
+    }
+  },
+  "ht": {
+    "FURN_HX": {
+      "A_m2": 460,
+      "U": 50,
+      "T_h_guess_K": 1223.15,
+      "note": "上部炉膛水冷壁（稀相区蒸发段）首估值：按 139 t/h 时反算吸收 ~11.6 MW、ΔTlm~600 K、U=50 得 A≈460 m²；待三工况结果再定"
+    },
+    "BED_HX": {
+      "A_m2": 1646,
+      "U": 39.7,
+      "T_h_guess_K": 1223.15
+    },
+    "SH_FURN": {
+      "A_m2": 615,
+      "U": 50,
+      "T_h_guess_K": 1241.15
+    },
+    "SH_H": {
+      "A_m2": 480,
+      "U": 45,
+      "T_h_guess_K": 1081.15
+    },
+    "SH_L": {
+      "A_m2": 600,
+      "U": 45,
+      "T_h_guess_K": 955.15
+    },
+    "ECO_UP": {
+      "A_m2": 1500,
+      "U": 50,
+      "T_h_guess_K": 683.15
+    },
+    "ECO_LO": {
+      "A_m2": 1700,
+      "U": 50,
+      "T_h_guess_K": 516.15
+    },
+    "APH_PA": {
+      "T_cold_out_C": 159
+    },
+    "APH_SA": {
+      "T_cold_out_C": 164
+    },
+    "LOW_ECO": {
+      "T_out_C": 140
+    },
+    "SCR": {
+      "dP_kPa": -0.1
+    },
+    "pressure": {
+      "BED_DP_kPa": -7,
+      "SA_NOZ_kPa": -7,
+      "FURN_DP_kPa": -0.5,
+      "SH_DP_kPa": -0.1,
+      "ECO_DP_kPa": -0.1,
+      "APH_DP_kPa": -0.25,
+      "SEAL_kPa": 7,
+      "ID_FAN_kPa": 1.3
+    }
+  },
+  "field": {
+    "basis": "2026-11-10~11-26 DCS 20 s 历史（SRC-172，17 天，实测 A 级）；负荷带中位数见 kb/registry/dcs_load_bands.csv，稳态代表点见 dcs_steady_points.csv",
+    "note": "现场实测覆盖 84~155 t/h。pa_share 不是常数：一次风量恒在 ~58 km3/h（流化风），二次风随负荷从 28 涨到 80 km3/h，所以 150 t/h 时 PA 只占 42%、105 t/h 时占 59%。旧的 0.5/0.596/0.6 三套取值分别来自铭牌、规程与 DCS 画面，与 20 s 数据都不一致。",
+    "load_bands": [
+      {"load_tph": 94.9, "pa_share": 0.673, "alpha": 1.198, "bed_C": 814.0, "main_steam_C": 533.1, "main_steam_MPa": 9.10, "drum_MPa": 9.41, "fw_T_C": 197.9, "exhaust_C": 119.9, "windbox_kPa": 7.20, "furnace_dp_kPa": 1.23, "coal_tph": 13.5},
+      {"load_tph": 105.1, "pa_share": 0.586, "alpha": 1.193, "bed_C": 832.0, "main_steam_C": 532.8, "main_steam_MPa": 9.12, "drum_MPa": 9.49, "fw_T_C": 198.8, "exhaust_C": 122.1, "windbox_kPa": 7.24, "furnace_dp_kPa": 1.27, "coal_tph": 15.1},
+      {"load_tph": 115.1, "pa_share": 0.533, "alpha": 1.188, "bed_C": 847.8, "main_steam_C": 532.0, "main_steam_MPa": 9.14, "drum_MPa": 9.52, "fw_T_C": 200.2, "exhaust_C": 124.7, "windbox_kPa": 7.27, "furnace_dp_kPa": 1.32, "coal_tph": 16.8},
+      {"load_tph": 125.0, "pa_share": 0.489, "alpha": 1.186, "bed_C": 864.4, "main_steam_C": 531.5, "main_steam_MPa": 9.17, "drum_MPa": 9.55, "fw_T_C": 201.3, "exhaust_C": 127.2, "windbox_kPa": 7.30, "furnace_dp_kPa": 1.35, "coal_tph": 18.3},
+      {"load_tph": 134.2, "pa_share": 0.453, "alpha": 1.184, "bed_C": 877.6, "main_steam_C": 531.2, "main_steam_MPa": 9.17, "drum_MPa": 9.58, "fw_T_C": 200.9, "exhaust_C": 130.3, "windbox_kPa": 7.33, "furnace_dp_kPa": 1.39, "coal_tph": 19.7},
+      {"load_tph": 144.0, "pa_share": 0.427, "alpha": 1.179, "bed_C": 890.8, "main_steam_C": 530.5, "main_steam_MPa": 9.18, "drum_MPa": 9.61, "fw_T_C": 200.1, "exhaust_C": 132.9, "windbox_kPa": 7.34, "furnace_dp_kPa": 1.40, "coal_tph": 21.0},
+      {"load_tph": 150.9, "pa_share": 0.424, "alpha": 1.169, "bed_C": 899.1, "main_steam_C": 530.6, "main_steam_MPa": 9.19, "drum_MPa": 9.62, "fw_T_C": 199.2, "exhaust_C": 134.2, "windbox_kPa": 7.37, "furnace_dp_kPa": 1.39, "coal_tph": 21.8}
+    ],
+    "caveats": [
+      "二次风总风量 B03_SAF_FT_PV3 在 80000 m3/h 硬封顶（支路 40000，见 SRC-172 的 unit_anomaly）：算风比时已剔除封顶样本，150-160 段仍有 3.1% 被剔除，所以高负荷段的 pa_share 只能算下界约束",
+      "排烟温度 B03_SET_AS_PV1 比 DCS 画面 stage7 低 25~30 K，差值是低省（Q-3#-01 未确认）。模型的 exhaust_T 对应哪一口径要先定，否则排烟热损失会差 1 个百分点量级",
+      "床温、主汽温度是处理后测点（B03_BBT_AS_PV / B03_MST_AS_PV1）；炉膛差压取 B03_SCM_DPT_PV，料层差压与风室压力在 dcs_load_bands.csv 的 wind/bfdp 列"
+    ]
+  },
+  "evidence": {
+    "nameplate": "SRC-070 (110 t/h 冲突, MCR 165)",
+    "limits": "SRC-073",
+    "dcs": "889 rows, 5 cases 129.8/150.4/152.3/154.4/168.1 t/h, 8-stage gas ladder",
+    "series": "B03R1 23 tags",
+    "runlog": "RTO_0203CFBPC, RTO_2_3CFB"
+  },
+  "verification": {
+    "anchors": [
+      {
+        "case": "case_1_load_130",
+        "load_tph": 129.8,
+        "coal_tph": 17.55,
+        "o2_pct": 2.4,
+        "alpha": "21/(21-2.4)=1.129",
+        "pa_share": 0.596,
+        "bed_C": "848.7~903.5 (avg 877)",
+        "cyclone_C": 842.6,
+        "gas_ladder_C": [
+          757.4,
+          615.1,
+          511.7,
+          355,
+          228.9,
+          192.9,
+          157.6,
+          120
+        ],
+        "steam_T_C": 539.6,
+        "steam_P_MPa": 9.4,
+        "header_P_MPa": 9.4,
+        "drum_P_MPa": 9.6,
+        "exhaust_C": "120 (stage7 avg)",
+        "scr_in_C": "347~362"
+      },
+      {
+        "case": "case_2_load_155",
+        "load_tph": 154.4,
+        "bed_C": "866~905",
+        "cyclone_C": 890,
+        "gas_ladder_C": [
+          804.5,
+          672,
+          576.3,
+          397.5,
+          240.9,
+          209.5,
+          180.1,
+          151.6
+        ],
+        "exhaust_C": 151.6
+      }
+    ],
+    "note": "3# 的 8 段烟温阶梯是族 B 拓扑/UA 的标定依据（stage0..7 = 高过出口/低过出口/省煤器上组出口/SCR 出口/省煤器下组出口/空预器段/排烟）"
+  }
+}

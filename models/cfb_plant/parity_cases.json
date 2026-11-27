@@ -1,0 +1,302 @@
+{
+  "cases": [
+    {
+      "boiler": "BLR-03",
+      "tag": "B3_150",
+      "family": "B",
+      "qnet": 20909,
+      "build": {
+        "steam": 150,
+        "alpha": 1.181,
+        "pa_share": 0.6,
+        "fw_T": 206,
+        "p_out": 94,
+        "qnet": 20909,
+        "exhaust_T": 140
+      },
+      "targets": {
+        "bed_C": 897.71,
+        "main_steam_C": 536.33
+      }
+    },
+    {
+      "boiler": "BLR-03",
+      "tag": "B3_130",
+      "family": "B",
+      "qnet": 20909,
+      "build": {
+        "steam": 129.8,
+        "alpha": 1.129,
+        "pa_share": 0.596,
+        "fw_T": 205,
+        "p_out": 94,
+        "qnet": 20909,
+        "exhaust_T": 140
+      },
+      "targets": {
+        "bed_C": 869.82,
+        "main_steam_C": 536.69,
+        "cyclone_out_C": 842.7,
+        "sh_h_gas_C": 757.4,
+        "sh_l_gas_C": 615.1,
+        "eco_up_gas_C": 355,
+        "eco_lo_gas_C": 228.9,
+        "aph_pa_gas_C": 192.9
+      }
+    },
+    {
+      "boiler": "BLR-03",
+      "tag": "B3_155",
+      "family": "B",
+      "qnet": 20909,
+      "build": {
+        "steam": 154.4,
+        "alpha": 1.125,
+        "pa_share": 0.6,
+        "fw_T": 205,
+        "p_out": 94,
+        "qnet": 20909,
+        "exhaust_T": 140
+      },
+      "targets": {
+        "bed_C": 904.99,
+        "main_steam_C": 536.02,
+        "cyclone_out_C": 890,
+        "sh_h_gas_C": 804.5,
+        "sh_l_gas_C": 672,
+        "eco_up_gas_C": 397.5,
+        "eco_lo_gas_C": 240.9,
+        "aph_pa_gas_C": 209.5
+      }
+    },
+    {
+      "boiler": "BLR-03",
+      "tag": "B3_design2",
+      "family": "B",
+      "qnet": 20909,
+      "build": {
+        "steam": 150,
+        "alpha": 1.16,
+        "pa_share": 0.5,
+        "fw_T": 215,
+        "p_out": 94,
+        "qnet": 20909,
+        "exhaust_T": 140
+      },
+      "targets": {
+        "bed_C": 897.71,
+        "main_steam_C": 536.33
+      }
+    },
+    {
+      "boiler": "BLR-03",
+      "tag": "B3_nov_105",
+      "family": "B",
+      "qnet": 20909,
+      "field_source": "SRC-172 kb/registry/dcs_load_bands.csv#100-110（20 s 中位数）",
+      "build": {
+        "steam": 105.1,
+        "alpha": 1.193,
+        "pa_share": 0.586,
+        "fw_T": 199,
+        "p_out": 91.2,
+        "qnet": 20909,
+        "exhaust_T": 122
+      },
+      "targets": {
+        "bed_C": 832.0,
+        "main_steam_C": 532.8
+      }
+    },
+    {
+      "boiler": "BLR-03",
+      "tag": "B3_nov_134",
+      "family": "B",
+      "qnet": 20909,
+      "field_source": "SRC-172 kb/registry/dcs_load_bands.csv#130-140（20 s 中位数）",
+      "build": {
+        "steam": 134.2,
+        "alpha": 1.184,
+        "pa_share": 0.453,
+        "fw_T": 201,
+        "p_out": 91.7,
+        "qnet": 20909,
+        "exhaust_T": 130
+      },
+      "targets": {
+        "bed_C": 877.6,
+        "main_steam_C": 531.2
+      }
+    },
+    {
+      "boiler": "BLR-03",
+      "tag": "B3_nov_139",
+      "family": "B",
+      "qnet": 20909,
+      "field_source": "SRC-172 稳态窗 2026-11-13 02:00~02:20（139.0 t/h，二次风 76.0 km3/h，封顶占比 0%）",
+      "build": {
+        "steam": 139.0,
+        "alpha": 1.185,
+        "pa_share": 0.433,
+        "fw_T": 200,
+        "p_out": 92.3,
+        "qnet": 20909,
+        "exhaust_T": 134
+      },
+      "targets": {
+        "bed_C": 882.2,
+        "main_steam_C": 531.4
+      }
+    },
+    {
+      "boiler": "BLR-03",
+      "tag": "B3_dq105",
+      "family": "B",
+      "qnet": 20909,
+      "field_source": "SRC-172 100-110 负荷带（两段蒸发定热负荷对 + 实测喷水）",
+      "build": {
+        "steam": 105.1,
+        "alpha": 1.193,
+        "pa_share": 0.586,
+        "fw_T": 199,
+        "p_out": 91.2,
+        "qnet": 20909,
+        "exhaust_T": 122,
+        "spray1": 4.9,
+        "spray2": 4.2,
+        "furn_hx_mode": "duty",
+        "furn_q": 9060
+      },
+      "targets": {
+        "bed_C": 832.0,
+        "main_steam_C": 532.8,
+        "sh_l_steam_C": 385.1,
+        "sh_furn_steam_C": 486.9
+      }
+    },
+    {
+      "boiler": "BLR-03",
+      "tag": "B3_dq134",
+      "family": "B",
+      "qnet": 20909,
+      "field_source": "SRC-172 130-140 负荷带（两段蒸发定热负荷对 + 实测喷水）",
+      "build": {
+        "steam": 134.2,
+        "alpha": 1.184,
+        "pa_share": 0.453,
+        "fw_T": 201,
+        "p_out": 91.7,
+        "qnet": 20909,
+        "exhaust_T": 130,
+        "spray1": 4.9,
+        "spray2": 4.2,
+        "furn_hx_mode": "duty",
+        "furn_q": 11570
+      },
+      "targets": {
+        "bed_C": 877.6,
+        "main_steam_C": 531.2,
+        "sh_l_steam_C": 386.5,
+        "sh_furn_steam_C": 485.6
+      }
+    },
+    {
+      "boiler": "BLR-03",
+      "tag": "B3_dq139",
+      "family": "B",
+      "qnet": 20909,
+      "field_source": "SRC-172 稳态窗 2026-11-13 02:00~02:20（两段蒸发定热负荷对 + 实测喷水）",
+      "build": {
+        "steam": 139.0,
+        "alpha": 1.185,
+        "pa_share": 0.433,
+        "fw_T": 200,
+        "p_out": 92.3,
+        "qnet": 20909,
+        "exhaust_T": 134,
+        "spray1": 4.9,
+        "spray2": 4.2,
+        "furn_hx_mode": "duty",
+        "furn_q": 12000
+      },
+      "targets": {
+        "bed_C": 882.2,
+        "main_steam_C": 531.4,
+        "sh_l_steam_C": 381.5,
+        "sh_furn_steam_C": 487.0
+      }
+    },
+    {
+      "boiler": "BLR-01",
+      "tag": "B1_105",
+      "family": "A",
+      "qnet": 18860,
+      "build": {
+        "steam": 104.79,
+        "alpha": 1.2216,
+        "pa_share": 0.6922,
+        "fw_T": 160.9,
+        "p_out": 94,
+        "qnet": 18860
+      },
+      "targets": {
+        "bed_C": 942.71,
+        "main_steam_C": 535.12
+      }
+    },
+    {
+      "boiler": "BLR-01",
+      "tag": "B1_124",
+      "family": "A",
+      "qnet": 18860,
+      "build": {
+        "steam": 123.69,
+        "alpha": 1.2209,
+        "pa_share": 0.6477,
+        "fw_T": 160.8,
+        "p_out": 94,
+        "qnet": 18860
+      },
+      "targets": {
+        "bed_C": 961.64,
+        "main_steam_C": 536.5
+      }
+    },
+    {
+      "boiler": "BLR-02",
+      "tag": "B2_ctrl142",
+      "family": "A",
+      "qnet": 18860,
+      "build": {
+        "steam": 142.2,
+        "coal": 23.5,
+        "alpha": 1.2,
+        "pa_share": 0.55,
+        "u_scale": 1,
+        "qnet": 18860
+      },
+      "targets": {
+        "bed_C": 952.4,
+        "main_steam_C": 537.5
+      }
+    },
+    {
+      "boiler": "BLR-02",
+      "tag": "B2_101",
+      "family": "A",
+      "qnet": 18860,
+      "build": {
+        "steam": 101,
+        "alpha": 1.163,
+        "pa_share": 0.652,
+        "fw_T": 161.4,
+        "p_out": 94,
+        "qnet": 18860
+      },
+      "targets": {
+        "bed_C": 934.61,
+        "main_steam_C": 534.71
+      }
+    }
+  ]
+}
