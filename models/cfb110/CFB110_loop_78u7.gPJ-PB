@@ -1,0 +1,1832 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gMB:GpromsProject xmlns:gMB="http://www.psenterprise.com/gMB" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.psenterprise.com/gMB http://www.psenterprise.com/gMB.xsd" version="15" gMB_Version="2021.2.2" Product_Version="2022.1.0" Product_Name="gPROMS Process (Academic Teaching)" gMB_Build="55249">
+  <Properties>
+    <BooleanProperty name="LibraryProject">false</BooleanProperty>
+  </Properties>
+  <SearchableProject name="gML Basics" />
+  <SearchableProject name="gML Flow Transportation" />
+  <SearchableProject name="gML Heat Exchange" />
+  <SearchableProject name="gML Reaction" />
+  <ImageCache>
+    <Image res="defaultModelIcon" />
+  </ImageCache>
+  <ModelReferenceCache />
+  <Group name="Models">
+    <ModelEntity name="CFB110" version="8" UnitNameShown="true" UnitModelShown="false" AutoRouteConnections="true">
+      <Properties>
+        <StringProperty name="DefaultTab">topology</StringProperty>
+        <BooleanProperty name="IncludeInitialisationProcedure">true</BooleanProperty>
+      </Properties>
+      <Icon>-199773695</Icon>
+      <FlowsheetLayers DefaultLayer="Layer 1">
+        <Layer name="Layer 1" visible="true" printed="true" />
+      </FlowsheetLayers>
+      <Unit version="5" name="PA_SRC" model="Source_material_gML" layer="Layer 1" zorder="-1" icon="-199773695">
+        <Transform ScaleX="66.0" ScaleY="40.0" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="85" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="PA_SRC">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="129.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Source_material_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="145.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="10">
+          <ConfigurationMode name="Mass accumulation" value="Mass_accumulation_Off" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="Phase" value="Multiphase" />
+          <ConfigurationMode name="SP_F_w.Component specification" value="SP_F_w.Component fractions and overall flowrate" />
+          <ConfigurationMode name="SP_F_w.Composition specification" value="SP_F_w.Molar_basis" />
+          <ConfigurationMode name="SP_F_w.Flowrate specification" value="SP_F_w.Molar" />
+          <ConfigurationMode name="SP_F_w.Specifications" value="SP_F_w.spec_material_on" />
+          <ConfigurationMode name="SP_H.Specifications" value="SP_H.Specifications_On" />
+          <ConfigurationMode name="SP_H.Thermal specification" value="SP_H.Temperature" />
+          <ActiveMode mode="Flowrate specification enabled main" />
+          <ActiveMode mode="Phase ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Component specification ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Composition specification ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Flow specified main" />
+          <ActiveMode mode="SP_F_w.Flowrate specification enabled" />
+          <ActiveMode mode="SP_H.Themal specification ModeSet enabled" />
+          <Value name="SP.flow_scale" value="100.0" uom="kilogram_per_second" />
+          <Value name="phys_prop" value="CFB_Package.pfo" />
+          <DistributedValue name="SP_F_w.molar_fraction" dimensions="7" possiblyTruncated="false" uom="mole_per_mole">
+            <Datum indices="0" value="0.0097" />
+            <Datum indices="1" value="0.78" />
+            <Datum indices="2" value="0.21" />
+            <Datum indices="3" value="0.0003" />
+            <Datum indices="4" value="0.0" />
+            <Datum indices="5" value="0.0" />
+            <Datum indices="6" value="0.0" />
+          </DistributedValue>
+          <Value name="pressure" value="1.013" uom="bar" />
+          <Value name="SP_H.T" value="293.15" uom="kelvin" />
+          <Value name="SP_F_w.molar_flowrate" value="1911.4281104996223" uom="kilomole_per_hour" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="PA_FAN" model="Pressure_changer_gML" layer="Layer 1" zorder="-2" icon="-199773695">
+        <Transform ScaleX="53.0" ScaleY="53.0" ShearX="0.0" ShearY="0.0" TranslateX="285" TranslateY="85" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="PA_FAN">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="285" TranslateY="142.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Pressure_changer_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="285" TranslateY="158.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet" />
+          <ConnectionPoint id="2" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="11">
+          <ConfigurationMode name="Dynamics" value="Dynamics_Off" />
+          <ConfigurationMode name="Energy balance" value="Isenthalpic" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="Phase" value="Multiphase" />
+          <ConfigurationMode name="SP.Outlet specification" value="SP.Pressure outlet" />
+          <ConfigurationMode name="Mode" value="Pressure-driven (flow-driven initialisation)" />
+          <ActiveMode mode="Flow-driven OR Pressure-driven (Flow-driven initialisation)" />
+          <Value name="SP.P_ratio_spec" value="1" default="true" />
+          <Value name="SP.P_out_spec" value="1.084" uom="bar" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="SA_SRC" model="Source_material_gML" layer="Layer 1" zorder="-3" icon="-199773695">
+        <Transform ScaleX="66.0" ScaleY="40.0" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="305" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="SA_SRC">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="349.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Source_material_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="365.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="10">
+          <ConfigurationMode name="Mass accumulation" value="Mass_accumulation_Off" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="Phase" value="Multiphase" />
+          <ConfigurationMode name="SP_F_w.Component specification" value="SP_F_w.Component fractions and overall flowrate" />
+          <ConfigurationMode name="SP_F_w.Composition specification" value="SP_F_w.Molar_basis" />
+          <ConfigurationMode name="SP_F_w.Flowrate specification" value="SP_F_w.Molar" />
+          <ConfigurationMode name="SP_F_w.Specifications" value="SP_F_w.spec_material_on" />
+          <ConfigurationMode name="SP_H.Specifications" value="SP_H.Specifications_On" />
+          <ConfigurationMode name="SP_H.Thermal specification" value="SP_H.Temperature" />
+          <ActiveMode mode="Flowrate specification enabled main" />
+          <ActiveMode mode="Phase ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Component specification ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Composition specification ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Flow specified main" />
+          <ActiveMode mode="SP_F_w.Flowrate specification enabled" />
+          <ActiveMode mode="SP_H.Themal specification ModeSet enabled" />
+          <Value name="SP.flow_scale" value="100.0" uom="kilogram_per_second" />
+          <Value name="phys_prop" value="CFB_Package.pfo" />
+          <DistributedValue name="SP_F_w.molar_fraction" dimensions="7" possiblyTruncated="false" uom="mole_per_mole">
+            <Datum indices="0" value="0.0097" />
+            <Datum indices="1" value="0.78" />
+            <Datum indices="2" value="0.21" />
+            <Datum indices="3" value="0.0003" />
+            <Datum indices="4" value="0.0" />
+            <Datum indices="5" value="0.0" />
+            <Datum indices="6" value="0.0" />
+          </DistributedValue>
+          <Value name="pressure" value="1.013" uom="bar" />
+          <Value name="SP_H.T" value="293.15" uom="kelvin" />
+          <Value name="SP_F_w.molar_flowrate" value="1563.8957267724181" uom="kilomole_per_hour" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="SA_FAN" model="Pressure_changer_gML" layer="Layer 1" zorder="-4" icon="-199773695">
+        <Transform ScaleX="53.0" ScaleY="53.0" ShearX="0.0" ShearY="0.0" TranslateX="285" TranslateY="305" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="SA_FAN">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="285" TranslateY="362.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Pressure_changer_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="285" TranslateY="378.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet" />
+          <ConnectionPoint id="2" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="11">
+          <ConfigurationMode name="Dynamics" value="Dynamics_Off" />
+          <ConfigurationMode name="Energy balance" value="Isenthalpic" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="Phase" value="Multiphase" />
+          <ConfigurationMode name="SP.Outlet specification" value="SP.Pressure outlet" />
+          <ConfigurationMode name="Mode" value="Pressure-driven (flow-driven initialisation)" />
+          <ActiveMode mode="Flow-driven OR Pressure-driven (Flow-driven initialisation)" />
+          <Value name="SP.P_ratio_spec" value="1" default="true" />
+          <Value name="SP.P_out_spec" value="1.082" uom="bar" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="COAL" model="Source_material_gML" layer="Layer 1" zorder="-5" icon="-199773695">
+        <Transform ScaleX="66.0" ScaleY="40.0" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="525" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="COAL">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="569.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Source_material_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="585.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="10">
+          <ConfigurationMode name="Mass accumulation" value="Mass_accumulation_Off" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="Phase" value="Multiphase" />
+          <ConfigurationMode name="SP_F_w.Component specification" value="SP_F_w.Component fractions and overall flowrate" />
+          <ConfigurationMode name="SP_F_w.Composition specification" value="SP_F_w.Molar_basis" />
+          <ConfigurationMode name="SP_F_w.Flowrate specification" value="SP_F_w.Molar" />
+          <ConfigurationMode name="SP_F_w.Specifications" value="SP_F_w.spec_material_on" />
+          <ConfigurationMode name="SP_H.Specifications" value="SP_H.Specifications_On" />
+          <ConfigurationMode name="SP_H.Thermal specification" value="SP_H.Temperature" />
+          <ActiveMode mode="Flowrate specification enabled main" />
+          <ActiveMode mode="Phase ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Component specification ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Composition specification ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Flow specified main" />
+          <ActiveMode mode="SP_F_w.Flowrate specification enabled" />
+          <ActiveMode mode="SP_H.Themal specification ModeSet enabled" />
+          <Value name="SP.flow_scale" value="100.0" uom="kilogram_per_second" />
+          <Value name="phys_prop" value="CFB_Package.pfo" />
+          <DistributedValue name="SP_F_w.molar_fraction" dimensions="7" possiblyTruncated="false" uom="mole_per_mole">
+            <Datum indices="0" value="0.09275423645892916" />
+            <Datum indices="1" value="0.0" />
+            <Datum indices="2" value="0.0" />
+            <Datum indices="3" value="0.0" />
+            <Datum indices="4" value="0.0" />
+            <Datum indices="5" value="0.7936537257147557" />
+            <Datum indices="6" value="0.11359203782631523" />
+          </DistributedValue>
+          <Value name="pressure" value="1.05" uom="bar" />
+          <Value name="SP_H.T" value="298.15" uom="kelvin" />
+          <Value name="SP_F_w.molar_flowrate" value="646.7809546563701" uom="kilomole_per_hour" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="FW" model="Source_material_gML" layer="Layer 1" zorder="-6" icon="-199773695">
+        <Transform ScaleX="66.0" ScaleY="40.0" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="745" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="FW">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="789.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Source_material_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="805.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="10">
+          <ConfigurationMode name="Mass accumulation" value="Mass_accumulation_Off" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="Phase" value="Multiphase" />
+          <ConfigurationMode name="SP_F_w.Component specification" value="SP_F_w.Component fractions and overall flowrate" />
+          <ConfigurationMode name="SP_F_w.Composition specification" value="SP_F_w.Molar_basis" />
+          <ConfigurationMode name="SP_F_w.Flowrate specification" value="SP_F_w.Molar" />
+          <ConfigurationMode name="SP_F_w.Specifications" value="SP_F_w.spec_material_on" />
+          <ConfigurationMode name="SP_H.Specifications" value="SP_H.Specifications_On" />
+          <ConfigurationMode name="SP_H.Thermal specification" value="SP_H.Temperature" />
+          <ActiveMode mode="Flowrate specification enabled main" />
+          <ActiveMode mode="Phase ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Component specification ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Composition specification ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Flow specified main" />
+          <ActiveMode mode="SP_F_w.Flowrate specification enabled" />
+          <ActiveMode mode="SP_H.Themal specification ModeSet enabled" />
+          <Value name="SP.flow_scale" value="100.0" uom="kilogram_per_second" />
+          <Value name="phys_prop" value="WATER_Package.pfo" />
+          <Value name="pressure" value="99.0" uom="bar" />
+          <Value name="SP_H.T" value="431.15" uom="kelvin" />
+          <Value name="SP_F_w.molar_flowrate" value="4401.8873161254505" uom="kilomole_per_hour" />
+        <DistributedValue name="SP_F_w.molar_fraction" dimensions="1" possiblyTruncated="false" uom="mole_per_mole"><Datum indices="0" value="1" /></DistributedValue></Specification>
+      </Unit>
+      <Unit version="5" name="LEAK1" model="Source_material_gML" layer="Layer 1" zorder="-7" icon="-199773695">
+        <Transform ScaleX="66.0" ScaleY="40.0" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="965" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="LEAK1">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="1009.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Source_material_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="1025.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="10">
+          <ConfigurationMode name="Mass accumulation" value="Mass_accumulation_Off" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="Phase" value="Multiphase" />
+          <ConfigurationMode name="SP_F_w.Component specification" value="SP_F_w.Component fractions and overall flowrate" />
+          <ConfigurationMode name="SP_F_w.Composition specification" value="SP_F_w.Molar_basis" />
+          <ConfigurationMode name="SP_F_w.Flowrate specification" value="SP_F_w.Molar" />
+          <ConfigurationMode name="SP_F_w.Specifications" value="SP_F_w.spec_material_on" />
+          <ConfigurationMode name="SP_H.Specifications" value="SP_H.Specifications_On" />
+          <ConfigurationMode name="SP_H.Thermal specification" value="SP_H.Temperature" />
+          <ActiveMode mode="Flowrate specification enabled main" />
+          <ActiveMode mode="Phase ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Component specification ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Composition specification ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Flow specified main" />
+          <ActiveMode mode="SP_F_w.Flowrate specification enabled" />
+          <ActiveMode mode="SP_H.Themal specification ModeSet enabled" />
+          <Value name="SP.flow_scale" value="100.0" uom="kilogram_per_second" />
+          <Value name="phys_prop" value="CFB_Package.pfo" />
+          <DistributedValue name="SP_F_w.molar_fraction" dimensions="7" possiblyTruncated="false" uom="mole_per_mole">
+            <Datum indices="0" value="0.0097" />
+            <Datum indices="1" value="0.78" />
+            <Datum indices="2" value="0.21" />
+            <Datum indices="3" value="0.0003" />
+            <Datum indices="4" value="0.0" />
+            <Datum indices="5" value="0.0" />
+            <Datum indices="6" value="0.0" />
+          </DistributedValue>
+          <Value name="pressure" value="1.013" uom="bar" />
+          <Value name="SP_H.T" value="293.15" uom="kelvin" />
+          <Value name="SP_F_w.molar_flowrate" value="119.5823205325348" uom="kilomole_per_hour" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="LEAK2" model="Source_material_gML" layer="Layer 1" zorder="-8" icon="-199773695">
+        <Transform ScaleX="66.0" ScaleY="40.0" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="1185" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="LEAK2">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="1229.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Source_material_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="1245.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="10">
+          <ConfigurationMode name="Mass accumulation" value="Mass_accumulation_Off" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="Phase" value="Multiphase" />
+          <ConfigurationMode name="SP_F_w.Component specification" value="SP_F_w.Component fractions and overall flowrate" />
+          <ConfigurationMode name="SP_F_w.Composition specification" value="SP_F_w.Molar_basis" />
+          <ConfigurationMode name="SP_F_w.Flowrate specification" value="SP_F_w.Molar" />
+          <ConfigurationMode name="SP_F_w.Specifications" value="SP_F_w.spec_material_on" />
+          <ConfigurationMode name="SP_H.Specifications" value="SP_H.Specifications_On" />
+          <ConfigurationMode name="SP_H.Thermal specification" value="SP_H.Temperature" />
+          <ActiveMode mode="Flowrate specification enabled main" />
+          <ActiveMode mode="Phase ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Component specification ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Composition specification ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Flow specified main" />
+          <ActiveMode mode="SP_F_w.Flowrate specification enabled" />
+          <ActiveMode mode="SP_H.Themal specification ModeSet enabled" />
+          <Value name="SP.flow_scale" value="100.0" uom="kilogram_per_second" />
+          <Value name="phys_prop" value="CFB_Package.pfo" />
+          <DistributedValue name="SP_F_w.molar_fraction" dimensions="7" possiblyTruncated="false" uom="mole_per_mole">
+            <Datum indices="0" value="0.0097" />
+            <Datum indices="1" value="0.78" />
+            <Datum indices="2" value="0.21" />
+            <Datum indices="3" value="0.0003" />
+            <Datum indices="4" value="0.0" />
+            <Datum indices="5" value="0.0" />
+            <Datum indices="6" value="0.0" />
+          </DistributedValue>
+          <Value name="pressure" value="1.013" uom="bar" />
+          <Value name="SP_H.T" value="293.15" uom="kelvin" />
+          <Value name="SP_F_w.molar_flowrate" value="123.16979014851084" uom="kilomole_per_hour" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="MIX_L1" model="Mixer_gML" layer="Layer 1" zorder="-9" icon="-199773695">
+        <Transform ScaleX="26.0" ScaleY="49.99999999999999" ShearX="0.0" ShearY="0.0" TranslateX="285" TranslateY="525" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="MIX_L1">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="285" TranslateY="579.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Mixer_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="285" TranslateY="595.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet" portFirst="1" />
+          <ConnectionPoint id="2" port="inlet" portFirst="2" />
+          <ConnectionPoint id="3" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="9">
+          <ConfigurationMode name="Design" value="Design_Off" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="ms.Low flow protection" value="ms.Low_flow_On" />
+          <ConfigurationMode name="ms.Number of outlets" value="ms.Single outlet" />
+          <ConfigurationMode name="ms.Outlet pressure drop" value="ms.Outlet_pressure_drop_Off" />
+          <ConfigurationMode name="ms.Phase" value="ms.Multiphase" />
+          <ConfigurationMode name="ms.Pressure specification" value="ms.Minimum of inlet pressures" />
+          <ConfigurationMode name="ms.SP_HT.Specification" value="ms.SP_HT.holdup_solid_dynamics_Off" />
+          <ConfigurationMode name="ms.Specification" value="ms.mixer_splitter_On" />
+          <ConfigurationMode name="ms.Thermal specification" value="ms.Adiabatic operation" />
+          <ActiveMode mode="ms.Design off OR Dynamics off" />
+          <ActiveMode mode="ms.Design_Off" />
+          <ActiveMode mode="ms.Flow-driven" />
+          <ActiveMode mode="ms.Flow-driven AND (Design off OR Dynamics off)" />
+          <ActiveMode mode="ms.Flow-driven OR Design off OR Dynamics off" />
+          <ActiveMode mode="ms.Flow-driven OR Steady_state" />
+          <ActiveMode mode="ms.Multiphase Option enabled" />
+          <ActiveMode mode="ms.No outlets ModeSet enabled" />
+          <ActiveMode mode="ms.Pressure specification ModeSet enabled" />
+          <ActiveMode mode="ms.Pressure specification on Pressure tab" />
+          <ActiveMode mode="ms.Pressure specification_Not_specified_here Option enabled" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="MIX_L2" model="Mixer_gML" layer="Layer 1" zorder="-10" icon="-199773695">
+        <Transform ScaleX="26.0" ScaleY="49.99999999999999" ShearX="0.0" ShearY="0.0" TranslateX="915" TranslateY="85" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="MIX_L2">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="915" TranslateY="139.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Mixer_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="915" TranslateY="155.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet" portFirst="1" />
+          <ConnectionPoint id="2" port="inlet" portFirst="2" />
+          <ConnectionPoint id="3" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="9">
+          <ConfigurationMode name="Design" value="Design_Off" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="ms.Low flow protection" value="ms.Low_flow_On" />
+          <ConfigurationMode name="ms.Number of outlets" value="ms.Single outlet" />
+          <ConfigurationMode name="ms.Outlet pressure drop" value="ms.Outlet_pressure_drop_Off" />
+          <ConfigurationMode name="ms.Phase" value="ms.Multiphase" />
+          <ConfigurationMode name="ms.Pressure specification" value="ms.Minimum of inlet pressures" />
+          <ConfigurationMode name="ms.SP_HT.Specification" value="ms.SP_HT.holdup_solid_dynamics_Off" />
+          <ConfigurationMode name="ms.Specification" value="ms.mixer_splitter_On" />
+          <ConfigurationMode name="ms.Thermal specification" value="ms.Adiabatic operation" />
+          <ActiveMode mode="ms.Design off OR Dynamics off" />
+          <ActiveMode mode="ms.Design_Off" />
+          <ActiveMode mode="ms.Flow-driven" />
+          <ActiveMode mode="ms.Flow-driven AND (Design off OR Dynamics off)" />
+          <ActiveMode mode="ms.Flow-driven OR Design off OR Dynamics off" />
+          <ActiveMode mode="ms.Flow-driven OR Steady_state" />
+          <ActiveMode mode="ms.Multiphase Option enabled" />
+          <ActiveMode mode="ms.No outlets ModeSet enabled" />
+          <ActiveMode mode="ms.Pressure specification ModeSet enabled" />
+          <ActiveMode mode="ms.Pressure specification on Pressure tab" />
+          <ActiveMode mode="ms.Pressure specification_Not_specified_here Option enabled" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="APH_PA" model="Heat_exchanger_gML" layer="Layer 1" zorder="-11" icon="-199773695">
+        <Transform ScaleX="74" ScaleY="62" ShearX="0.0" ShearY="0.0" TranslateX="495" TranslateY="85" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="APH_PA">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="495" TranslateY="151" />
+          </Label>
+          <Label LabelClass="type" Identifier="Heat_exchanger_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="495" TranslateY="167" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet_cold" />
+          <ConnectionPoint id="2" port="inlet_hot" />
+          <ConnectionPoint id="3" port="outlet_cold" />
+          <ConnectionPoint id="4" port="outlet_hot" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="11">
+          <ConfigurationMode name="Calculation mode" value="Mass_and_energy_balances_only" />
+          <ConfigurationMode name="HX.Cold stream thermal specification" value="HX.SP_H_c.Temperature" />
+          <ConfigurationMode name="HX.Flow configuration" value="HX.Counter-current" />
+          <ConfigurationMode name="HX.Pressure drop cold" value="HX.Pressure drop off cold" />
+          <ConfigurationMode name="HX.Pressure drop hot" value="HX.Pressure drop off hot" />
+          <ConfigurationMode name="HX.SP_H_c.Phase" value="HX.SP_H_c.Multiphase" />
+          <ConfigurationMode name="HX.SP_H_h.Phase" value="HX.SP_H_h.Multiphase" />
+          <ConfigurationMode name="HX.Specifications" value="HX.Heat_exchanger_component_On" />
+          <ConfigurationMode name="Initialisation procedure" value="IP_On" />
+          <ConfigurationMode name="Initialisation procedure type" value="IP_Automatic_Fast" />
+          <ConfigurationMode name="Cost calculations" value="Cost_Off" active="false" />
+          <ConfigurationMode name="HX.Design options" value="HX.Specify U and extra outlet specification" active="false" />
+          <ConfigurationMode name="HX.Discretisation intervals" value="HX.Equal area" active="false" />
+          <ConfigurationMode name="HX.Flow configuration multipass" value="HX.1-2" active="false" />
+          <ConfigurationMode name="HX.Heat exchanger type" value="HX.Single pass" active="false" />
+          <ConfigurationMode name="HX.Thermal method" value="HX.Design LMTD" active="false" />
+          <ConfigurationMode name="HX.Cold stream thermal specification" value="HX.SP_H_c.Temperature" />
+          <ConfigurationMode name="HX.Flow configuration" value="HX.Counter-current" />
+          <ConfigurationMode name="HX.Thermal specification" value="HX.Cold stream specification" />
+          <ActiveMode mode="HX.Design OR Mass_and_energy_balances_only" />
+          <ActiveMode mode="HX.Flow configuration basic" />
+          <ActiveMode mode="HX.IP_On" />
+          <ActiveMode mode="HX.Mass_and_energy_balances_only" />
+          <ActiveMode mode="HX.Mass_and_energy_balances_only OR Performance" />
+          <ActiveMode mode="HX.Thermal specification active" />
+          <Value name="HX.flow_scale" value="10.0" default="true" uom="kilogram_per_second" />
+          <Value name="HX.SIZE(1).Ni" value="1" default="true" />
+          <Value name="HX.SP_H_c.T" value="155.0" uom="degree_celsius" />
+          <Value name="HX.U_spec" value="750" uom="watt_per_square_metre_kelvin" />
+          <Value name="HX.WARN.eps_DT" value="5" default="true" uom="kelvin" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="APH_SA" model="Heat_exchanger_gML" layer="Layer 1" zorder="-12" icon="-199773695">
+        <Transform ScaleX="74" ScaleY="62" ShearX="0.0" ShearY="0.0" TranslateX="705" TranslateY="85" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="APH_SA">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="705" TranslateY="151" />
+          </Label>
+          <Label LabelClass="type" Identifier="Heat_exchanger_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="705" TranslateY="167" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet_cold" />
+          <ConnectionPoint id="2" port="inlet_hot" />
+          <ConnectionPoint id="3" port="outlet_cold" />
+          <ConnectionPoint id="4" port="outlet_hot" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="11">
+          <ConfigurationMode name="Calculation mode" value="Mass_and_energy_balances_only" />
+          <ConfigurationMode name="HX.Cold stream thermal specification" value="HX.SP_H_c.Temperature" />
+          <ConfigurationMode name="HX.Flow configuration" value="HX.Counter-current" />
+          <ConfigurationMode name="HX.Pressure drop cold" value="HX.Pressure drop off cold" />
+          <ConfigurationMode name="HX.Pressure drop hot" value="HX.Pressure drop off hot" />
+          <ConfigurationMode name="HX.SP_H_c.Phase" value="HX.SP_H_c.Multiphase" />
+          <ConfigurationMode name="HX.SP_H_h.Phase" value="HX.SP_H_h.Multiphase" />
+          <ConfigurationMode name="HX.Specifications" value="HX.Heat_exchanger_component_On" />
+          <ConfigurationMode name="Initialisation procedure" value="IP_On" />
+          <ConfigurationMode name="Initialisation procedure type" value="IP_Automatic_Fast" />
+          <ConfigurationMode name="Cost calculations" value="Cost_Off" active="false" />
+          <ConfigurationMode name="HX.Design options" value="HX.Specify U and extra outlet specification" active="false" />
+          <ConfigurationMode name="HX.Discretisation intervals" value="HX.Equal area" active="false" />
+          <ConfigurationMode name="HX.Flow configuration multipass" value="HX.1-2" active="false" />
+          <ConfigurationMode name="HX.Heat exchanger type" value="HX.Single pass" active="false" />
+          <ConfigurationMode name="HX.Thermal method" value="HX.Design LMTD" active="false" />
+          <ConfigurationMode name="HX.Cold stream thermal specification" value="HX.SP_H_c.Temperature" />
+          <ConfigurationMode name="HX.Flow configuration" value="HX.Counter-current" />
+          <ConfigurationMode name="HX.Thermal specification" value="HX.Cold stream specification" />
+          <ActiveMode mode="HX.Design OR Mass_and_energy_balances_only" />
+          <ActiveMode mode="HX.Flow configuration basic" />
+          <ActiveMode mode="HX.IP_On" />
+          <ActiveMode mode="HX.Mass_and_energy_balances_only" />
+          <ActiveMode mode="HX.Mass_and_energy_balances_only OR Performance" />
+          <ActiveMode mode="HX.Thermal specification active" />
+          <Value name="HX.flow_scale" value="10.0" default="true" uom="kilogram_per_second" />
+          <Value name="HX.SIZE(1).Ni" value="1" default="true" />
+          <Value name="HX.SP_H_c.T" value="153.0" uom="degree_celsius" />
+          <Value name="HX.U_spec" value="750" uom="watt_per_square_metre_kelvin" />
+          <Value name="HX.WARN.eps_DT" value="5" default="true" uom="kelvin" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="BED_DP" model="Pressure_changer_gML" layer="Layer 1" zorder="-13" icon="-199773695">
+        <Transform ScaleX="53.0" ScaleY="53.0" ShearX="0.0" ShearY="0.0" TranslateX="705" TranslateY="305" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="BED_DP">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="705" TranslateY="362.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Pressure_changer_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="705" TranslateY="378.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet" />
+          <ConnectionPoint id="2" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="11">
+          <ConfigurationMode name="Dynamics" value="Dynamics_Off" />
+          <ConfigurationMode name="Energy balance" value="Isenthalpic" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="Phase" value="Multiphase" />
+          <ConfigurationMode name="SP.Outlet specification" value="SP.Pressure increase" />
+          <ConfigurationMode name="Mode" value="Pressure-driven (flow-driven initialisation)" />
+          <ActiveMode mode="Flow-driven OR Pressure-driven (Flow-driven initialisation)" />
+          <Value name="SP.P_ratio_spec" value="1" default="true" />
+          <Value name="SP.PI_spec" value="-7.0" uom="kilopascal" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="MIX_FUEL" model="Mixer_gML" layer="Layer 1" zorder="-14" icon="-199773695">
+        <Transform ScaleX="26.0" ScaleY="49.99999999999999" ShearX="0.0" ShearY="0.0" TranslateX="915" TranslateY="305" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="MIX_FUEL">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="915" TranslateY="359.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Mixer_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="915" TranslateY="375.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet" portFirst="1" />
+          <ConnectionPoint id="2" port="inlet" portFirst="2" />
+          <ConnectionPoint id="3" port="inlet" portFirst="3" />
+          <ConnectionPoint id="4" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="9">
+          <ConfigurationMode name="Design" value="Design_Off" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="ms.Low flow protection" value="ms.Low_flow_On" />
+          <ConfigurationMode name="ms.Number of outlets" value="ms.Single outlet" />
+          <ConfigurationMode name="ms.Outlet pressure drop" value="ms.Outlet_pressure_drop_Off" />
+          <ConfigurationMode name="ms.Phase" value="ms.Multiphase" />
+          <ConfigurationMode name="ms.Pressure specification" value="ms.Minimum of inlet pressures" />
+          <ConfigurationMode name="ms.SP_HT.Specification" value="ms.SP_HT.holdup_solid_dynamics_Off" />
+          <ConfigurationMode name="ms.Specification" value="ms.mixer_splitter_On" />
+          <ConfigurationMode name="ms.Thermal specification" value="ms.Adiabatic operation" />
+          <ActiveMode mode="ms.Design off OR Dynamics off" />
+          <ActiveMode mode="ms.Design_Off" />
+          <ActiveMode mode="ms.Flow-driven" />
+          <ActiveMode mode="ms.Flow-driven AND (Design off OR Dynamics off)" />
+          <ActiveMode mode="ms.Flow-driven OR Design off OR Dynamics off" />
+          <ActiveMode mode="ms.Flow-driven OR Steady_state" />
+          <ActiveMode mode="ms.Multiphase Option enabled" />
+          <ActiveMode mode="ms.No outlets ModeSet enabled" />
+          <ActiveMode mode="ms.Pressure specification ModeSet enabled" />
+          <ActiveMode mode="ms.Pressure specification on Pressure tab" />
+          <ActiveMode mode="ms.Pressure specification_Not_specified_here Option enabled" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="BED_RX" model="Reactor_conversion_gML" layer="Layer 1" zorder="-15" icon="-199773695">
+        <Transform ScaleX="80.0" ScaleY="168.0" ShearX="0.0" ShearY="0.0" TranslateX="1125" TranslateY="85" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="BED_RX">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="1125" TranslateY="257.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Reactor_conversion_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="1125" TranslateY="273.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="Inlet" />
+          <ConnectionPoint id="2" port="Outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="6">
+          <ConfigurationMode name="KIN(1).Conversion specification mode" value="KIN(1).Parallel conversions" />
+          <ConfigurationMode name="KIN(1).Stoichiometric specification basis" value="KIN(1).Molar_stoichiometry" />
+          <ConfigurationMode name="ms.Design" value="ms.Design_Off" />
+          <ConfigurationMode name="ms.Low flow protection" value="ms.Low_flow_On" />
+          <ConfigurationMode name="ms.Mode" value="ms.Flow-driven" />
+          <ConfigurationMode name="ms.Outlet pressure drop" value="ms.Outlet_pressure_drop_Off" />
+          <ConfigurationMode name="ms.Phase" value="ms.Multiphase" />
+          <ConfigurationMode name="ms.SP_CAT_REAC(1).Specifications" value="ms.SP_CAT_REAC(1).spec_reactor_catalytic_Off" />
+          <ConfigurationMode name="ms.SP_HT.Specification" value="ms.SP_HT.holdup_solid_dynamics_Off" />
+          <ConfigurationMode name="ms.Specification" value="ms.mixer_splitter_On" />
+          <ConfigurationMode name="Reactions" value="Reactions On" />
+          <ConfigurationMode name="Report conversion?" value="No" />
+          <ConfigurationMode name="Report vapour fraction?" value="No_vap_fraction" />
+          <ConfigurationMode name="ms.Thermal specification" value="ms.Adiabatic operation" />
+          <ActiveMode mode="KIN(1).On" />
+          <ActiveMode mode="ms.Design off OR Dynamics off" />
+          <ActiveMode mode="ms.Flow-driven OR Design off OR Dynamics off" />
+          <ActiveMode mode="ms.Multiphase Option enabled" />
+          <ActiveMode mode="ms.NOT Dynamic" />
+          <ActiveMode mode="ms.Pressure specification_Not_specified_here Option enabled" />
+          <ActiveMode mode="ms.SP_Q(1).energy_specification_mode_sel set to output_spec" />
+          <ActiveMode mode="ms.SP_Q(1).SP_H(1).delta_T_superheated and SP_Q(1).SP_H(1).delta_T_subcooled set to 0" />
+          <ActiveMode mode="ms.use_sp_q set to 1" />
+          <ActiveMode mode="ms.Adiabatic operation Option enabled" />
+          <ActiveMode mode="ms.Heat duty specification active" />
+          <Value name="ms.flow_scale" value="10.0" default="true" uom="kilogram_per_second" />
+          <Value name="ms.small_mass_flowrate" value="1.0E-9" default="true" uom="kilogram_per_second" />
+          <Value name="KIN(1).Reactions" value="[&quot;BED_OXID&quot;]" />
+          <DistributedValue name="KIN(1).base_component" dimensions="1" possiblyTruncated="false">
+            <Datum indices="0" value="[&quot;oxygen&quot;]" />
+          </DistributedValue>
+          <DistributedValue name="KIN(1).conversion_input" dimensions="1" possiblyTruncated="false" uom="percent">
+            <Datum indices="0" value="97.0" />
+          </DistributedValue>
+          <DistributedValue name="KIN(1).S" dimensions="7,1" possiblyTruncated="false">
+            <Datum indices="0,0" value="0.3739" />
+            <Datum indices="1,0" value="0.00768" />
+            <Datum indices="2,0" value="-1.0" />
+            <Datum indices="3,0" value="0.844" />
+            <Datum indices="4,0" value="0.006752" />
+            <Datum indices="5,0" value="-0.844" />
+            <Datum indices="6,0" value="0" />
+          </DistributedValue>
+        </Specification>
+      </Unit>
+      <Unit version="5" name="BED_HX" model="Heat_exchanger_gML" layer="Layer 1" zorder="-16" icon="-199773695">
+        <Transform ScaleX="74" ScaleY="62" ShearX="0.0" ShearY="0.0" TranslateX="1335" TranslateY="85" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="BED_HX">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="1335" TranslateY="151" />
+          </Label>
+          <Label LabelClass="type" Identifier="Heat_exchanger_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="1335" TranslateY="167" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet_cold" />
+          <ConnectionPoint id="2" port="inlet_hot" />
+          <ConnectionPoint id="3" port="outlet_cold" />
+          <ConnectionPoint id="4" port="outlet_hot" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="11">
+          <ConfigurationMode name="Calculation mode" value="Performance" />
+          <ConfigurationMode name="Cost calculations" value="Cost_Off" />
+          <ConfigurationMode name="HX.Discretisation intervals" value="HX.Equal area" />
+          <ConfigurationMode name="HX.Flow configuration" value="HX.Counter-current" />
+          <ConfigurationMode name="HX.Heat exchanger type" value="HX.Single pass" />
+          <ConfigurationMode name="HX.Heat transfer coefficient" value="HX.HTC_specified" />
+          <ConfigurationMode name="HX.Hot stream thermal specification" value="HX.SP_H_h.Temperature" />
+          <ConfigurationMode name="HX.Pressure drop cold" value="HX.Pressure drop off cold" />
+          <ConfigurationMode name="HX.Pressure drop correlation cold" value="HX.Linear mass flow coefficient cold" />
+          <ConfigurationMode name="HX.Pressure drop correlation hot" value="HX.Linear mass flow coefficient hot" />
+          <ConfigurationMode name="HX.Pressure drop hot" value="HX.Pressure drop off hot" />
+          <ConfigurationMode name="HX.SP_H_c.Phase" value="HX.SP_H_c.Multiphase" />
+          <ConfigurationMode name="HX.SP_H_h.Phase" value="HX.SP_H_h.Multiphase" />
+          <ConfigurationMode name="HX.Specifications" value="HX.Heat_exchanger_component_On" />
+          <ConfigurationMode name="HX.Thermal method" value="HX.Design LMTD" />
+          <ConfigurationMode name="HX.Thermal specification" value="HX.Hot stream specification" />
+          <ConfigurationMode name="Initialisation procedure" value="IP_On" />
+          <ConfigurationMode name="Initialisation procedure type" value="IP_Automatic_Fast" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="HX.Cold side boiling point range" value="HX.Wide_cold" active="false" />
+          <ConfigurationMode name="HX.Condensation or evaporation in heat exchanger" value="HX.No_condensation_evaporation" active="false" />
+          <ConfigurationMode name="HX.Design options" value="HX.Specify A and extra outlet specification" active="false" />
+          <ConfigurationMode name="HX.Flow configuration multipass" value="HX.1-2" active="false" />
+          <ConfigurationMode name="HX.Hot side boiling point range" value="HX.Wide_hot" active="false" />
+          <ConfigurationMode name="HX.Maximal heat exchange limit calculation" value="HX.Enthalpy_based" active="false" />
+          <ConfigurationMode name="HX.NTU method design variable I" value="HX.U" active="false" />
+          <ConfigurationMode name="HX.NTU method design variable II" value="HX.A" active="false" />
+          <ConfigurationMode name="HX.Pressure specification cold" value="HX.Pressure drop cold" active="false" />
+          <ConfigurationMode name="HX.Pressure specification hot" value="HX.Pressure drop hot" active="false" />
+          <ConfigurationMode name="HX.Condensation or evaporation in heat exchanger" value="HX.Cold_side_condensation_evaporation" />
+          <ConfigurationMode name="HX.Cold side boiling point range" value="HX.Wide_cold" />
+          <ActiveMode mode="HX.Design OR Performance" />
+          <ActiveMode mode="HX.Flow configuration basic" />
+          <ActiveMode mode="HX.Flow-driven" />
+          <ActiveMode mode="HX.Heat transfer coefficient Mode enabled" />
+          <ActiveMode mode="HX.Initial guess for LMTD active" />
+          <ActiveMode mode="HX.IP for LMTD without FD PD transition" />
+          <ActiveMode mode="HX.IP_On" />
+          <ActiveMode mode="HX.Linear mass flow coefficient cold Performance" />
+          <ActiveMode mode="HX.Linear mass flow coefficient hot Performance" />
+          <ActiveMode mode="HX.Mass_and_energy_balances_only OR Performance" />
+          <ActiveMode mode="HX.Performance" />
+          <ActiveMode mode="HX.Pressure drop on cold AND Design OR Performance" />
+          <ActiveMode mode="HX.Pressure drop on hot AND Design OR Performance" />
+          <ActiveMode mode="HX.Thermal specification active" />
+          <Value name="HX.A_spec" value="1550.0" uom="square_metre" />
+          <Value name="HX.T_h_spec" value="1223.15" uom="kelvin" />
+          <Value name="HX.U_spec" value="26.2" uom="watt_per_square_metre_kelvin" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="MIX_SA" model="Mixer_gML" layer="Layer 1" zorder="-17" icon="-199773695">
+        <Transform ScaleX="26.0" ScaleY="49.99999999999999" ShearX="0.0" ShearY="0.0" TranslateX="1545" TranslateY="85" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="MIX_SA">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="1545" TranslateY="139.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Mixer_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="1545" TranslateY="155.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet" portFirst="1" />
+          <ConnectionPoint id="2" port="inlet" portFirst="2" />
+          <ConnectionPoint id="3" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="9">
+          <ConfigurationMode name="Design" value="Design_Off" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="ms.Low flow protection" value="ms.Low_flow_On" />
+          <ConfigurationMode name="ms.Number of outlets" value="ms.Single outlet" />
+          <ConfigurationMode name="ms.Outlet pressure drop" value="ms.Outlet_pressure_drop_Off" />
+          <ConfigurationMode name="ms.Phase" value="ms.Multiphase" />
+          <ConfigurationMode name="ms.Pressure specification" value="ms.Minimum of inlet pressures" />
+          <ConfigurationMode name="ms.SP_HT.Specification" value="ms.SP_HT.holdup_solid_dynamics_Off" />
+          <ConfigurationMode name="ms.Specification" value="ms.mixer_splitter_On" />
+          <ConfigurationMode name="ms.Thermal specification" value="ms.Adiabatic operation" />
+          <ActiveMode mode="ms.Design off OR Dynamics off" />
+          <ActiveMode mode="ms.Design_Off" />
+          <ActiveMode mode="ms.Flow-driven" />
+          <ActiveMode mode="ms.Flow-driven AND (Design off OR Dynamics off)" />
+          <ActiveMode mode="ms.Flow-driven OR Design off OR Dynamics off" />
+          <ActiveMode mode="ms.Flow-driven OR Steady_state" />
+          <ActiveMode mode="ms.Multiphase Option enabled" />
+          <ActiveMode mode="ms.No outlets ModeSet enabled" />
+          <ActiveMode mode="ms.Pressure specification ModeSet enabled" />
+          <ActiveMode mode="ms.Pressure specification on Pressure tab" />
+          <ActiveMode mode="ms.Pressure specification_Not_specified_here Option enabled" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="SA_NOZ" model="Pressure_changer_gML" layer="Layer 1" zorder="-18" icon="-199773695">
+        <Transform ScaleX="53.0" ScaleY="53.0" ShearX="0.0" ShearY="0.0" TranslateX="915" TranslateY="525" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="SA_NOZ">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="915" TranslateY="582.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Pressure_changer_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="915" TranslateY="598.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet" />
+          <ConnectionPoint id="2" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="11">
+          <ConfigurationMode name="Dynamics" value="Dynamics_Off" />
+          <ConfigurationMode name="Energy balance" value="Isenthalpic" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="Phase" value="Multiphase" />
+          <ConfigurationMode name="SP.Outlet specification" value="SP.Pressure increase" />
+          <ConfigurationMode name="Mode" value="Pressure-driven (flow-driven initialisation)" />
+          <ActiveMode mode="Flow-driven OR Pressure-driven (Flow-driven initialisation)" />
+          <Value name="SP.P_ratio_spec" value="1" default="true" />
+          <Value name="SP.PI_spec" value="-7.0" uom="kilopascal" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="DIL_RX" model="Reactor_conversion_gML" layer="Layer 1" zorder="-19" icon="-199773695">
+        <Transform ScaleX="80.0" ScaleY="168.0" ShearX="0.0" ShearY="0.0" TranslateX="1755" TranslateY="85" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="DIL_RX">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="1755" TranslateY="257.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Reactor_conversion_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="1755" TranslateY="273.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="Inlet" />
+          <ConnectionPoint id="2" port="Outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="6">
+          <ConfigurationMode name="KIN(1).Conversion specification mode" value="KIN(1).Parallel conversions" />
+          <ConfigurationMode name="KIN(1).Stoichiometric specification basis" value="KIN(1).Molar_stoichiometry" />
+          <ConfigurationMode name="ms.Design" value="ms.Design_Off" />
+          <ConfigurationMode name="ms.Low flow protection" value="ms.Low_flow_On" />
+          <ConfigurationMode name="ms.Mode" value="ms.Flow-driven" />
+          <ConfigurationMode name="ms.Outlet pressure drop" value="ms.Outlet_pressure_drop_Off" />
+          <ConfigurationMode name="ms.Phase" value="ms.Multiphase" />
+          <ConfigurationMode name="ms.SP_CAT_REAC(1).Specifications" value="ms.SP_CAT_REAC(1).spec_reactor_catalytic_Off" />
+          <ConfigurationMode name="ms.SP_HT.Specification" value="ms.SP_HT.holdup_solid_dynamics_Off" />
+          <ConfigurationMode name="ms.Specification" value="ms.mixer_splitter_On" />
+          <ConfigurationMode name="Reactions" value="Reactions On" />
+          <ConfigurationMode name="Report conversion?" value="No" />
+          <ConfigurationMode name="Report vapour fraction?" value="No_vap_fraction" />
+          <ConfigurationMode name="ms.Thermal specification" value="ms.Adiabatic operation" />
+          <ActiveMode mode="KIN(1).On" />
+          <ActiveMode mode="ms.Design off OR Dynamics off" />
+          <ActiveMode mode="ms.Flow-driven OR Design off OR Dynamics off" />
+          <ActiveMode mode="ms.Multiphase Option enabled" />
+          <ActiveMode mode="ms.NOT Dynamic" />
+          <ActiveMode mode="ms.Pressure specification_Not_specified_here Option enabled" />
+          <ActiveMode mode="ms.SP_Q(1).energy_specification_mode_sel set to output_spec" />
+          <ActiveMode mode="ms.SP_Q(1).SP_H(1).delta_T_superheated and SP_Q(1).SP_H(1).delta_T_subcooled set to 0" />
+          <ActiveMode mode="ms.use_sp_q set to 1" />
+          <ActiveMode mode="ms.Adiabatic operation Option enabled" />
+          <ActiveMode mode="ms.Heat duty specification active" />
+          <Value name="ms.flow_scale" value="10.0" default="true" uom="kilogram_per_second" />
+          <Value name="ms.small_mass_flowrate" value="1.0E-9" default="true" uom="kilogram_per_second" />
+          <Value name="KIN(1).Reactions" value="[&quot;DIL_OXID&quot;]" />
+          <DistributedValue name="KIN(1).base_component" dimensions="1" possiblyTruncated="false">
+            <Datum indices="0" value="[&quot;COAL&quot;]" />
+          </DistributedValue>
+          <DistributedValue name="KIN(1).conversion_input" dimensions="1" possiblyTruncated="false" uom="percent">
+            <Datum indices="0" value="99.9" />
+          </DistributedValue>
+          <DistributedValue name="KIN(1).S" dimensions="7,1" possiblyTruncated="false">
+            <Datum indices="0,0" value="0.443" />
+            <Datum indices="1,0" value="0.0091" />
+            <Datum indices="2,0" value="-1.1848" />
+            <Datum indices="3,0" value="1.0" />
+            <Datum indices="4,0" value="0.008" />
+            <Datum indices="5,0" value="-1.0" />
+            <Datum indices="6,0" value="0" />
+          </DistributedValue>
+        </Specification>
+      </Unit>
+      <Unit version="5" name="FURN_DP" model="Pressure_changer_gML" layer="Layer 1" zorder="-20" icon="-199773695">
+        <Transform ScaleX="53.0" ScaleY="53.0" ShearX="0.0" ShearY="0.0" TranslateX="1965" TranslateY="85" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="FURN_DP">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="1965" TranslateY="142.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Pressure_changer_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="1965" TranslateY="158.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet" />
+          <ConnectionPoint id="2" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="11">
+          <ConfigurationMode name="Dynamics" value="Dynamics_Off" />
+          <ConfigurationMode name="Energy balance" value="Isenthalpic" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="Phase" value="Multiphase" />
+          <ConfigurationMode name="SP.Outlet specification" value="SP.Pressure increase" />
+          <ConfigurationMode name="Mode" value="Pressure-driven (flow-driven initialisation)" />
+          <ActiveMode mode="Flow-driven OR Pressure-driven (Flow-driven initialisation)" />
+          <Value name="SP.P_ratio_spec" value="1" default="true" />
+          <Value name="SP.PI_spec" value="-0.5" uom="kilopascal" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="SH_FURN" model="Heat_exchanger_gML" layer="Layer 1" zorder="-21" icon="-199773695">
+        <Transform ScaleX="74" ScaleY="62" ShearX="0.0" ShearY="0.0" TranslateX="2175" TranslateY="85" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="SH_FURN">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="2175" TranslateY="151" />
+          </Label>
+          <Label LabelClass="type" Identifier="Heat_exchanger_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="2175" TranslateY="167" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet_cold" />
+          <ConnectionPoint id="2" port="inlet_hot" />
+          <ConnectionPoint id="3" port="outlet_cold" />
+          <ConnectionPoint id="4" port="outlet_hot" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="11">
+          <ConfigurationMode name="Calculation mode" value="Performance" />
+          <ConfigurationMode name="Cost calculations" value="Cost_Off" />
+          <ConfigurationMode name="HX.Discretisation intervals" value="HX.Equal area" />
+          <ConfigurationMode name="HX.Flow configuration" value="HX.Counter-current" />
+          <ConfigurationMode name="HX.Heat exchanger type" value="HX.Single pass" />
+          <ConfigurationMode name="HX.Heat transfer coefficient" value="HX.HTC_specified" />
+          <ConfigurationMode name="HX.Hot stream thermal specification" value="HX.SP_H_h.Temperature" />
+          <ConfigurationMode name="HX.Pressure drop cold" value="HX.Pressure drop off cold" />
+          <ConfigurationMode name="HX.Pressure drop correlation cold" value="HX.Linear mass flow coefficient cold" />
+          <ConfigurationMode name="HX.Pressure drop correlation hot" value="HX.Linear mass flow coefficient hot" />
+          <ConfigurationMode name="HX.Pressure drop hot" value="HX.Pressure drop off hot" />
+          <ConfigurationMode name="HX.SP_H_c.Phase" value="HX.SP_H_c.Multiphase" />
+          <ConfigurationMode name="HX.SP_H_h.Phase" value="HX.SP_H_h.Multiphase" />
+          <ConfigurationMode name="HX.Specifications" value="HX.Heat_exchanger_component_On" />
+          <ConfigurationMode name="HX.Thermal method" value="HX.Design LMTD" />
+          <ConfigurationMode name="HX.Thermal specification" value="HX.Hot stream specification" />
+          <ConfigurationMode name="Initialisation procedure" value="IP_On" />
+          <ConfigurationMode name="Initialisation procedure type" value="IP_Automatic_Fast" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="HX.Cold side boiling point range" value="HX.Wide_cold" active="false" />
+          <ConfigurationMode name="HX.Condensation or evaporation in heat exchanger" value="HX.No_condensation_evaporation" active="false" />
+          <ConfigurationMode name="HX.Design options" value="HX.Specify A and extra outlet specification" active="false" />
+          <ConfigurationMode name="HX.Flow configuration multipass" value="HX.1-2" active="false" />
+          <ConfigurationMode name="HX.Hot side boiling point range" value="HX.Wide_hot" active="false" />
+          <ConfigurationMode name="HX.Maximal heat exchange limit calculation" value="HX.Enthalpy_based" active="false" />
+          <ConfigurationMode name="HX.NTU method design variable I" value="HX.U" active="false" />
+          <ConfigurationMode name="HX.NTU method design variable II" value="HX.A" active="false" />
+          <ConfigurationMode name="HX.Pressure specification cold" value="HX.Pressure drop cold" active="false" />
+          <ConfigurationMode name="HX.Pressure specification hot" value="HX.Pressure drop hot" active="false" />
+          <ConfigurationMode name="HX.Condensation or evaporation in heat exchanger" value="HX.Cold_side_condensation_evaporation" />
+          <ConfigurationMode name="HX.Cold side boiling point range" value="HX.Wide_cold" />
+          <ActiveMode mode="HX.Design OR Performance" />
+          <ActiveMode mode="HX.Flow configuration basic" />
+          <ActiveMode mode="HX.Flow-driven" />
+          <ActiveMode mode="HX.Heat transfer coefficient Mode enabled" />
+          <ActiveMode mode="HX.Initial guess for LMTD active" />
+          <ActiveMode mode="HX.IP for LMTD without FD PD transition" />
+          <ActiveMode mode="HX.IP_On" />
+          <ActiveMode mode="HX.Linear mass flow coefficient cold Performance" />
+          <ActiveMode mode="HX.Linear mass flow coefficient hot Performance" />
+          <ActiveMode mode="HX.Mass_and_energy_balances_only OR Performance" />
+          <ActiveMode mode="HX.Performance" />
+          <ActiveMode mode="HX.Pressure drop on cold AND Design OR Performance" />
+          <ActiveMode mode="HX.Pressure drop on hot AND Design OR Performance" />
+          <ActiveMode mode="HX.Thermal specification active" />
+          <Value name="HX.A_spec" value="590.0" uom="square_metre" />
+          <Value name="HX.T_h_spec" value="1241.15" uom="kelvin" />
+          <Value name="HX.U_spec" value="33.0" uom="watt_per_square_metre_kelvin" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="CYC" model="Component_splitter_gML" layer="Layer 1" zorder="-22" icon="-199773695">
+        <Transform ScaleX="64" ScaleY="74" ShearX="0.0" ShearY="0.0" TranslateX="2385" TranslateY="85" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="CYC">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="2385" TranslateY="163" />
+          </Label>
+          <Label LabelClass="type" Identifier="Component_splitter_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="2385" TranslateY="179" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet" />
+          <ConnectionPoint id="2" port="outlet" portFirst="1" />
+          <ConnectionPoint id="3" port="outlet" portFirst="2" />
+          <ConnectionPoint id="4" port="outlet" portFirst="3" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="5">
+          <ConfigurationMode name="Low flow protection" value="Low_flow_On" />
+          <ConfigurationMode name="Outlet specification" value="Split fractions" />
+          <ConfigurationMode name="Pressure specification" value="Same as inlet" />
+          <ConfigurationMode name="Stream specification" value="Specify all streams except last" />
+          <ConfigurationMode name="Temperature specification" value="Same as inlet temperature" />
+          <ConfigurationMode name="Initialisation procedure" value="IP_Automatic_Fast" active="false" />
+          <Value name="flow_scale" value="10.0" default="true" uom="kilogram_per_second" />
+          <Value name="MB.small_mass_flowrate" value="1.0E-9" default="true" uom="kilogram_per_second" />
+          <Value name="stream_index_for_bus" value="1" default="true" />
+          <DistributedValue name="MB.spec_split_fraction" dimensions="7,2" possiblyTruncated="false" uom="fraction">
+            <Datum indices="0,0" value="1.0" />
+            <Datum indices="0,1" value="0.0" />
+            <Datum indices="1,0" value="1.0" />
+            <Datum indices="1,1" value="0.0" />
+            <Datum indices="2,0" value="1.0" />
+            <Datum indices="2,1" value="0.0" />
+            <Datum indices="3,0" value="1.0" />
+            <Datum indices="3,1" value="0.0" />
+            <Datum indices="4,0" value="1.0" />
+            <Datum indices="4,1" value="0.0" />
+            <Datum indices="5,0" value="1.0" />
+            <Datum indices="5,1" value="0.0" />
+            <Datum indices="6,0" value="0.0" />
+            <Datum indices="6,1" value="0.985" />
+          </DistributedValue>
+        </Specification>
+      </Unit>
+      <Unit version="5" name="RCL_PC" model="Pressure_changer_gML" layer="Layer 1" zorder="-23" icon="-199773695">
+        <Transform ScaleX="53.0" ScaleY="53.0" ShearX="0.0" ShearY="0.0" TranslateX="2595" TranslateY="85" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="RCL_PC">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="2595" TranslateY="142.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Pressure_changer_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="2595" TranslateY="158.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet" />
+          <ConnectionPoint id="2" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="11">
+          <ConfigurationMode name="Dynamics" value="Dynamics_Off" />
+          <ConfigurationMode name="Energy balance" value="Isenthalpic" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="Phase" value="Multiphase" />
+          <ConfigurationMode name="SP.Outlet specification" value="SP.Pressure increase" />
+          <ConfigurationMode name="Mode" value="Pressure-driven (flow-driven initialisation)" />
+          <ActiveMode mode="Flow-driven OR Pressure-driven (Flow-driven initialisation)" />
+          <Value name="SP.P_ratio_spec" value="1" default="true" />
+          <Value name="SP.PI_spec" value="7.0" uom="kilopascal" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="SH_BACK" model="Heat_exchanger_gML" layer="Layer 1" zorder="-24" icon="-199773695">
+        <Transform ScaleX="74" ScaleY="62" ShearX="0.0" ShearY="0.0" TranslateX="2595" TranslateY="305" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="SH_BACK">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="2595" TranslateY="371" />
+          </Label>
+          <Label LabelClass="type" Identifier="Heat_exchanger_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="2595" TranslateY="387" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet_cold" />
+          <ConnectionPoint id="2" port="inlet_hot" />
+          <ConnectionPoint id="3" port="outlet_cold" />
+          <ConnectionPoint id="4" port="outlet_hot" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="11">
+          <ConfigurationMode name="Calculation mode" value="Performance" />
+          <ConfigurationMode name="Cost calculations" value="Cost_Off" />
+          <ConfigurationMode name="HX.Discretisation intervals" value="HX.Equal area" />
+          <ConfigurationMode name="HX.Flow configuration" value="HX.Counter-current" />
+          <ConfigurationMode name="HX.Heat exchanger type" value="HX.Single pass" />
+          <ConfigurationMode name="HX.Heat transfer coefficient" value="HX.HTC_specified" />
+          <ConfigurationMode name="HX.Hot stream thermal specification" value="HX.SP_H_h.Temperature" />
+          <ConfigurationMode name="HX.Pressure drop cold" value="HX.Pressure drop off cold" />
+          <ConfigurationMode name="HX.Pressure drop correlation cold" value="HX.Linear mass flow coefficient cold" />
+          <ConfigurationMode name="HX.Pressure drop correlation hot" value="HX.Linear mass flow coefficient hot" />
+          <ConfigurationMode name="HX.Pressure drop hot" value="HX.Pressure drop off hot" />
+          <ConfigurationMode name="HX.SP_H_c.Phase" value="HX.SP_H_c.Multiphase" />
+          <ConfigurationMode name="HX.SP_H_h.Phase" value="HX.SP_H_h.Multiphase" />
+          <ConfigurationMode name="HX.Specifications" value="HX.Heat_exchanger_component_On" />
+          <ConfigurationMode name="HX.Thermal method" value="HX.Design LMTD" />
+          <ConfigurationMode name="HX.Thermal specification" value="HX.Hot stream specification" />
+          <ConfigurationMode name="Initialisation procedure" value="IP_On" />
+          <ConfigurationMode name="Initialisation procedure type" value="IP_Automatic_Fast" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="HX.Cold side boiling point range" value="HX.Wide_cold" active="false" />
+          <ConfigurationMode name="HX.Condensation or evaporation in heat exchanger" value="HX.No_condensation_evaporation" active="false" />
+          <ConfigurationMode name="HX.Design options" value="HX.Specify A and extra outlet specification" active="false" />
+          <ConfigurationMode name="HX.Flow configuration multipass" value="HX.1-2" active="false" />
+          <ConfigurationMode name="HX.Hot side boiling point range" value="HX.Wide_hot" active="false" />
+          <ConfigurationMode name="HX.Maximal heat exchange limit calculation" value="HX.Enthalpy_based" active="false" />
+          <ConfigurationMode name="HX.NTU method design variable I" value="HX.U" active="false" />
+          <ConfigurationMode name="HX.NTU method design variable II" value="HX.A" active="false" />
+          <ConfigurationMode name="HX.Pressure specification cold" value="HX.Pressure drop cold" active="false" />
+          <ConfigurationMode name="HX.Pressure specification hot" value="HX.Pressure drop hot" active="false" />
+          <ConfigurationMode name="HX.Condensation or evaporation in heat exchanger" value="HX.Cold_side_condensation_evaporation" />
+          <ConfigurationMode name="HX.Cold side boiling point range" value="HX.Wide_cold" />
+          <ActiveMode mode="HX.Design OR Performance" />
+          <ActiveMode mode="HX.Flow configuration basic" />
+          <ActiveMode mode="HX.Flow-driven" />
+          <ActiveMode mode="HX.Heat transfer coefficient Mode enabled" />
+          <ActiveMode mode="HX.Initial guess for LMTD active" />
+          <ActiveMode mode="HX.IP for LMTD without FD PD transition" />
+          <ActiveMode mode="HX.IP_On" />
+          <ActiveMode mode="HX.Linear mass flow coefficient cold Performance" />
+          <ActiveMode mode="HX.Linear mass flow coefficient hot Performance" />
+          <ActiveMode mode="HX.Mass_and_energy_balances_only OR Performance" />
+          <ActiveMode mode="HX.Performance" />
+          <ActiveMode mode="HX.Pressure drop on cold AND Design OR Performance" />
+          <ActiveMode mode="HX.Pressure drop on hot AND Design OR Performance" />
+          <ActiveMode mode="HX.Thermal specification active" />
+          <Value name="HX.A_spec" value="780.0" uom="square_metre" />
+          <Value name="HX.T_h_spec" value="1006.15" uom="kelvin" />
+          <Value name="HX.U_spec" value="33.0" uom="watt_per_square_metre_kelvin" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="SH_DP" model="Pressure_changer_gML" layer="Layer 1" zorder="-25" icon="-199773695">
+        <Transform ScaleX="53.0" ScaleY="53.0" ShearX="0.0" ShearY="0.0" TranslateX="2805" TranslateY="85" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="SH_DP">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="2805" TranslateY="142.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Pressure_changer_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="2805" TranslateY="158.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet" />
+          <ConnectionPoint id="2" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="11">
+          <ConfigurationMode name="Dynamics" value="Dynamics_Off" />
+          <ConfigurationMode name="Energy balance" value="Isenthalpic" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="Phase" value="Multiphase" />
+          <ConfigurationMode name="SP.Outlet specification" value="SP.Pressure increase" />
+          <ConfigurationMode name="Mode" value="Pressure-driven (flow-driven initialisation)" />
+          <ActiveMode mode="Flow-driven OR Pressure-driven (Flow-driven initialisation)" />
+          <Value name="SP.P_ratio_spec" value="1" default="true" />
+          <Value name="SP.PI_spec" value="-0.1" uom="kilopascal" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="ECO" model="Heat_exchanger_gML" layer="Layer 1" zorder="-26" icon="-199773695">
+        <Transform ScaleX="74" ScaleY="62" ShearX="0.0" ShearY="0.0" TranslateX="3015" TranslateY="85" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="ECO">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="3015" TranslateY="151" />
+          </Label>
+          <Label LabelClass="type" Identifier="Heat_exchanger_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="3015" TranslateY="167" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet_cold" />
+          <ConnectionPoint id="2" port="inlet_hot" />
+          <ConnectionPoint id="3" port="outlet_cold" />
+          <ConnectionPoint id="4" port="outlet_hot" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="11">
+          <ConfigurationMode name="Calculation mode" value="Performance" />
+          <ConfigurationMode name="Cost calculations" value="Cost_Off" />
+          <ConfigurationMode name="HX.Discretisation intervals" value="HX.Equal area" />
+          <ConfigurationMode name="HX.Flow configuration" value="HX.Counter-current" />
+          <ConfigurationMode name="HX.Heat exchanger type" value="HX.Single pass" />
+          <ConfigurationMode name="HX.Heat transfer coefficient" value="HX.HTC_specified" />
+          <ConfigurationMode name="HX.Hot stream thermal specification" value="HX.SP_H_h.Temperature" />
+          <ConfigurationMode name="HX.Pressure drop cold" value="HX.Pressure drop off cold" />
+          <ConfigurationMode name="HX.Pressure drop correlation cold" value="HX.Linear mass flow coefficient cold" />
+          <ConfigurationMode name="HX.Pressure drop correlation hot" value="HX.Linear mass flow coefficient hot" />
+          <ConfigurationMode name="HX.Pressure drop hot" value="HX.Pressure drop off hot" />
+          <ConfigurationMode name="HX.SP_H_c.Phase" value="HX.SP_H_c.Multiphase" />
+          <ConfigurationMode name="HX.SP_H_h.Phase" value="HX.SP_H_h.Multiphase" />
+          <ConfigurationMode name="HX.Specifications" value="HX.Heat_exchanger_component_On" />
+          <ConfigurationMode name="HX.Thermal method" value="HX.Design LMTD" />
+          <ConfigurationMode name="HX.Thermal specification" value="HX.Hot stream specification" />
+          <ConfigurationMode name="Initialisation procedure" value="IP_On" />
+          <ConfigurationMode name="Initialisation procedure type" value="IP_Automatic_Fast" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="HX.Cold side boiling point range" value="HX.Wide_cold" active="false" />
+          <ConfigurationMode name="HX.Condensation or evaporation in heat exchanger" value="HX.No_condensation_evaporation" active="false" />
+          <ConfigurationMode name="HX.Design options" value="HX.Specify A and extra outlet specification" active="false" />
+          <ConfigurationMode name="HX.Flow configuration multipass" value="HX.1-2" active="false" />
+          <ConfigurationMode name="HX.Hot side boiling point range" value="HX.Wide_hot" active="false" />
+          <ConfigurationMode name="HX.Maximal heat exchange limit calculation" value="HX.Enthalpy_based" active="false" />
+          <ConfigurationMode name="HX.NTU method design variable I" value="HX.U" active="false" />
+          <ConfigurationMode name="HX.NTU method design variable II" value="HX.A" active="false" />
+          <ConfigurationMode name="HX.Pressure specification cold" value="HX.Pressure drop cold" active="false" />
+          <ConfigurationMode name="HX.Pressure specification hot" value="HX.Pressure drop hot" active="false" />
+          <ConfigurationMode name="HX.Condensation or evaporation in heat exchanger" value="HX.Cold_side_condensation_evaporation" />
+          <ConfigurationMode name="HX.Cold side boiling point range" value="HX.Wide_cold" />
+          <ActiveMode mode="HX.Design OR Performance" />
+          <ActiveMode mode="HX.Flow configuration basic" />
+          <ActiveMode mode="HX.Flow-driven" />
+          <ActiveMode mode="HX.Heat transfer coefficient Mode enabled" />
+          <ActiveMode mode="HX.Initial guess for LMTD active" />
+          <ActiveMode mode="HX.IP for LMTD without FD PD transition" />
+          <ActiveMode mode="HX.IP_On" />
+          <ActiveMode mode="HX.Linear mass flow coefficient cold Performance" />
+          <ActiveMode mode="HX.Linear mass flow coefficient hot Performance" />
+          <ActiveMode mode="HX.Mass_and_energy_balances_only OR Performance" />
+          <ActiveMode mode="HX.Performance" />
+          <ActiveMode mode="HX.Pressure drop on cold AND Design OR Performance" />
+          <ActiveMode mode="HX.Pressure drop on hot AND Design OR Performance" />
+          <ActiveMode mode="HX.Thermal specification active" />
+          <Value name="HX.A_spec" value="1980.0" uom="square_metre" />
+          <Value name="HX.T_h_spec" value="586.15" uom="kelvin" />
+          <Value name="HX.U_spec" value="33.0" uom="watt_per_square_metre_kelvin" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="ECO_DP" model="Pressure_changer_gML" layer="Layer 1" zorder="-27" icon="-199773695">
+        <Transform ScaleX="53.0" ScaleY="53.0" ShearX="0.0" ShearY="0.0" TranslateX="3225" TranslateY="85" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="ECO_DP">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="3225" TranslateY="142.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Pressure_changer_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="3225" TranslateY="158.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet" />
+          <ConnectionPoint id="2" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="11">
+          <ConfigurationMode name="Dynamics" value="Dynamics_Off" />
+          <ConfigurationMode name="Energy balance" value="Isenthalpic" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="Phase" value="Multiphase" />
+          <ConfigurationMode name="SP.Outlet specification" value="SP.Pressure increase" />
+          <ConfigurationMode name="Mode" value="Pressure-driven (flow-driven initialisation)" />
+          <ActiveMode mode="Flow-driven OR Pressure-driven (Flow-driven initialisation)" />
+          <Value name="SP.P_ratio_spec" value="1" default="true" />
+          <Value name="SP.PI_spec" value="-0.1" uom="kilopascal" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="APH_PA_DP" model="Pressure_changer_gML" layer="Layer 1" zorder="-28" icon="-199773695">
+        <Transform ScaleX="53.0" ScaleY="53.0" ShearX="0.0" ShearY="0.0" TranslateX="495" TranslateY="305" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="APH_PA_DP">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="495" TranslateY="362.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Pressure_changer_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="495" TranslateY="378.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet" />
+          <ConnectionPoint id="2" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="11">
+          <ConfigurationMode name="Dynamics" value="Dynamics_Off" />
+          <ConfigurationMode name="Energy balance" value="Isenthalpic" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="Phase" value="Multiphase" />
+          <ConfigurationMode name="SP.Outlet specification" value="SP.Pressure increase" />
+          <ConfigurationMode name="Mode" value="Pressure-driven (flow-driven initialisation)" />
+          <ActiveMode mode="Flow-driven OR Pressure-driven (Flow-driven initialisation)" />
+          <Value name="SP.P_ratio_spec" value="1" default="true" />
+          <Value name="SP.PI_spec" value="-0.25" uom="kilopascal" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="APH_SA_DP" model="Pressure_changer_gML" layer="Layer 1" zorder="-29" icon="-199773695">
+        <Transform ScaleX="53.0" ScaleY="53.0" ShearX="0.0" ShearY="0.0" TranslateX="1125" TranslateY="305" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="APH_SA_DP">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="1125" TranslateY="362.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Pressure_changer_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="1125" TranslateY="378.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet" />
+          <ConnectionPoint id="2" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="11">
+          <ConfigurationMode name="Dynamics" value="Dynamics_Off" />
+          <ConfigurationMode name="Energy balance" value="Isenthalpic" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="Phase" value="Multiphase" />
+          <ConfigurationMode name="SP.Outlet specification" value="SP.Pressure increase" />
+          <ConfigurationMode name="Mode" value="Pressure-driven (flow-driven initialisation)" />
+          <ActiveMode mode="Flow-driven OR Pressure-driven (Flow-driven initialisation)" />
+          <Value name="SP.P_ratio_spec" value="1" default="true" />
+          <Value name="SP.PI_spec" value="-0.25" uom="kilopascal" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="LOW_ECO" model="Cooler_gML" layer="Layer 1" zorder="-30" icon="-199773695">
+        <Transform ScaleX="66.0" ScaleY="66.0" ShearX="0.0" ShearY="0.0" TranslateX="1335" TranslateY="305" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="LOW_ECO">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="1335" TranslateY="375.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Cooler_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="1335" TranslateY="391.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet" />
+          <ConnectionPoint id="2" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="15">
+          <ConfigurationMode name="Calculation mode" value="Mass_and_energy_balances_only" />
+          <ConfigurationMode name="COOL.Nominal duty type" value="COOL.Cooler" />
+          <ConfigurationMode name="COOL.Phase" value="COOL.Multiphase" />
+          <ConfigurationMode name="COOL.Pressure drop" value="COOL.Pressure drop off" />
+          <ConfigurationMode name="COOL.Reporting" value="COOL.Reporting Off" />
+          <ConfigurationMode name="COOL.Specifications" value="COOL.Heater_component_on" />
+          <ConfigurationMode name="COOL.Thermal specification" value="COOL.SP_Q(1).SP_H(1).Temperature" />
+          <ConfigurationMode name="COOL.Duty specification" value="COOL.Specified" active="false" />
+          <ConfigurationMode name="COOL.Low flow protection" value="COOL.Low_flow_On" active="false" />
+          <ActiveMode mode="COOL.IP_Warning_Only" />
+          <ActiveMode mode="COOL.Mass_and_energy_balances_only" />
+          <ActiveMode mode="COOL.Mass_and_energy_balances_only OR Design" />
+          <ActiveMode mode="COOL.Thermal specification active" />
+          <ActiveMode mode="IP_Warning_Only" />
+          <Value name="COOL.flow_scale" value="10.0" default="true" uom="kilogram_per_second" />
+          <Value name="COOL.small_mass_flowrate" value="1.0E-9" default="true" uom="kilogram_per_second" />
+          <Value name="COOL.SP_Q(1).Q" value="0.0" default="true" uom="kilojoule_per_second" />
+          <Value name="COOL.SP_Q(1).SP_H(1).T" value="136.0" uom="degree_celsius" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="ID_FAN" model="Pressure_changer_gML" layer="Layer 1" zorder="-31" icon="-199773695">
+        <Transform ScaleX="53.0" ScaleY="53.0" ShearX="0.0" ShearY="0.0" TranslateX="1545" TranslateY="305" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="ID_FAN">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="1545" TranslateY="362.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Pressure_changer_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="1545" TranslateY="378.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet" />
+          <ConnectionPoint id="2" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="11">
+          <ConfigurationMode name="Dynamics" value="Dynamics_Off" />
+          <ConfigurationMode name="Energy balance" value="Isenthalpic" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="Phase" value="Multiphase" />
+          <ConfigurationMode name="SP.Outlet specification" value="SP.Pressure increase" />
+          <ConfigurationMode name="Mode" value="Pressure-driven (flow-driven initialisation)" />
+          <ActiveMode mode="Flow-driven OR Pressure-driven (Flow-driven initialisation)" />
+          <Value name="SP.P_ratio_spec" value="1" default="true" />
+          <Value name="SP.PI_spec" value="1.3" uom="kilopascal" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="STACK" model="Sink_material_gML" layer="Layer 1" zorder="-32" icon="-199773695">
+        <Transform ScaleX="66.0" ScaleY="40.0" ShearX="0.0" ShearY="0.0" TranslateX="1755" TranslateY="305" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="STACK">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="1755" TranslateY="349.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Sink_material_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="1755" TranslateY="365.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="10">
+          <Value name="P" value="1.013" uom="bar" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="FLYASH" model="Sink_material_gML" layer="Layer 1" zorder="-33" icon="-199773695">
+        <Transform ScaleX="66.0" ScaleY="40.0" ShearX="0.0" ShearY="0.0" TranslateX="2595" TranslateY="525" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="FLYASH">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="2595" TranslateY="569.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Sink_material_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="2595" TranslateY="585.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="10">
+          <Value name="P" value="1.0" uom="bar" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="STM_OUT" model="Sink_material_gML" layer="Layer 1" zorder="-34" icon="-199773695">
+        <Transform ScaleX="66.0" ScaleY="40.0" ShearX="0.0" ShearY="0.0" TranslateX="2805" TranslateY="305" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="STM_OUT">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="2805" TranslateY="349.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Sink_material_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="2805" TranslateY="365.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="10">
+          <Value name="P" value="99.0" uom="bar" />
+        </Specification>
+      </Unit>
+      <Connection version="3" unit_1="PA_SRC" point_1="1" unit_2="PA_FAN" point_2="1" name="">
+        <LineSegment points="141.0,105.0,213.0,105.0,213.0,111.5,285,111.5" />
+      </Connection>
+      <Connection version="3" unit_1="PA_FAN" point_1="2" unit_2="APH_PA" point_2="1" name="">
+        <LineSegment points="338.0,111.5,416.5,111.5,416.5,105.66666666666667,495,105.66666666666667" />
+      </Connection>
+      <Connection version="3" unit_1="APH_PA" point_1="3" unit_2="BED_DP" point_2="1" name="">
+        <LineSegment points="569,105.66666666666667,637.0,105.66666666666667,637.0,331.5,705,331.5" />
+      </Connection>
+      <Connection version="3" unit_1="BED_DP" point_1="2" unit_2="MIX_FUEL" point_2="3" name="">
+        <LineSegment points="758.0,331.5,836.5,331.5,836.5,342.5,915,342.5" />
+      </Connection>
+      <Connection version="3" unit_1="SA_SRC" point_1="1" unit_2="SA_FAN" point_2="1" name="">
+        <LineSegment points="141.0,325.0,213.0,325.0,213.0,331.5,285,331.5" />
+      </Connection>
+      <Connection version="3" unit_1="SA_FAN" point_1="2" unit_2="APH_SA" point_2="1" name="">
+        <LineSegment points="338.0,331.5,521.5,331.5,521.5,105.66666666666667,705,105.66666666666667" />
+      </Connection>
+      <Connection version="3" unit_1="APH_SA" point_1="3" unit_2="SA_NOZ" point_2="1" name="">
+        <LineSegment points="779,105.66666666666667,847.0,105.66666666666667,847.0,551.5,915,551.5" />
+      </Connection>
+      <Connection version="3" unit_1="SA_NOZ" point_1="2" unit_2="MIX_SA" point_2="2" name="">
+        <LineSegment points="968.0,551.5,1256.5,551.5,1256.5,118.33333333333333,1545,118.33333333333333" />
+      </Connection>
+      <Connection version="3" unit_1="COAL" point_1="1" unit_2="MIX_FUEL" point_2="1" name="">
+        <LineSegment points="141.0,545.0,528.0,545.0,528.0,317.5,915,317.5" />
+      </Connection>
+      <Connection version="3" unit_1="RCL_PC" point_1="2" unit_2="MIX_FUEL" point_2="2" name="">
+        <LineSegment points="2648.0,111.5,1781.5,111.5,1781.5,330.0,915,330.0" />
+      </Connection>
+      <Connection version="3" unit_1="CYC" point_1="3" unit_2="RCL_PC" point_2="1" name="">
+        <LineSegment points="2449,122.0,2522.0,122.0,2522.0,111.5,2595,111.5" />
+      </Connection>
+      <Connection version="3" unit_1="MIX_FUEL" point_1="4" unit_2="BED_RX" point_2="1" name="">
+        <LineSegment points="941.0,330.0,1033.0,330.0,1033.0,169.0,1125,169.0" />
+      </Connection>
+      <Connection version="3" unit_1="BED_RX" point_1="2" unit_2="BED_HX" point_2="2" name="">
+        <LineSegment points="1205.0,169.0,1270.0,169.0,1270.0,126.33333333333334,1335,126.33333333333334" />
+      </Connection>
+      <Connection version="3" unit_1="BED_HX" point_1="4" unit_2="MIX_SA" point_2="1" name="">
+        <LineSegment points="1409,126.33333333333334,1477.0,126.33333333333334,1477.0,101.66666666666666,1545,101.66666666666666" />
+      </Connection>
+      <Connection version="3" unit_1="MIX_SA" point_1="3" unit_2="DIL_RX" point_2="1" name="">
+        <LineSegment points="1571.0,110.0,1663.0,110.0,1663.0,169.0,1755,169.0" />
+      </Connection>
+      <Connection version="3" unit_1="DIL_RX" point_1="2" unit_2="FURN_DP" point_2="1" name="">
+        <LineSegment points="1835.0,169.0,1900.0,169.0,1900.0,111.5,1965,111.5" />
+      </Connection>
+      <Connection version="3" unit_1="FURN_DP" point_1="2" unit_2="SH_FURN" point_2="2" name="">
+        <LineSegment points="2018.0,111.5,2096.5,111.5,2096.5,126.33333333333334,2175,126.33333333333334" />
+      </Connection>
+      <Connection version="3" unit_1="SH_FURN" point_1="4" unit_2="CYC" point_2="1" name="">
+        <LineSegment points="2249,126.33333333333334,2317.0,126.33333333333334,2317.0,122.0,2385,122.0" />
+      </Connection>
+      <Connection version="3" unit_1="CYC" point_1="2" unit_2="SH_BACK" point_2="2" name="">
+        <LineSegment points="2449,103.5,2522.0,103.5,2522.0,346.3333333333333,2595,346.3333333333333" />
+      </Connection>
+      <Connection version="3" unit_1="CYC" point_1="4" unit_2="FLYASH" point_2="1" name="">
+        <LineSegment points="2449,140.5,2522.0,140.5,2522.0,545.0,2595,545.0" />
+      </Connection>
+      <Connection version="3" unit_1="SH_BACK" point_1="4" unit_2="SH_DP" point_2="1" name="">
+        <LineSegment points="2669,346.3333333333333,2737.0,346.3333333333333,2737.0,111.5,2805,111.5" />
+      </Connection>
+      <Connection version="3" unit_1="SH_DP" point_1="2" unit_2="ECO" point_2="2" name="">
+        <LineSegment points="2858.0,111.5,2936.5,111.5,2936.5,126.33333333333334,3015,126.33333333333334" />
+      </Connection>
+      <Connection version="3" unit_1="ECO" point_1="4" unit_2="ECO_DP" point_2="1" name="">
+        <LineSegment points="3089,126.33333333333334,3157.0,126.33333333333334,3157.0,111.5,3225,111.5" />
+      </Connection>
+      <Connection version="3" unit_1="ECO_DP" point_1="2" unit_2="APH_PA" point_2="2" name="">
+        <LineSegment points="3278.0,111.5,1886.5,111.5,1886.5,126.33333333333334,495,126.33333333333334" />
+      </Connection>
+      <Connection version="3" unit_1="APH_PA" point_1="4" unit_2="MIX_L1" point_2="1" name="">
+        <LineSegment points="569,126.33333333333334,427.0,126.33333333333334,427.0,541.6666666666666,285,541.6666666666666" />
+      </Connection>
+      <Connection version="3" unit_1="LEAK1" point_1="1" unit_2="MIX_L1" point_2="2" name="">
+        <LineSegment points="141.0,985.0,213.0,985.0,213.0,558.3333333333334,285,558.3333333333334" />
+      </Connection>
+      <Connection version="3" unit_1="MIX_L1" point_1="3" unit_2="APH_PA_DP" point_2="1" name="">
+        <LineSegment points="311.0,550.0,403.0,550.0,403.0,331.5,495,331.5" />
+      </Connection>
+      <Connection version="3" unit_1="APH_PA_DP" point_1="2" unit_2="APH_SA" point_2="2" name="">
+        <LineSegment points="548.0,331.5,626.5,331.5,626.5,126.33333333333334,705,126.33333333333334" />
+      </Connection>
+      <Connection version="3" unit_1="APH_SA" point_1="4" unit_2="MIX_L2" point_2="1" name="">
+        <LineSegment points="779,126.33333333333334,847.0,126.33333333333334,847.0,101.66666666666666,915,101.66666666666666" />
+      </Connection>
+      <Connection version="3" unit_1="LEAK2" point_1="1" unit_2="MIX_L2" point_2="2" name="">
+        <LineSegment points="141.0,1205.0,528.0,1205.0,528.0,118.33333333333333,915,118.33333333333333" />
+      </Connection>
+      <Connection version="3" unit_1="MIX_L2" point_1="3" unit_2="APH_SA_DP" point_2="1" name="">
+        <LineSegment points="941.0,110.0,1033.0,110.0,1033.0,331.5,1125,331.5" />
+      </Connection>
+      <Connection version="3" unit_1="APH_SA_DP" point_1="2" unit_2="LOW_ECO" point_2="1" name="">
+        <LineSegment points="1178.0,331.5,1256.5,331.5,1256.5,338.0,1335,338.0" />
+      </Connection>
+      <Connection version="3" unit_1="LOW_ECO" point_1="2" unit_2="ID_FAN" point_2="1" name="">
+        <LineSegment points="1401.0,338.0,1473.0,338.0,1473.0,331.5,1545,331.5" />
+      </Connection>
+      <Connection version="3" unit_1="ID_FAN" point_1="2" unit_2="STACK" point_2="1" name="">
+        <LineSegment points="1598.0,331.5,1676.5,331.5,1676.5,325.0,1755,325.0" />
+      </Connection>
+      <Connection version="3" unit_1="FW" point_1="1" unit_2="ECO" point_2="1" name="">
+        <LineSegment points="141.0,765.0,1578.0,765.0,1578.0,105.66666666666667,3015,105.66666666666667" />
+      </Connection>
+      <Connection version="3" unit_1="ECO" point_1="3" unit_2="BED_HX" point_2="1" name="">
+        <LineSegment points="3089,105.66666666666667,2212.0,105.66666666666667,2212.0,105.66666666666667,1335,105.66666666666667" />
+      </Connection>
+      <Connection version="3" unit_1="BED_HX" point_1="3" unit_2="SH_FURN" point_2="1" name="">
+        <LineSegment points="1409,105.66666666666667,1792.0,105.66666666666667,1792.0,105.66666666666667,2175,105.66666666666667" />
+      </Connection>
+      <Connection version="3" unit_1="SH_FURN" point_1="3" unit_2="SH_BACK" point_2="1" name="">
+        <LineSegment points="2249,105.66666666666667,2422.0,105.66666666666667,2422.0,325.6666666666667,2595,325.6666666666667" />
+      </Connection>
+      <Connection version="3" unit_1="SH_BACK" point_1="3" unit_2="STM_OUT" point_2="1" name="">
+        <LineSegment points="2669,325.6666666666667,2737.0,325.6666666666667,2737.0,325.0,2805,325.0" />
+      </Connection>
+      <UMS />
+      <Body>UNIT
+    PA_SRC AS Source_material_gML
+    PA_FAN AS Pressure_changer_gML
+    SA_SRC AS Source_material_gML
+    SA_FAN AS Pressure_changer_gML
+    COAL AS Source_material_gML
+    FW AS Source_material_gML
+    LEAK1 AS Source_material_gML
+    LEAK2 AS Source_material_gML
+    MIX_L1 AS Mixer_gML
+    MIX_L2 AS Mixer_gML
+    APH_PA AS Heat_exchanger_gML
+    APH_SA AS Heat_exchanger_gML
+    BED_DP AS Pressure_changer_gML
+    MIX_FUEL AS Mixer_gML
+    BED_RX AS Reactor_conversion_gML
+    BED_HX AS Heat_exchanger_gML
+    MIX_SA AS Mixer_gML
+    SA_NOZ AS Pressure_changer_gML
+    DIL_RX AS Reactor_conversion_gML
+    FURN_DP AS Pressure_changer_gML
+    SH_FURN AS Heat_exchanger_gML
+    CYC AS Component_splitter_gML
+    RCL_PC AS Pressure_changer_gML
+    SH_BACK AS Heat_exchanger_gML
+    SH_DP AS Pressure_changer_gML
+    ECO AS Heat_exchanger_gML
+    ECO_DP AS Pressure_changer_gML
+    APH_PA_DP AS Pressure_changer_gML
+    APH_SA_DP AS Pressure_changer_gML
+    LOW_ECO AS Cooler_gML
+    ID_FAN AS Pressure_changer_gML
+    STACK AS Sink_material_gML
+    FLYASH AS Sink_material_gML
+    STM_OUT AS Sink_material_gML
+
+SET
+
+TOPOLOGY
+    PA_SRC.outlet = PA_FAN.inlet;
+    PA_FAN.outlet = APH_PA.inlet_cold;
+    APH_PA.outlet_cold = BED_DP.inlet;
+    BED_DP.outlet = MIX_FUEL.inlet(3);
+    SA_SRC.outlet = SA_FAN.inlet;
+    SA_FAN.outlet = APH_SA.inlet_cold;
+    APH_SA.outlet_cold = SA_NOZ.inlet;
+    SA_NOZ.outlet = MIX_SA.inlet(2);
+    COAL.outlet = MIX_FUEL.inlet(1);
+    RCL_PC.outlet = MIX_FUEL.inlet(2);
+    CYC.outlet(2) = RCL_PC.inlet;
+    MIX_FUEL.outlet = BED_RX.Inlet;
+    BED_RX.Outlet = BED_HX.inlet_hot;
+    BED_HX.outlet_hot = MIX_SA.inlet(1);
+    MIX_SA.outlet = DIL_RX.Inlet;
+    DIL_RX.Outlet = FURN_DP.inlet;
+    FURN_DP.outlet = SH_FURN.inlet_hot;
+    SH_FURN.outlet_hot = CYC.inlet;
+    CYC.outlet(1) = SH_BACK.inlet_hot;
+    CYC.outlet(3) = FLYASH.inlet;
+    SH_BACK.outlet_hot = SH_DP.inlet;
+    SH_DP.outlet = ECO.inlet_hot;
+    ECO.outlet_hot = ECO_DP.inlet;
+    ECO_DP.outlet = APH_PA.inlet_hot;
+    APH_PA.outlet_hot = MIX_L1.inlet(1);
+    LEAK1.outlet = MIX_L1.inlet(2);
+    MIX_L1.outlet = APH_PA_DP.inlet;
+    APH_PA_DP.outlet = APH_SA.inlet_hot;
+    APH_SA.outlet_hot = MIX_L2.inlet(1);
+    LEAK2.outlet = MIX_L2.inlet(2);
+    MIX_L2.outlet = APH_SA_DP.inlet;
+    APH_SA_DP.outlet = LOW_ECO.inlet;
+    LOW_ECO.outlet = ID_FAN.inlet;
+    ID_FAN.outlet = STACK.inlet;
+    FW.outlet = ECO.inlet_cold;
+    ECO.outlet_cold = BED_HX.inlet_cold;
+    BED_HX.outlet_cold = SH_FURN.inlet_cold;
+    SH_FURN.outlet_cold = SH_BACK.inlet_cold;
+    SH_BACK.outlet_cold = STM_OUT.inlet;
+</Body>
+    </ModelEntity>
+  </Group>
+  <Group name="Processes">
+    <ProcessEntity name="Design" version="1">
+      <Properties>
+        <BooleanProperty name="IncludeUnitSpecifications">true</BooleanProperty>
+        <BooleanProperty name="IncludeInitialisationProcedure">true</BooleanProperty>
+      </Properties>
+      <Body>UNIT
+    Plant AS CFB110
+
+SOLUTIONPARAMETERS
+    SequentialInitialisationProcedure := ON
+    IgnoreDAEIndexAnalysis := ON
+    REPORTINGINTERVAL := 1
+
+SCHEDULE
+    CONTINUE FOR 0
+</Body>
+    </ProcessEntity>
+  </Group>
+  <Group name="Foreign Objects">
+    <PfoEntity name="CFB_Package" version="1">
+      <Body>{
+  "version": 1,
+  "foClassName": "gProperties",
+  "foInstanceName": "${pfoDir}/CFB_Package.gproperties -mass",
+  "fields": [
+    {
+      "type": "file",
+      "id": "materialFile",
+      "value": "CFB_Package.gproperties",
+      "enabled": true
+    },
+    {
+      "type": "boolean",
+      "id": "mass",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "type": "boolean",
+      "id": "noderiv",
+      "value": "",
+      "enabled": false
+    },
+    {
+      "type": "boolean",
+      "id": "exptransform",
+      "value": "",
+      "enabled": false
+    }
+  ]
+}</Body>
+      <MiscFileEntity name="CFB_Package.gproperties" version="2">
+        <Body>&lt;material&gt;
+  &lt;arguments&gt;
+    &lt;datum&gt;element&lt;/datum&gt;
+  &lt;/arguments&gt;
+  &lt;masterDatabank&gt;
+    &lt;compound&gt;
+      &lt;name&gt;COAL&lt;/name&gt;
+      &lt;formula&gt;C1H0.886O0.0894N0.0182S0.008&lt;/formula&gt;
+      &lt;atomicComposition&gt;
+        &lt;atom&gt;
+          &lt;name&gt;C&lt;/name&gt;
+          &lt;composition&gt;1&lt;/composition&gt;
+        &lt;/atom&gt;
+        &lt;atom&gt;
+          &lt;name&gt;H&lt;/name&gt;
+          &lt;composition&gt;0.886&lt;/composition&gt;
+        &lt;/atom&gt;
+        &lt;atom&gt;
+          &lt;name&gt;O&lt;/name&gt;
+          &lt;composition&gt;0.0894&lt;/composition&gt;
+        &lt;/atom&gt;
+        &lt;atom&gt;
+          &lt;name&gt;N&lt;/name&gt;
+          &lt;composition&gt;0.0182&lt;/composition&gt;
+        &lt;/atom&gt;
+        &lt;atom&gt;
+          &lt;name&gt;S&lt;/name&gt;
+          &lt;composition&gt;0.008&lt;/composition&gt;
+        &lt;/atom&gt;
+      &lt;/atomicComposition&gt;
+      &lt;idealGasHeatCapacity&gt;
+        &lt;dippr107&gt;
+          &lt;a&gt;22.2&lt;/a&gt;
+          &lt;b&gt;0&lt;/b&gt;
+          &lt;c&gt;1&lt;/c&gt;
+          &lt;d&gt;0&lt;/d&gt;
+          &lt;e&gt;1&lt;/e&gt;
+        &lt;/dippr107&gt;
+      &lt;/idealGasHeatCapacity&gt;
+      &lt;enthalpyOfFormation&gt;
+        &lt;idealGas&gt;-21711&lt;/idealGas&gt;
+      &lt;/enthalpyOfFormation&gt;
+      &lt;entropyOfFormation&gt;
+        &lt;idealGas&gt;200.0&lt;/idealGas&gt;
+      &lt;/entropyOfFormation&gt;
+      &lt;criticalPoint&gt;
+        &lt;temperature&gt;150&lt;/temperature&gt;
+        &lt;pressure&gt;5e+06&lt;/pressure&gt;
+        &lt;molarVolume&gt;1e-04&lt;/molarVolume&gt;
+      &lt;/criticalPoint&gt;
+      &lt;acentricFactor&gt;0.9&lt;/acentricFactor&gt;
+      &lt;saturationPressure&gt;
+        &lt;dippr101&gt;
+          &lt;a&gt;-20&lt;/a&gt;
+          &lt;b&gt;0&lt;/b&gt;
+          &lt;c&gt;0&lt;/c&gt;
+          &lt;d&gt;0&lt;/d&gt;
+          &lt;e&gt;1&lt;/e&gt;
+        &lt;/dippr101&gt;
+      &lt;/saturationPressure&gt;
+      &lt;parachor&gt;10.0&lt;/parachor&gt;
+      &lt;normalBoilingTemperature&gt;110&lt;/normalBoilingTemperature&gt;
+    &lt;/compound&gt;
+    &lt;compound&gt;
+      &lt;name&gt;ASH&lt;/name&gt;
+      &lt;formula&gt;Si1O2&lt;/formula&gt;
+      &lt;atomicComposition&gt;
+        &lt;atom&gt;
+          &lt;name&gt;Si&lt;/name&gt;
+          &lt;composition&gt;1&lt;/composition&gt;
+        &lt;/atom&gt;
+        &lt;atom&gt;
+          &lt;name&gt;O&lt;/name&gt;
+          &lt;composition&gt;2&lt;/composition&gt;
+        &lt;/atom&gt;
+      &lt;/atomicComposition&gt;
+      &lt;idealGasHeatCapacity&gt;
+        &lt;dippr107&gt;
+          &lt;a&gt;60&lt;/a&gt;
+          &lt;b&gt;0&lt;/b&gt;
+          &lt;c&gt;1&lt;/c&gt;
+          &lt;d&gt;0&lt;/d&gt;
+          &lt;e&gt;1&lt;/e&gt;
+        &lt;/dippr107&gt;
+      &lt;/idealGasHeatCapacity&gt;
+      &lt;enthalpyOfFormation&gt;
+        &lt;idealGas&gt;-910900&lt;/idealGas&gt;
+      &lt;/enthalpyOfFormation&gt;
+      &lt;entropyOfFormation&gt;
+        &lt;idealGas&gt;200.0&lt;/idealGas&gt;
+      &lt;/entropyOfFormation&gt;
+      &lt;criticalPoint&gt;
+        &lt;temperature&gt;120&lt;/temperature&gt;
+        &lt;pressure&gt;5e+06&lt;/pressure&gt;
+        &lt;molarVolume&gt;1e-04&lt;/molarVolume&gt;
+      &lt;/criticalPoint&gt;
+      &lt;acentricFactor&gt;0.9&lt;/acentricFactor&gt;
+      &lt;saturationPressure&gt;
+        &lt;dippr101&gt;
+          &lt;a&gt;-20&lt;/a&gt;
+          &lt;b&gt;0&lt;/b&gt;
+          &lt;c&gt;0&lt;/c&gt;
+          &lt;d&gt;0&lt;/d&gt;
+          &lt;e&gt;1&lt;/e&gt;
+        &lt;/dippr101&gt;
+      &lt;/saturationPressure&gt;
+      &lt;parachor&gt;10.0&lt;/parachor&gt;
+      &lt;normalBoilingTemperature&gt;80&lt;/normalBoilingTemperature&gt;
+    &lt;/compound&gt;
+  &lt;/masterDatabank&gt;
+  &lt;masterDatabank id="dippr2021" /&gt;
+  &lt;compound&gt;
+    &lt;name&gt;water&lt;/name&gt;
+  &lt;/compound&gt;
+  &lt;compound&gt;
+    &lt;name&gt;nitrogen&lt;/name&gt;
+  &lt;/compound&gt;
+  &lt;compound&gt;
+    &lt;name&gt;oxygen&lt;/name&gt;
+  &lt;/compound&gt;
+  &lt;compound&gt;
+    &lt;name&gt;carbon dioxide&lt;/name&gt;
+  &lt;/compound&gt;
+  &lt;compound&gt;
+    &lt;name&gt;sulfur dioxide&lt;/name&gt;
+  &lt;/compound&gt;
+  &lt;compound&gt;
+    &lt;name&gt;COAL&lt;/name&gt;
+  &lt;/compound&gt;
+  &lt;compound&gt;
+    &lt;name&gt;ASH&lt;/name&gt;
+  &lt;/compound&gt;
+  &lt;phaseDefinition&gt;
+    &lt;name&gt;Gas&lt;/name&gt;
+    &lt;phaseType&gt;gas&lt;/phaseType&gt;
+  &lt;/phaseDefinition&gt;
+  &lt;phaseDefinition&gt;
+    &lt;name&gt;Liquid&lt;/name&gt;
+    &lt;phaseType&gt;liquid&lt;/phaseType&gt;
+  &lt;/phaseDefinition&gt;
+  &lt;thermoModel&gt;
+    &lt;name&gt;Peng-Robinson&lt;/name&gt;
+    &lt;ppe&gt;
+      &lt;name&gt;pr-cubic&lt;/name&gt;
+      &lt;databank /&gt;
+    &lt;/ppe&gt;
+  &lt;/thermoModel&gt;
+  &lt;phase ref="Gas"&gt;
+    &lt;thermoModels default="Peng-Robinson" /&gt;
+  &lt;/phase&gt;
+  &lt;phase ref="Liquid"&gt;
+    &lt;thermoModels default="Peng-Robinson" /&gt;
+  &lt;/phase&gt;
+&lt;/material&gt;</Body>
+      </MiscFileEntity>
+    </PfoEntity>
+  </Group>
+  <Group name="Foreign Objects">
+    <PfoEntity name="WATER_Package" version="1">
+      <Body>{
+  "version": 1,
+  "foClassName": "gProperties",
+  "foInstanceName": "${pfoDir}/WATER_Package.gproperties -mass",
+  "fields": [
+    {
+      "type": "file",
+      "id": "materialFile",
+      "value": "WATER_Package.gproperties",
+      "enabled": true
+    },
+    {
+      "type": "boolean",
+      "id": "mass",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "type": "boolean",
+      "id": "noderiv",
+      "value": "",
+      "enabled": false
+    },
+    {
+      "type": "boolean",
+      "id": "exptransform",
+      "value": "",
+      "enabled": false
+    }
+  ]
+}</Body>
+      <MiscFileEntity name="WATER_Package.gproperties" version="2">
+        <Body>&lt;material&gt;
+  &lt;arguments&gt;
+    &lt;datum&gt;element&lt;/datum&gt;
+  &lt;/arguments&gt;
+  &lt;masterDatabank /&gt;
+  &lt;compound&gt;
+    &lt;name&gt;water&lt;/name&gt;
+  &lt;/compound&gt;
+  &lt;phaseDefinition&gt;
+    &lt;name&gt;Gas&lt;/name&gt;
+    &lt;phaseType&gt;gas&lt;/phaseType&gt;
+    &lt;compound&gt;
+      &lt;name&gt;water&lt;/name&gt;
+    &lt;/compound&gt;
+  &lt;/phaseDefinition&gt;
+  &lt;phaseDefinition&gt;
+    &lt;name&gt;Liquid&lt;/name&gt;
+    &lt;phaseType&gt;liquid&lt;/phaseType&gt;
+    &lt;compound&gt;
+      &lt;name&gt;water&lt;/name&gt;
+    &lt;/compound&gt;
+  &lt;/phaseDefinition&gt;
+  &lt;thermoModel&gt;
+    &lt;name&gt;IAPWS-95&lt;/name&gt;
+    &lt;ppe&gt;
+      &lt;name&gt;iapws95&lt;/name&gt;
+      &lt;databank /&gt;
+    &lt;/ppe&gt;
+  &lt;/thermoModel&gt;
+  &lt;phase ref="Liquid"&gt;
+    &lt;thermoModels default="IAPWS-95" /&gt;
+  &lt;/phase&gt;
+  &lt;phase ref="Gas"&gt;
+    &lt;thermoModels default="IAPWS-95" /&gt;
+  &lt;/phase&gt;
+&lt;/material&gt;</Body>
+      </MiscFileEntity>
+    </PfoEntity>
+  </Group>
+<SearchableProject name="gML Control" /><SearchableProject name="gML Signal" /></gMB:GpromsProject>

@@ -1,0 +1,500 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<gMB:GpromsProject xmlns:gMB="http://www.psenterprise.com/gMB" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.psenterprise.com/gMB http://www.psenterprise.com/gMB.xsd" version="15" gMB_Version="2021.2.2" Product_Version="2022.1.0" Product_Name="gPROMS Process (Academic Teaching)" gMB_Build="55249">
+  <Properties>
+    <BooleanProperty name="LibraryProject">false</BooleanProperty>
+  </Properties>
+  <SearchableProject name="gML Basics" />
+  <SearchableProject name="gML Heat Exchange" />
+  <ImageCache>
+    <Image res="defaultModelIcon" />
+  </ImageCache>
+  <ModelReferenceCache />
+  <Group name="Models">
+    <ModelEntity name="Dual_HX" version="8" UnitNameShown="true" UnitModelShown="false" AutoRouteConnections="true">
+      <Properties>
+        <StringProperty name="DefaultTab">topology</StringProperty>
+        <BooleanProperty name="IncludeInitialisationProcedure">true</BooleanProperty>
+      </Properties>
+      <Icon>-199773695</Icon>
+      <FlowsheetLayers DefaultLayer="Layer 1">
+        <Layer name="Layer 1" visible="true" printed="true" />
+      </FlowsheetLayers>
+      <Unit version="5" name="GAS" model="Source_material_gML" layer="Layer 1" zorder="-1" icon="-199773695">
+        <Transform ScaleX="66.0" ScaleY="40.0" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="85" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="GAS">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="129.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Source_material_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="145.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="10">
+          <ConfigurationMode name="Mass accumulation" value="Mass_accumulation_Off" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="Phase" value="Multiphase" />
+          <ConfigurationMode name="SP_F_w.Component specification" value="SP_F_w.Component fractions and overall flowrate" />
+          <ConfigurationMode name="SP_F_w.Composition specification" value="SP_F_w.Molar_basis" />
+          <ConfigurationMode name="SP_F_w.Flowrate specification" value="SP_F_w.Molar" />
+          <ConfigurationMode name="SP_F_w.Specifications" value="SP_F_w.spec_material_on" />
+          <ConfigurationMode name="SP_H.Specifications" value="SP_H.Specifications_On" />
+          <ConfigurationMode name="SP_H.Thermal specification" value="SP_H.Temperature" />
+          <ActiveMode mode="Flowrate specification enabled main" />
+          <ActiveMode mode="Phase ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Component specification ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Composition specification ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Flow specified main" />
+          <ActiveMode mode="SP_F_w.Flowrate specification enabled" />
+          <ActiveMode mode="SP_H.Themal specification ModeSet enabled" />
+          <Value name="SP.flow_scale" value="60.0" uom="kilogram_per_second" />
+          <Value name="phys_prop" value="CFB_Package.pfo" />
+          <DistributedValue name="SP_F_w.molar_fraction" dimensions="7" possiblyTruncated="false" uom="mole_per_mole">
+            <Datum indices="0" value="0.1" />
+            <Datum indices="1" value="0.75" />
+            <Datum indices="2" value="0.03" />
+            <Datum indices="3" value="0.12" />
+            <Datum indices="4" value="0.0" />
+            <Datum indices="5" value="0.0" />
+            <Datum indices="6" value="0.0" />
+          </DistributedValue>
+          <Value name="pressure" value="1.008" uom="bar" />
+          <Value name="SP_H.T" value="1173.15" uom="kelvin" />
+          <Value name="SP_F_w.molar_flowrate" value="6840.0" uom="kilomole_per_hour" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="STM_SRC" model="Source_material_gML" layer="Layer 1" zorder="-2" icon="-199773695">
+        <Transform ScaleX="66.0" ScaleY="40.0" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="305" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="STM_SRC">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="349.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Source_material_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="75" TranslateY="365.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="outlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="10">
+          <ConfigurationMode name="Mass accumulation" value="Mass_accumulation_Off" />
+          <ConfigurationMode name="Mode" value="Flow-driven" />
+          <ConfigurationMode name="Phase" value="Multiphase" />
+          <ConfigurationMode name="SP_F_w.Component specification" value="SP_F_w.Component fractions and overall flowrate" />
+          <ConfigurationMode name="SP_F_w.Composition specification" value="SP_F_w.Molar_basis" />
+          <ConfigurationMode name="SP_F_w.Flowrate specification" value="SP_F_w.Molar" />
+          <ConfigurationMode name="SP_F_w.Specifications" value="SP_F_w.spec_material_on" />
+          <ConfigurationMode name="SP_H.Specifications" value="SP_H.Specifications_On" />
+          <ConfigurationMode name="SP_H.Thermal specification" value="SP_H.Temperature" />
+          <ActiveMode mode="Flowrate specification enabled main" />
+          <ActiveMode mode="Phase ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Component specification ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Composition specification ModeSet enabled" />
+          <ActiveMode mode="SP_F_w.Flow specified main" />
+          <ActiveMode mode="SP_F_w.Flowrate specification enabled" />
+          <ActiveMode mode="SP_H.Themal specification ModeSet enabled" />
+          <Value name="SP.flow_scale" value="40.0" uom="kilogram_per_second" />
+          <Value name="phys_prop" value="WATER_Package.pfo" />
+          <Value name="pressure" value="110.0" uom="bar" />
+          <Value name="SP_H.T" value="593.15" uom="kelvin" />
+          <Value name="SP_F_w.molar_flowrate" value="7920.000000000001" uom="kilomole_per_hour" />
+        <DistributedValue name="SP_F_w.molar_fraction" dimensions="1" possiblyTruncated="false" uom="mole_per_mole"><Datum indices="0" value="1" /></DistributedValue></Specification>
+      </Unit>
+      <Unit version="5" name="HX" model="Heat_exchanger_gML" layer="Layer 1" zorder="-3" icon="-199773695">
+        <Transform ScaleX="74" ScaleY="62" ShearX="0.0" ShearY="0.0" TranslateX="285" TranslateY="85" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="HX">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="285" TranslateY="151" />
+          </Label>
+          <Label LabelClass="type" Identifier="Heat_exchanger_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="285" TranslateY="167" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet_cold" />
+          <ConnectionPoint id="2" port="inlet_hot" />
+          <ConnectionPoint id="3" port="outlet_cold" />
+          <ConnectionPoint id="4" port="outlet_hot" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="11">
+          <ConfigurationMode name="Calculation mode" value="Mass_and_energy_balances_only" />
+          <ConfigurationMode name="HX.Cold stream thermal specification" value="HX.SP_H_c.Temperature" />
+          <ConfigurationMode name="HX.Flow configuration" value="HX.Counter-current" />
+          <ConfigurationMode name="HX.Pressure drop cold" value="HX.Pressure drop off cold" />
+          <ConfigurationMode name="HX.Pressure drop hot" value="HX.Pressure drop off hot" />
+          <ConfigurationMode name="HX.SP_H_c.Phase" value="HX.SP_H_c.Multiphase" />
+          <ConfigurationMode name="HX.SP_H_h.Phase" value="HX.SP_H_h.Multiphase" />
+          <ConfigurationMode name="HX.Specifications" value="HX.Heat_exchanger_component_On" />
+          <ConfigurationMode name="HX.Thermal specification" value="HX.Cold stream specification" />
+          <ConfigurationMode name="Initialisation procedure" value="IP_On" />
+          <ConfigurationMode name="Initialisation procedure type" value="IP_Automatic_Fast" />
+          <ConfigurationMode name="Cost calculations" value="Cost_Off" active="false" />
+          <ConfigurationMode name="HX.Design options" value="HX.Specify U and extra outlet specification" active="false" />
+          <ConfigurationMode name="HX.Discretisation intervals" value="HX.Equal area" active="false" />
+          <ConfigurationMode name="HX.Flow configuration multipass" value="HX.1-2" active="false" />
+          <ConfigurationMode name="HX.Heat exchanger type" value="HX.Single pass" active="false" />
+          <ConfigurationMode name="HX.Hot stream thermal specification" value="HX.SP_H_h.Temperature" active="false" />
+          <ConfigurationMode name="HX.Thermal method" value="HX.Design LMTD" active="false" />
+          <ActiveMode mode="HX.Design OR Mass_and_energy_balances_only" />
+          <ActiveMode mode="HX.Flow configuration basic" />
+          <ActiveMode mode="HX.IP_On" />
+          <ActiveMode mode="HX.Mass_and_energy_balances_only" />
+          <ActiveMode mode="HX.Mass_and_energy_balances_only OR Performance" />
+          <ActiveMode mode="HX.Thermal specification active" />
+          <Value name="HX.flow_scale" value="10.0" default="true" uom="kilogram_per_second" />
+          <Value name="HX.SIZE(1).Ni" value="1" default="true" />
+          <Value name="HX.SP_H_c.T" value="540.0" uom="degree_celsius" />
+          <Value name="HX.U_spec" value="750" uom="watt_per_square_metre_kelvin" />
+          <Value name="HX.WARN.eps_DT" value="5" default="true" uom="kelvin" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="GAS_OUT" model="Sink_material_gML" layer="Layer 1" zorder="-4" icon="-199773695">
+        <Transform ScaleX="66.0" ScaleY="40.0" ShearX="0.0" ShearY="0.0" TranslateX="495" TranslateY="85" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="GAS_OUT">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="495" TranslateY="129.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Sink_material_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="495" TranslateY="145.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="10">
+          <Value name="P" value="1.0" uom="bar" />
+        </Specification>
+      </Unit>
+      <Unit version="5" name="STM_OUT" model="Sink_material_gML" layer="Layer 1" zorder="-5" icon="-199773695">
+        <Transform ScaleX="66.0" ScaleY="40.0" ShearX="0.0" ShearY="0.0" TranslateX="495" TranslateY="305" />
+        <Labels version="1">
+          <Label LabelClass="name" Identifier="STM_OUT">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="495" TranslateY="349.0" />
+          </Label>
+          <Label LabelClass="type" Identifier="Sink_material_gML">
+            <Transform ScaleX="1" ScaleY="1" ShearX="0.0" ShearY="0.0" TranslateX="495" TranslateY="365.0" />
+          </Label>
+        </Labels>
+        <ConnectionPoints section="External">
+          <ConnectionPoint id="1" port="inlet" />
+        </ConnectionPoints>
+        <Specification version="7" umsVersion="10">
+          <Value name="P" value="99.0" uom="bar" />
+        </Specification>
+      </Unit>
+      <Connection version="3" unit_1="GAS" point_1="1" unit_2="HX" point_2="2" name="">
+        <LineSegment points="141.0,105.0,213.0,105.0,213.0,126.33333333333334,285,126.33333333333334" />
+      </Connection>
+      <Connection version="3" unit_1="STM_SRC" point_1="1" unit_2="HX" point_2="1" name="">
+        <LineSegment points="141.0,325.0,213.0,325.0,213.0,105.66666666666667,285,105.66666666666667" />
+      </Connection>
+      <Connection version="3" unit_1="HX" point_1="4" unit_2="GAS_OUT" point_2="1" name="">
+        <LineSegment points="359,126.33333333333334,427.0,126.33333333333334,427.0,105.0,495,105.0" />
+      </Connection>
+      <Connection version="3" unit_1="HX" point_1="3" unit_2="STM_OUT" point_2="1" name="">
+        <LineSegment points="359,105.66666666666667,427.0,105.66666666666667,427.0,325.0,495,325.0" />
+      </Connection>
+      <UMS />
+      <Body>UNIT
+    GAS AS Source_material_gML
+    STM_SRC AS Source_material_gML
+    HX AS Heat_exchanger_gML
+    GAS_OUT AS Sink_material_gML
+    STM_OUT AS Sink_material_gML
+
+SET
+
+TOPOLOGY
+    GAS.outlet = HX.inlet_hot;
+    STM_SRC.outlet = HX.inlet_cold;
+    HX.outlet_hot = GAS_OUT.inlet;
+    HX.outlet_cold = STM_OUT.inlet;
+</Body>
+    </ModelEntity>
+  </Group>
+  <Group name="Processes">
+    <ProcessEntity name="Design" version="1">
+      <Properties>
+        <BooleanProperty name="IncludeUnitSpecifications">true</BooleanProperty>
+        <BooleanProperty name="IncludeInitialisationProcedure">true</BooleanProperty>
+      </Properties>
+      <Body>UNIT
+    Plant AS Dual_HX
+
+SOLUTIONPARAMETERS
+    SequentialInitialisationProcedure := ON
+    IgnoreDAEIndexAnalysis := ON
+    REPORTINGINTERVAL := 1
+
+SCHEDULE
+    CONTINUE FOR 0
+</Body>
+    </ProcessEntity>
+  </Group>
+  <Group name="Foreign Objects">
+    <PfoEntity name="CFB_Package" version="1">
+      <Body>{
+  "version": 1,
+  "foClassName": "gProperties",
+  "foInstanceName": "${pfoDir}/CFB_Package.gproperties -mass",
+  "fields": [
+    {
+      "type": "file",
+      "id": "materialFile",
+      "value": "CFB_Package.gproperties",
+      "enabled": true
+    },
+    {
+      "type": "boolean",
+      "id": "mass",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "type": "boolean",
+      "id": "noderiv",
+      "value": "",
+      "enabled": false
+    },
+    {
+      "type": "boolean",
+      "id": "exptransform",
+      "value": "",
+      "enabled": false
+    }
+  ]
+}</Body>
+      <MiscFileEntity name="CFB_Package.gproperties" version="2">
+        <Body>&lt;material&gt;
+  &lt;arguments&gt;
+    &lt;datum&gt;element&lt;/datum&gt;
+  &lt;/arguments&gt;
+  &lt;masterDatabank&gt;
+    &lt;compound&gt;
+      &lt;name&gt;COAL&lt;/name&gt;
+      &lt;formula&gt;C1H0.886O0.0894N0.0182S0.008&lt;/formula&gt;
+      &lt;atomicComposition&gt;
+        &lt;atom&gt;
+          &lt;name&gt;C&lt;/name&gt;
+          &lt;composition&gt;1&lt;/composition&gt;
+        &lt;/atom&gt;
+        &lt;atom&gt;
+          &lt;name&gt;H&lt;/name&gt;
+          &lt;composition&gt;0.886&lt;/composition&gt;
+        &lt;/atom&gt;
+        &lt;atom&gt;
+          &lt;name&gt;O&lt;/name&gt;
+          &lt;composition&gt;0.0894&lt;/composition&gt;
+        &lt;/atom&gt;
+        &lt;atom&gt;
+          &lt;name&gt;N&lt;/name&gt;
+          &lt;composition&gt;0.0182&lt;/composition&gt;
+        &lt;/atom&gt;
+        &lt;atom&gt;
+          &lt;name&gt;S&lt;/name&gt;
+          &lt;composition&gt;0.008&lt;/composition&gt;
+        &lt;/atom&gt;
+      &lt;/atomicComposition&gt;
+      &lt;idealGasHeatCapacity&gt;
+        &lt;dippr107&gt;
+          &lt;a&gt;22.2&lt;/a&gt;
+          &lt;b&gt;0&lt;/b&gt;
+          &lt;c&gt;1&lt;/c&gt;
+          &lt;d&gt;0&lt;/d&gt;
+          &lt;e&gt;1&lt;/e&gt;
+        &lt;/dippr107&gt;
+      &lt;/idealGasHeatCapacity&gt;
+      &lt;enthalpyOfFormation&gt;
+        &lt;idealGas&gt;-21711&lt;/idealGas&gt;
+      &lt;/enthalpyOfFormation&gt;
+      &lt;entropyOfFormation&gt;
+        &lt;idealGas&gt;200.0&lt;/idealGas&gt;
+      &lt;/entropyOfFormation&gt;
+      &lt;criticalPoint&gt;
+        &lt;temperature&gt;150&lt;/temperature&gt;
+        &lt;pressure&gt;5e+06&lt;/pressure&gt;
+        &lt;molarVolume&gt;1e-04&lt;/molarVolume&gt;
+      &lt;/criticalPoint&gt;
+      &lt;acentricFactor&gt;0.9&lt;/acentricFactor&gt;
+      &lt;saturationPressure&gt;
+        &lt;dippr101&gt;
+          &lt;a&gt;-20&lt;/a&gt;
+          &lt;b&gt;0&lt;/b&gt;
+          &lt;c&gt;0&lt;/c&gt;
+          &lt;d&gt;0&lt;/d&gt;
+          &lt;e&gt;1&lt;/e&gt;
+        &lt;/dippr101&gt;
+      &lt;/saturationPressure&gt;
+      &lt;parachor&gt;10.0&lt;/parachor&gt;
+      &lt;normalBoilingTemperature&gt;110&lt;/normalBoilingTemperature&gt;
+    &lt;/compound&gt;
+    &lt;compound&gt;
+      &lt;name&gt;ASH&lt;/name&gt;
+      &lt;formula&gt;Si1O2&lt;/formula&gt;
+      &lt;atomicComposition&gt;
+        &lt;atom&gt;
+          &lt;name&gt;Si&lt;/name&gt;
+          &lt;composition&gt;1&lt;/composition&gt;
+        &lt;/atom&gt;
+        &lt;atom&gt;
+          &lt;name&gt;O&lt;/name&gt;
+          &lt;composition&gt;2&lt;/composition&gt;
+        &lt;/atom&gt;
+      &lt;/atomicComposition&gt;
+      &lt;idealGasHeatCapacity&gt;
+        &lt;dippr107&gt;
+          &lt;a&gt;60&lt;/a&gt;
+          &lt;b&gt;0&lt;/b&gt;
+          &lt;c&gt;1&lt;/c&gt;
+          &lt;d&gt;0&lt;/d&gt;
+          &lt;e&gt;1&lt;/e&gt;
+        &lt;/dippr107&gt;
+      &lt;/idealGasHeatCapacity&gt;
+      &lt;enthalpyOfFormation&gt;
+        &lt;idealGas&gt;-910900&lt;/idealGas&gt;
+      &lt;/enthalpyOfFormation&gt;
+      &lt;entropyOfFormation&gt;
+        &lt;idealGas&gt;200.0&lt;/idealGas&gt;
+      &lt;/entropyOfFormation&gt;
+      &lt;criticalPoint&gt;
+        &lt;temperature&gt;120&lt;/temperature&gt;
+        &lt;pressure&gt;5e+06&lt;/pressure&gt;
+        &lt;molarVolume&gt;1e-04&lt;/molarVolume&gt;
+      &lt;/criticalPoint&gt;
+      &lt;acentricFactor&gt;0.9&lt;/acentricFactor&gt;
+      &lt;saturationPressure&gt;
+        &lt;dippr101&gt;
+          &lt;a&gt;-20&lt;/a&gt;
+          &lt;b&gt;0&lt;/b&gt;
+          &lt;c&gt;0&lt;/c&gt;
+          &lt;d&gt;0&lt;/d&gt;
+          &lt;e&gt;1&lt;/e&gt;
+        &lt;/dippr101&gt;
+      &lt;/saturationPressure&gt;
+      &lt;parachor&gt;10.0&lt;/parachor&gt;
+      &lt;normalBoilingTemperature&gt;80&lt;/normalBoilingTemperature&gt;
+    &lt;/compound&gt;
+  &lt;/masterDatabank&gt;
+  &lt;masterDatabank id="dippr2021" /&gt;
+  &lt;compound&gt;
+    &lt;name&gt;water&lt;/name&gt;
+  &lt;/compound&gt;
+  &lt;compound&gt;
+    &lt;name&gt;nitrogen&lt;/name&gt;
+  &lt;/compound&gt;
+  &lt;compound&gt;
+    &lt;name&gt;oxygen&lt;/name&gt;
+  &lt;/compound&gt;
+  &lt;compound&gt;
+    &lt;name&gt;carbon dioxide&lt;/name&gt;
+  &lt;/compound&gt;
+  &lt;compound&gt;
+    &lt;name&gt;sulfur dioxide&lt;/name&gt;
+  &lt;/compound&gt;
+  &lt;compound&gt;
+    &lt;name&gt;COAL&lt;/name&gt;
+  &lt;/compound&gt;
+  &lt;compound&gt;
+    &lt;name&gt;ASH&lt;/name&gt;
+  &lt;/compound&gt;
+  &lt;phaseDefinition&gt;
+    &lt;name&gt;Gas&lt;/name&gt;
+    &lt;phaseType&gt;gas&lt;/phaseType&gt;
+  &lt;/phaseDefinition&gt;
+  &lt;phaseDefinition&gt;
+    &lt;name&gt;Liquid&lt;/name&gt;
+    &lt;phaseType&gt;liquid&lt;/phaseType&gt;
+  &lt;/phaseDefinition&gt;
+  &lt;thermoModel&gt;
+    &lt;name&gt;Peng-Robinson&lt;/name&gt;
+    &lt;ppe&gt;
+      &lt;name&gt;pr-cubic&lt;/name&gt;
+      &lt;databank /&gt;
+    &lt;/ppe&gt;
+  &lt;/thermoModel&gt;
+  &lt;phase ref="Gas"&gt;
+    &lt;thermoModels default="Peng-Robinson" /&gt;
+  &lt;/phase&gt;
+  &lt;phase ref="Liquid"&gt;
+    &lt;thermoModels default="Peng-Robinson" /&gt;
+  &lt;/phase&gt;
+&lt;/material&gt;</Body>
+      </MiscFileEntity>
+    </PfoEntity>
+  </Group>
+  <Group name="Foreign Objects">
+    <PfoEntity name="WATER_Package" version="1">
+      <Body>{
+  "version": 1,
+  "foClassName": "gProperties",
+  "foInstanceName": "${pfoDir}/WATER_Package.gproperties -mass",
+  "fields": [
+    {
+      "type": "file",
+      "id": "materialFile",
+      "value": "WATER_Package.gproperties",
+      "enabled": true
+    },
+    {
+      "type": "boolean",
+      "id": "mass",
+      "value": "",
+      "enabled": true
+    },
+    {
+      "type": "boolean",
+      "id": "noderiv",
+      "value": "",
+      "enabled": false
+    },
+    {
+      "type": "boolean",
+      "id": "exptransform",
+      "value": "",
+      "enabled": false
+    }
+  ]
+}</Body>
+      <MiscFileEntity name="WATER_Package.gproperties" version="2">
+        <Body>&lt;material&gt;
+  &lt;arguments&gt;
+    &lt;datum&gt;element&lt;/datum&gt;
+  &lt;/arguments&gt;
+  &lt;masterDatabank /&gt;
+  &lt;compound&gt;
+    &lt;name&gt;water&lt;/name&gt;
+  &lt;/compound&gt;
+  &lt;phaseDefinition&gt;
+    &lt;name&gt;Gas&lt;/name&gt;
+    &lt;phaseType&gt;gas&lt;/phaseType&gt;
+    &lt;compound&gt;
+      &lt;name&gt;water&lt;/name&gt;
+    &lt;/compound&gt;
+  &lt;/phaseDefinition&gt;
+  &lt;phaseDefinition&gt;
+    &lt;name&gt;Liquid&lt;/name&gt;
+    &lt;phaseType&gt;liquid&lt;/phaseType&gt;
+    &lt;compound&gt;
+      &lt;name&gt;water&lt;/name&gt;
+    &lt;/compound&gt;
+  &lt;/phaseDefinition&gt;
+  &lt;thermoModel&gt;
+    &lt;name&gt;IAPWS-95&lt;/name&gt;
+    &lt;ppe&gt;
+      &lt;name&gt;iapws95&lt;/name&gt;
+      &lt;databank /&gt;
+    &lt;/ppe&gt;
+  &lt;/thermoModel&gt;
+  &lt;phase ref="Liquid"&gt;
+    &lt;thermoModels default="IAPWS-95" /&gt;
+  &lt;/phase&gt;
+  &lt;phase ref="Gas"&gt;
+    &lt;thermoModels default="IAPWS-95" /&gt;
+  &lt;/phase&gt;
+&lt;/material&gt;</Body>
+      </MiscFileEntity>
+    </PfoEntity>
+  </Group>
+<SearchableProject name="gML Control" /><SearchableProject name="gML Signal" /><SearchableProject name="gML Power Basics" /></gMB:GpromsProject>

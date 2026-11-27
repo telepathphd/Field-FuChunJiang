@@ -2,7 +2,7 @@
 """Build the single-boiler CFB mechanistic flowsheet (gPROMS Process 2022.1). v2."""
 import json, pathlib, sys
 sys.path.insert(0, r"C:/Users/zhang/.dsh/skills/gproms-native-process/scripts")
-sys.path.insert(0, r"C:/Users/zhang/Documents/FieldProject/FuChunJiang_ReDian/_work/gproms")
+sys.path.insert(0, r"E:/FieldProject/FuChunJiang_ReDian/_work/gproms")
 import project as P, cfbprofiles as F, cfbmaterial
 
 ASSETS = pathlib.Path(r"C:/Users/zhang/.dsh/skills/gproms-native-process/assets")

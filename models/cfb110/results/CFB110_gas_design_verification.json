@@ -9,7 +9,7 @@
   "reported_columns_excluding_time": 5421,
   "final_time": 0.0,
   "schedule_end": 0.0,
-  "path": "C:\\Users\\zhang\\Documents\\FieldProject\\FuChunJiang_ReDian\\_work\\gproms\\RunG6\\runs\\Design",
+  "path": "E:\\FieldProject\\FuChunJiang_ReDian\\_work\\gproms\\RunG6\\runs\\Design",
   "last_streams": {
     "Plant.ASH_RET.outlet.F [kg/s]": "144.3936",
     "Plant.ASH_RET.outlet.F_molar [kmol/h]": "8745.0",

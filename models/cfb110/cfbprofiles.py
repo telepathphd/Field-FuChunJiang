@@ -25,6 +25,9 @@ LIB = {
     "Pump_gML": "gML Flow Transportation",
     "Blower_gML": "gML Flow Transportation",
     "Separator_gML": "gML Separations - Fluid-Fluid",
+    "Economiser_HRSG_gML": "gML Power Conventional Power Generation",
+    "Superheater_HRSG_gML": "gML Power Conventional Power Generation",
+    "Evaporator_HRSG_gML": "gML Power Conventional Power Generation",
 }
 SIZE = {
     "Heat_exchanger_gML": (74, 62),

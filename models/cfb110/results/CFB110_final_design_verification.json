@@ -9,7 +9,7 @@
   "reported_columns_excluding_time": 7798,
   "final_time": 0.0,
   "schedule_end": 0.0,
-  "path": "C:\\Users\\zhang\\Documents\\FieldProject\\FuChunJiang_ReDian\\_work\\gproms\\RunF1\\runs\\Design",
+  "path": "E:\\FieldProject\\FuChunJiang_ReDian\\_work\\gproms\\RunF1\\runs\\Design",
   "last_streams": {
     "Plant.APH_PA_DP.inlet.F [kg/s]": "54.945026",
     "Plant.APH_PA_DP.inlet.F_molar [kmol/h]": "6693.9453",
