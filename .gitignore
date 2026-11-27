@@ -3,6 +3,7 @@
 # 收资清单压缩包。它们只读、按 SHA256 登记在 kb/registry/sources.yaml（SRC-xxx），
 # 需要时从现场拷回原位即可，不放进 git。
 /热电0821/
+/热电8月前/
 /模型开发清单收集2.zip
 
 # 解包 / 转换产物：由 tools/ 下的脚本从上面的原始资料再生（p9_zip_pipeline.py 等），
