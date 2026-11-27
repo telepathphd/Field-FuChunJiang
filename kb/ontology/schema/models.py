@@ -163,6 +163,11 @@ PREDICATE_UNITS: dict[str, set[str] | None] = {
     "role": None,
     "range": None,
     "normalization": None,
+    # DCS 点表导出（raw/B03.xlsx，SRC-155，2026-11-26 入库，见 tools/p42_dcs_points.py）
+    "dcs_desc": None,
+    "dcs_point_type": None,
+    "dcs_station": None,
+    "dcs_point_count": {"个"},
     # 109J/81J96 图册（1#、2# 炉，DWG 矢量文本直读，2026-11-26 入库，见 tools/p7_dwg_109j.py）
     "boiler_series": None,
     "drawing_no": None,

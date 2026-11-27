@@ -1,0 +1,30 @@
+# 由 tools/p36_pre_august_claims.py 生成（2026-11-26 补充的 8 月前原始资料；A=文件/表直读，B=用户说明）
+source: SRC-144
+claims:
+- id: CLM-955007
+  subject: BLR-03
+  predicate: note_text
+  value: 3# 炉二次风量位号在不同期导出里换过名：早期 B03_SAF_P2_PV、8 月下旬后 B03_SAF_P3_PV；拼长序列前必须先做位号映射，否则会缺列
+  unit: ''
+  mode: null
+  source: SRC-144
+  locator: 热电8月前/README.md §历史曲线
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 引自 README，本轮未逐文件比对列名；做长序列拼接前应核对
+  conflicts_with: []
+- id: CLM-955010
+  subject: PLT-FCJ
+  predicate: note_text
+  value: Downloads 里 2026-06-28~07-30 的 CFB并联_*.zip 是本机 ROM 训练导出（配置、ONNX、残差图），不是现场原件；其中最早的
+    data/cfb_B01_B03_cleaned_20260628_203451.csv 是清洗后的派生表
+  unit: ''
+  mode: null
+  source: SRC-144
+  locator: 热电8月前/README.md §留在 Downloads
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 训练时喂模型的实际是清洗后的 3 分钟表：ROM_Model_Builder/data/cfb_parallel/cfb_unified_cleaned.csv
+  conflicts_with: []

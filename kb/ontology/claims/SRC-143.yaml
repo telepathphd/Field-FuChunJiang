@@ -1,0 +1,18 @@
+# 由 tools/p36_pre_august_claims.py 生成（2026-11-26 补充的 8 月前原始资料；A=文件/表直读，B=用户说明）
+source: SRC-143
+claims:
+- id: CLM-955006
+  subject: BLR-01
+  predicate: note_text
+  value: 1# 炉历史曲线只有一份：B01+B03数据.zip（SHA256 1f4a6e4ac80545031d156b78af3e8272bf39f08b96ddded1ca2bf882213d13e1），对应
+    B1 RTO L数据/B01RTO1~3，2026-06-25 10:00 ~ 2026-07-24 10:00，每份 125,281 点（20 s）；热电0821
+    的历史数据只有 2#、3#，没有 1#
+  unit: ''
+  mode: null
+  source: SRC-143
+  locator: B01+B03数据.zip + 热电8月前/README.md
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 训练包里的 B01_* 是 2025-12~2026-06 的 20 s 数据；这份 6-7 月的是导出 CSV（GBK、首列时间段）
+  conflicts_with: []

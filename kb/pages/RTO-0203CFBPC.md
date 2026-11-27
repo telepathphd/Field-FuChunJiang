@@ -20,10 +20,11 @@
 - **plant**：[PLT-FCJ](PLT-FCJ.md)
 - **group**：[GRP-0203](GRP-0203.md)
 
-## 断言（6 条）
+## 断言（7 条）
 
 | 断言 | 谓词 | 值 | 单位 | 工况 | 状态 | 置信度 | 来源·定位 |
 |---|---|---|---|---|---|---|---|
+| `CLM-990003` | `note_text` | RTO_0203CFBPC：9036 个快照（中位间隔 30 s/条），覆盖 2026-09-18、2026-09-19、2026-09-20；事件 53 条（组合段 1、单炉在运 2、低负荷 8、氧量越限 40、二次风卡边 0、中断 1） |  |  | 采用 | A | SRC-002 `rto_runlog_events.csv#rto_name=RTO_0203CFBPC` |
 | `CLM-000062` | `family` | 优化+控制 |  |  | 采用 | B | SRC-032 `off_object_basic_info.csv` |
 | `CLM-000063` | `model_count` | 8 | 个 |  | 采用 | B | SRC-032 `off_model_basic_info.csv` |
 | `CLM-000064` | `script_count` | 0 | 个 |  | 采用 | B | SRC-032 `off_calculation_script_info.csv` |

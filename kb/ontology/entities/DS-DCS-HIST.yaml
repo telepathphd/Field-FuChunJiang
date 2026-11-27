@@ -1,0 +1,21 @@
+# 由 tools/p45_dcs_hist_claims.py 生成（DCS 历史 SRC-172）；手工内容放 props/note。
+id: DS-DCS-HIST
+kind: dataset
+name_cn: DCS 历史数据（17 天，1 s 原始 / 20 s 规整）
+aliases:
+- D:/DCS_Hist/FuChunJiang_ReDian
+status: 未知
+note: 仓库外的 DCS 历史库：每天 144 个 10 min 的 ANAHIST（2061 个模拟量点，period=2）、144 个 DIGHIST（1064
+  个数字量点）、144 个 STRHIST（dcsdat 不支持，不需要）。本库用 dcsdat 只取清单里的 166 个点、只留 period=2，聚合成 20
+  s 表。数据只读留在原盘，仓库里是派生表。
+refs:
+  plant:
+  - PLT-FCJ
+  boilers:
+  - BLR-03
+props:
+  source: SRC-172
+  external_path: D:/DCS_Hist/FuChunJiang_ReDian
+  window_cst: 20261110~20261126 ~ 16:59
+  tables: kb/registry/dcs_hist_20s.csv.gz、dcs_hist_dig20s.csv.gz、dcs_hist_varstats.csv、dcs_hist_inventory.csv、dcs_hist_need.csv、dcs_load_bands.csv、dcs_steady_points.csv
+  tool: tools/p43_dcs_hist_need.py + dcsdat + tools/p44_dcs_hist_series.py

@@ -1,0 +1,150 @@
+# 由 tools/p22_runlog_claims.py 生成（RTO 运行日志 push_attributes 快照解析；A 级=日志直算）
+source: SRC-145
+claims:
+- id: CLM-990002
+  subject: RTO-0103CFBP
+  predicate: note_text
+  value: 0103CFBP：627 个快照（中位间隔 10 s/条），覆盖 2026-07-30、2026-08-19、2026-08-20、2026-08-21；事件
+    9 条（组合段 1、单炉在运 2、低负荷 0、氧量越限 0、二次风卡边 0、中断 5）
+  unit: ''
+  mode: null
+  source: SRC-145
+  locator: rto_runlog_events.csv#rto_name=0103CFBP
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: ''
+  conflicts_with: []
+- id: CLM-990005
+  subject: VAR-COAL-FEED
+  predicate: meaning_cn
+  value: 煤量
+  unit: ''
+  mode: null
+  source: SRC-145
+  locator: rto_runlog_vars.csv#var=B01_coal_feed
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: RTO 变量自带的 Description 原文：1#锅炉_煤量；单位字段是枚举码 Unit=0、物理类型码 PhysicalType=0，码表待现场确认
+  conflicts_with: []
+- id: CLM-990006
+  subject: VAR-FEEDWATER-TEMP
+  predicate: meaning_cn
+  value: 给水温度
+  unit: ''
+  mode: null
+  source: SRC-145
+  locator: rto_runlog_vars.csv#var=B01_feedwater_temp
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: RTO 变量自带的 Description 原文：1#锅炉_给水温度；单位字段是枚举码 Unit=0、物理类型码 PhysicalType=0，码表待现场确认
+  conflicts_with: []
+- id: CLM-990007
+  subject: VAR-MAIN-STEAM-PRESSURE
+  predicate: meaning_cn
+  value: 主蒸汽压力
+  unit: ''
+  mode: null
+  source: SRC-145
+  locator: rto_runlog_vars.csv#var=B01_main_steam_pressure
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: RTO 变量自带的 Description 原文：1#锅炉_主蒸汽压力；单位字段是枚举码 Unit=0、物理类型码 PhysicalType=0，码表待现场确认
+  conflicts_with: []
+- id: CLM-990008
+  subject: VAR-OXYGEN
+  predicate: meaning_cn
+  value: 氧量
+  unit: ''
+  mode: null
+  source: SRC-145
+  locator: rto_runlog_vars.csv#var=B01_oxygen
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: RTO 变量自带的 Description 原文：1#锅炉_氧量；单位字段是枚举码 Unit=0、物理类型码 PhysicalType=0，码表待现场确认
+  conflicts_with: []
+- id: CLM-990009
+  subject: VAR-PRIMARY-AIR-FLOW
+  predicate: meaning_cn
+  value: 一次风量
+  unit: ''
+  mode: null
+  source: SRC-145
+  locator: rto_runlog_vars.csv#var=B01_primary_air_flow
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: RTO 变量自带的 Description 原文：1#锅炉_一次风量；单位字段是枚举码 Unit=0、物理类型码 PhysicalType=0，码表待现场确认
+  conflicts_with: []
+- id: CLM-990010
+  subject: VAR-SECONDARY-AIR-FLOW
+  predicate: meaning_cn
+  value: 二次风量
+  unit: ''
+  mode: null
+  source: SRC-145
+  locator: rto_runlog_vars.csv#var=B01_secondary_air_flow
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: RTO 变量自带的 Description 原文：1#锅炉_二次风量；单位字段是枚举码 Unit=0、物理类型码 PhysicalType=0，码表待现场确认
+  conflicts_with: []
+- id: CLM-990011
+  subject: VAR-STEAM-FLOW
+  predicate: meaning_cn
+  value: 蒸汽流量
+  unit: ''
+  mode: null
+  source: SRC-145
+  locator: rto_runlog_vars.csv#var=B01_steam_flow
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: RTO 变量自带的 Description 原文：1#锅炉_蒸汽流量；单位字段是枚举码 Unit=0、物理类型码 PhysicalType=0，码表待现场确认
+  conflicts_with: []
+- id: CLM-990034
+  subject: RTO-0103CFBP
+  predicate: note_text
+  value: 采集中断：2026-07-30 11:00:27 ~ 2026-07-30 15:51:52 无快照（291.4 min，正常 30 s/周期），中断前后组合
+    1#+3#
+  unit: ''
+  mode: null
+  source: SRC-145
+  locator: rto_runlog_events.csv#type=GAP
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: 建稳态窗口时要把中断两侧切开，不能跨中断求平均
+  conflicts_with: []
+- id: CLM-990035
+  subject: RTO-0103CFBP
+  predicate: note_text
+  value: 采集中断：2026-07-30 16:25:39 ~ 2026-08-19 16:32:07 无快照（28806.5 min，正常 30 s/周期），中断前后组合
+    1#+3#
+  unit: ''
+  mode: null
+  source: SRC-145
+  locator: rto_runlog_events.csv#type=GAP
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: 建稳态窗口时要把中断两侧切开，不能跨中断求平均
+  conflicts_with: []
+- id: CLM-990036
+  subject: RTO-0103CFBP
+  predicate: note_text
+  value: 采集中断：2026-08-19 17:30:38 ~ 2026-08-20 16:32:10 无快照（1381.5 min，正常 30 s/周期），中断前后组合
+    1#+3#
+  unit: ''
+  mode: null
+  source: SRC-145
+  locator: rto_runlog_events.csv#type=GAP
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: 建稳态窗口时要把中断两侧切开，不能跨中断求平均
+  conflicts_with: []

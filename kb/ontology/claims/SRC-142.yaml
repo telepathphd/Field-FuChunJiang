@@ -1,0 +1,17 @@
+# 由 tools/p36_pre_august_claims.py 生成（2026-11-26 补充的 8 月前原始资料；A=文件/表直读，B=用户说明）
+source: SRC-142
+claims:
+- id: CLM-955008
+  subject: PLT-FCJ
+  predicate: note_text
+  value: 0730日志/（SRC-145，48.4 MB、3 个 rto_*.log）是 2026-07-30 当天、实例 0103CFBP（1#+3#）的运行日志，时间窗
+    07:55~11:00、15:51~16:10、16:10~16:26；压缩包 0730RTO日志热电.zip SHA256 82366df9fe49c96f25eb10f13914e7866a64393a357fb680af49fadd46d415f1
+  unit: ''
+  mode: null
+  source: SRC-142
+  locator: 0730RTO日志热电.zip + 热电8月前/README.md
+  confidence: A
+  status: 采用
+  extracted_by: 人工
+  note: 这段日志补上了 7 月的 1#+3# 组合窗口
+  conflicts_with: []

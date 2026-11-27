@@ -1,0 +1,21 @@
+# hand: 人工维护（不由生成器覆盖）。2026-11-26 建立，承载训练时序包这一数据集。
+id: DS-TRAIN-2025
+kind: dataset
+name_cn: 训练用长周期时序（2025-12-09 起，汇总运行数据.zip）
+aliases:
+- 汇总运行数据
+- 训练时序_20251209
+status: 运行
+note: 4 组并联组合的 Excel（B01+B02 / B01+B02+B03 / B01+B03 / B02+B03），每个工作表第 1 行位号、第 2 行中文含义、
+  第 3 行起 20 s 数据；时间列两位年格式。现场表无单位，单位来自训练脚本 cfb_variable_meta.py。
+  三份同哈希副本（项目内、Downloads、ROM_Model_Builder/data）。
+refs:
+  plant:
+  - PLT-FCJ
+props:
+  file: 热电8月前/训练时序_20251209/汇总运行数据.zip
+  sha256: 8f833c6d93a3964443cf404862dc5fa9b0a8d31020e6fd68cd3dc218721c9d04
+  bytes: "207977101"
+  sampling: 20 s
+  combos: B01+B02 / B01+B02+B03 / B01+B03 / B02+B03
+  inventory: kb/registry/training_series_inventory.csv

@@ -1,0 +1,9 @@
+﻿key,value
+external_path,D:/DCS_Hist/FuChunJiang_ReDian
+days,2026-11-10 ~ 2026-11-26（17 天，20261126 只有半天）
+file_families,"ANAHIST(144/天,10min) / DIGHIST(144/天) / STRHIST(144/天) / CompleteLog(~93/天)"
+analog_tags_per_file,"2061（period=2, 1 s, 600 行/文件）"
+timestamp_basis,文件头 start/end 为 UTC；北京时间 = UTC+8
+needed_tags,166
+dropped_tags,B03_MSF_AS_PV2（历史里没有该点名（点表无））; B03_MSF_AS_PV3（历史里没有该点名（点表无））; B03_MSP_AS_PV2（历史里没有该点名（点表无））; B03_MST_AS_PV2（历史里没有该点名（点表无））; B03_FWF_AS_PV2（历史里没有该点名（点表无））; B03_STL_FT_PV2（历史里没有该点名（点表无））; B03_NDL_FT_PV2（历史里没有该点名（点表无））; B03_IDF_M2_FB（历史里没有该点名（点表无））; B03_IDF_M2_DL1（历史里没有该点名（点表无））
+command,python -m dcsdat convert D:/DCS_Hist/FuChunJiang_ReDian -o <out> --tags kb/registry/dcs_hist_need.csv --only-period 2 --parquet --no-csv --workers 16

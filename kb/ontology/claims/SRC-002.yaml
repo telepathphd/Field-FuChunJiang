@@ -1,0 +1,73 @@
+# 由 tools/p22_runlog_claims.py 生成（RTO 运行日志 push_attributes 快照解析；A 级=日志直算）
+source: SRC-002
+claims:
+- id: CLM-990001
+  subject: RTO-0103CFBP
+  predicate: note_text
+  value: 运行日志全量解析：211 个日志文件（含 8 个未解包归档内 148 个）→ 174331 个 push_attributes 快照，按 (rto_name,
+    LastRunTime) 去重后 117312 个快照（各实例中位间隔 0103CFBP 10s、RTO_0203CFBPC 30s、RTO_2_3CFB
+    5s）、3400973 个变量取值点；共 3 个 RTO 实例：0103CFBP、RTO_0203CFBPC、RTO_2_3CFB
+  unit: ''
+  mode: null
+  source: SRC-002
+  locator: kb/registry/rto_runlog_state.csv
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: 同一份日志在多个目录/归档重复，按周期时间去重；来源目录见 rto_runlog_state.csv 的 src 列
+  conflicts_with: []
+- id: CLM-990003
+  subject: RTO-0203CFBPC
+  predicate: note_text
+  value: RTO_0203CFBPC：9036 个快照（中位间隔 30 s/条），覆盖 2026-09-18、2026-09-19、2026-09-20；事件
+    53 条（组合段 1、单炉在运 2、低负荷 8、氧量越限 40、二次风卡边 0、中断 1）
+  unit: ''
+  mode: null
+  source: SRC-002
+  locator: rto_runlog_events.csv#rto_name=RTO_0203CFBPC
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: ''
+  conflicts_with: []
+- id: CLM-990037
+  subject: PLT-FCJ
+  predicate: note_text
+  value: '并联组合覆盖：RTO 应用对象 14 个分布在 4 种炉组合上；日志覆盖到 GRP-0103、GRP-0203（GRP-0103: 0103CFBP；GRP-0203:
+    RTO_0203CFBPC | RTO_2_3CFB），未覆盖 GRP-0102、GRP-0123'
+  unit: ''
+  mode: null
+  source: SRC-002
+  locator: rto_runlog_combo_coverage.csv
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: 切换检测逻辑已就绪（按蒸汽流量判定 + 组合段切分），缺的组合补日志即可出切换事件
+  conflicts_with: []
+- id: CLM-990038
+  subject: PLT-FCJ
+  predicate: note_text
+  value: 并联组合实测（全厂级、跨实例合并）：1#+3#：2026-07-30 ~ 2026-08-21（6 段，611 个周期）；2#+3#：2026-09-10
+    ~ 2026-09-20（2 段，116242 个周期）。因此 1# 确实参与过运行（0103 组合），此前“1# 长期不在运”的推断不成立；未覆盖的组合：GRP-0102、GRP-0123
+  unit: ''
+  mode: null
+  source: SRC-002
+  locator: rto_runlog_events.csv#type=COMBP
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: 组合标签按各炉蒸汽流量逐周期判定（≥25 t/h 在运），不依赖应用名
+  conflicts_with: []
+- id: CLM-990039
+  subject: PLT-FCJ
+  predicate: note_text
+  value: 组合切换：1#+3#（至 2026-08-21 08:59）→ 2#+3#（自 2026-09-10 00:00）；两者之间有 20 天无日志，切换时刻无法定位
+  unit: ''
+  mode: null
+  source: SRC-002
+  locator: rto_runlog_events.csv#type=COMBP
+  confidence: B
+  status: 待核
+  extracted_by: 脚本
+  note: 切换是实测的（两侧组合都有数据），但切换时刻在无日志区间内；要精确到分钟需补该时段日志
+  conflicts_with: []

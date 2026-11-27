@@ -1,0 +1,20 @@
+# 由 tools/p42_dcs_points.py 生成（DCS 点表导出）；手工内容放 props/note，改首行即视为人工文件。
+id: DS-DCS-POINTS
+kind: dataset
+name_cn: DCS 点表导出（和利时 MACS，全厂）
+aliases:
+- B03.xlsx 点表
+status: 未知
+note: 用户 2026-11-26 提供的 DCS 组态点表导出，六张表：AMI 模拟量输入 824 点、AS 模拟量设定 420 点、DMI 开关量输入 380
+  点、DS 开关量设定 48 点，另有 MODULE/MODULE_NEW 的 IO 模块组态。单位/量程/报警限是组态值（B），不是设计值也不是实测值；2# 炉本体未导出。
+refs:
+  plant:
+  - PLT-FCJ
+  boilers:
+  - BLR-03
+props:
+  source: SRC-171
+  file: raw/B03.xlsx
+  sheets: MODULE/MODULE_NEW/AMI/AS/DMI/DS
+  rows: '1672'
+  tables: kb/registry/dcs_points.csv、dcs_point_groups.csv、dcs_station_modules.csv、tag_dcs_ranges.csv

@@ -1,0 +1,308 @@
+# 由 tools/p22_runlog_claims.py 生成（RTO 运行日志 push_attributes 快照解析；A 级=日志直算）
+source: SRC-012
+claims:
+- id: CLM-990004
+  subject: PLT-FCJ
+  predicate: note_text
+  value: RTO_2_3CFB：107649 个快照（中位间隔 5 s/条），覆盖 2026-09-10、2026-09-11、2026-09-12、2026-09-13、2026-09-14、2026-09-15、2026-09-16、2026-09-17、2026-09-18、2026-09-19、2026-09-20；事件
+    37 条（组合段 1、单炉在运 2、低负荷 2、氧量越限 29、二次风卡边 0、中断 2）
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_events.csv#rto_name=RTO_2_3CFB
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: ''
+  conflicts_with: []
+- id: CLM-990012
+  subject: VAR-COAL-FEED
+  predicate: range
+  value: 实测 4.9547~21.2978（主实例 RTO_2_3CFB，n=107649 个 30 s 周期，10.6% 重复值）
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_varstats.csv#rto_name=RTO_2_3CFB,var=B02_coal_feed
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: p05=13.4207，均值=15.4379，p95=17.5711；优化有效范围 OptValidLower=8.71、OptValidUpper=21.70111111111111
+  conflicts_with: []
+- id: CLM-990013
+  subject: VAR-FEEDWATER-TEMP
+  predicate: range
+  value: 实测 160.1778~163.2824（主实例 RTO_2_3CFB，n=107649 个 30 s 周期，71.6% 重复值）
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_varstats.csv#rto_name=RTO_2_3CFB,var=B02_feedwater_temp
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: p05=161.4078，均值=161.99，p95=162.625；优化有效范围 OptValidLower=130.0、OptValidUpper=200.0
+  conflicts_with: []
+- id: CLM-990014
+  subject: VAR-MAIN-STEAM-PRESSURE
+  predicate: range
+  value: 实测 8.8427~9.5015（主实例 RTO_2_3CFB，n=107649 个 30 s 周期，72.3% 重复值）
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_varstats.csv#rto_name=RTO_2_3CFB,var=B02_main_steam_pressure
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: p05=9.1802，均值=9.312，p95=9.4178；优化有效范围 OptValidLower=8.6、OptValidUpper=9.5
+  conflicts_with: []
+- id: CLM-990015
+  subject: VAR-OXYGEN
+  predicate: range
+  value: 实测 2.1213~7.9839（主实例 RTO_2_3CFB，n=107649 个 30 s 周期，42.9% 重复值）
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_varstats.csv#rto_name=RTO_2_3CFB,var=B02_oxygen
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: p05=2.8286，均值=3.2112，p95=3.6636；优化有效范围 OptValidLower=2.4922222222222223、OptValidUpper=6.874444444444444
+  conflicts_with: []
+- id: CLM-990016
+  subject: VAR-PRIMARY-AIR-FLOW
+  predicate: range
+  value: 实测 53.1874~64.7118（主实例 RTO_2_3CFB，n=107649 个 30 s 周期，20.2% 重复值）
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_varstats.csv#rto_name=RTO_2_3CFB,var=B02_primary_air_flow
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: p05=55.9689，均值=57.1219，p95=58.4197；优化有效范围 OptValidLower=40.0、OptValidUpper=70.0
+  conflicts_with: []
+- id: CLM-990017
+  subject: VAR-Q-SS
+  predicate: meaning_cn
+  value: 相对热值软测量(DCS代理,无环境温度,周OOF)
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_vars.csv#var=B02_q_ss
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: RTO 变量自带的 Description 原文：2#锅炉_相对热值软测量(DCS代理,无环境温度,周OOF)；单位字段是枚举码 Unit=0、物理类型码
+    PhysicalType=0，码表待现场确认
+  conflicts_with: []
+- id: CLM-990018
+  subject: VAR-Q-SS
+  predicate: range
+  value: 实测 1.0415~1.042（主实例 RTO_2_3CFB，n=107649 个 30 s 周期，100.0% 重复值）
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_varstats.csv#rto_name=RTO_2_3CFB,var=B02_q_ss
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: p05=1.0416，均值=1.0416，p95=1.0416；优化有效范围 OptValidLower=0.7803750562265088、OptValidUpper=1.098680599301205
+  conflicts_with: []
+- id: CLM-990019
+  subject: VAR-SECONDARY-AIR-FLOW
+  predicate: range
+  value: 实测 5.6428~65.9189（主实例 RTO_2_3CFB，n=107649 个 30 s 周期，2.6% 重复值）
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_varstats.csv#rto_name=RTO_2_3CFB,var=B02_secondary_air_flow
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: p05=22.1304，均值=33.1065，p95=43.6961；优化有效范围 OptValidLower=0.5144444444444445、OptValidUpper=67.57777777777778
+  conflicts_with: []
+- id: CLM-990020
+  subject: VAR-STEAM-FLOW
+  predicate: range
+  value: 实测 44.2791~132.0903（主实例 RTO_2_3CFB，n=107649 个 30 s 周期，2.1% 重复值）
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_varstats.csv#rto_name=RTO_2_3CFB,var=B02_steam_flow
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: p05=84.7017，均值=96.7237，p95=109.6385；优化有效范围 OptValidLower=57.39888888888889、OptValidUpper=138.18
+  conflicts_with: []
+- id: CLM-990021
+  subject: VAR-COAL-FEED
+  predicate: range
+  value: 实测 11.0612~25.121（主实例 RTO_2_3CFB，n=107649 个 30 s 周期，11.7% 重复值）
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_varstats.csv#rto_name=RTO_2_3CFB,var=B03_coal_feed
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: p05=13.5666，均值=16.7754，p95=19.8262；优化有效范围 OptValidLower=10.112222222222222、OptValidUpper=24.704444444444444
+  conflicts_with: []
+- id: CLM-990022
+  subject: VAR-FEEDWATER-TEMP
+  predicate: range
+  value: 实测 186.7075~207.0595（主实例 RTO_2_3CFB，n=107649 个 30 s 周期，54.2% 重复值）
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_varstats.csv#rto_name=RTO_2_3CFB,var=B03_feedwater_temp
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: p05=198.9721，均值=201.4189，p95=204.0041；优化有效范围 OptValidLower=130.0、OptValidUpper=215.53
+  conflicts_with: []
+- id: CLM-990023
+  subject: VAR-MAIN-STEAM-PRESSURE
+  predicate: range
+  value: 实测 8.9148~9.4995（主实例 RTO_2_3CFB，n=107649 个 30 s 周期，68.9% 重复值）
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_varstats.csv#rto_name=RTO_2_3CFB,var=B03_main_steam_pressure
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: p05=9.1278，均值=9.2752，p95=9.4027；优化有效范围 OptValidLower=8.6、OptValidUpper=9.5
+  conflicts_with: []
+- id: CLM-990024
+  subject: VAR-OXYGEN
+  predicate: range
+  value: 实测 1.7833~4.8609（主实例 RTO_2_3CFB，n=107649 个 30 s 周期，47.1% 重复值）
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_varstats.csv#rto_name=RTO_2_3CFB,var=B03_oxygen
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: p05=2.8246，均值=3.196，p95=3.5101；优化有效范围 OptValidLower=2.1422222222222222、OptValidUpper=4.5344444444444445
+  conflicts_with: []
+- id: CLM-990025
+  subject: VAR-PRIMARY-AIR-FLOW
+  predicate: range
+  value: 实测 51.8897~62.5097（主实例 RTO_2_3CFB，n=107649 个 30 s 周期，15.2% 重复值）
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_varstats.csv#rto_name=RTO_2_3CFB,var=B03_primary_air_flow
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: p05=53.4963，均值=54.8788，p95=56.6723；优化有效范围 OptValidLower=40.0、OptValidUpper=70.0
+  conflicts_with: []
+- id: CLM-990026
+  subject: VAR-Q-SS
+  predicate: range
+  value: 实测 1.1358~1.161（主实例 RTO_2_3CFB，n=107649 个 30 s 周期，98.7% 重复值）
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_varstats.csv#rto_name=RTO_2_3CFB,var=B03_q_ss
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: p05=1.1455，均值=1.1502，p95=1.1524；优化有效范围 OptValidLower=0.8586413129463777、OptValidUpper=1.1742399489547637
+  conflicts_with: []
+- id: CLM-990027
+  subject: VAR-SECONDARY-AIR-FLOW
+  predicate: range
+  value: 实测 17.7384~79.9999（主实例 RTO_2_3CFB，n=107649 个 30 s 周期，4.7% 重复值）
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_varstats.csv#rto_name=RTO_2_3CFB,var=B03_secondary_air_flow
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: p05=44.5425，均值=63.4362，p95=79.7357；优化有效范围 OptValidLower=13.805555555555555、OptValidUpper=83.0
+  conflicts_with: []
+- id: CLM-990028
+  subject: VAR-STEAM-FLOW
+  predicate: range
+  value: 实测 88.7138~159.5883（主实例 RTO_2_3CFB，n=107649 个 30 s 周期，1.5% 重复值）
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_varstats.csv#rto_name=RTO_2_3CFB,var=B03_steam_flow
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: p05=104.2886，均值=124.4131，p95=143.5907；优化有效范围 OptValidLower=78.72333333333333、OptValidUpper=163.73555555555555
+  conflicts_with: []
+- id: CLM-990029
+  subject: PLT-FCJ
+  predicate: note_text
+  value: 主实例 RTO_2_3CFB 中恒值（100% 重复）的变量共 13 个：B02_bed_pressure_diff(料层差压)、B02_boiler_efficiency(锅炉效率)、B02_main_steam_temp(主蒸汽温度)、B02_nox_concentration(出口NOx浓度)、B03_bed_pressure_diff(料层差压)、B03_boiler_efficiency(锅炉效率)、B03_main_steam_temp(主蒸汽温度)、B03_nox_concentration(出口NOx浓度)、placeholder_mv(占位输入，不影响任何模型输出，仅用于多配一个自变量)、plant_boiler_efficiency(全厂锅炉效率)、plant_nox_concentration(全厂出口NOx浓度)、steam_header_main_steam_flow(蒸汽母管主蒸汽流量)、total_steam_flow(全厂蒸汽总产量)
+    —— 当前应用没更新它们，不能当测量值用；placeholder_mv 的中文说明明确写“占位输入，不影响任何模型输出”
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_varstats.csv#pct_duplicated=100
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: 做数据质量与软测量分析时必须先剔除这些列
+  conflicts_with: []
+- id: CLM-990030
+  subject: BLR-02
+  predicate: note_text
+  value: 最长低负荷段：2026-09-19 05:47:55 ~ 2026-09-19 14:50:55（9.1 h，363 个周期），组合 2#+3#；低负荷段：蒸汽
+    47.9~59.7 t/h（门槛 60），氧量 4.86~7.67%
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_events.csv#type=LOW
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: 低负荷段是 RTO 约束最容易失效的工况，做辨识时要单独切片
+  conflicts_with: []
+- id: CLM-990031
+  subject: PLT-FCJ
+  predicate: note_text
+  value: 氧量越限事件 69 段、累计 962 个周期（占该实例 107649 个周期的 0.9%），峰值 8.07
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_events.csv#type=O2HI
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: 卡边比例高说明优化在该方向上被约束挡住，收益空间受限
+  conflicts_with: []
+- id: CLM-990032
+  subject: PLT-FCJ
+  predicate: note_text
+  value: 3# 二次风量在 79.9999 处饱和：0103CFBP 最大 79.9943（0.0% 周期重复，n=611）；RTO_0203CFBPC 最大
+    79.9999（36.9% 周期重复，n=9036）；RTO_2_3CFB 最大 79.9999（4.7% 周期重复，n=107649）；而各实例的 OptValidUpper
+    都是 83.0。说明这是**仪表/量程饱和**（DCS 量程可能设成 0~80），不是优化约束卡边
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_varstats.csv#var=B03_secondary_air_flow
+  confidence: A
+  status: 待核
+  extracted_by: 脚本
+  note: 需 DCS 点表确认二次风量量程；若量程就是 80，则 RTO 在 80 以上看不到真实值，模型与优化都被截断
+  conflicts_with: []
+- id: CLM-990033
+  subject: PLT-FCJ
+  predicate: note_text
+  value: 事件表共 107 条：实例上线/下线 3、并联组合段 3、单炉在运段 6、低负荷 10、氧量越限 69、二次风卡边 0、采集中断 8；观察到的组合标签：1#+3#、2#+3#
+  unit: ''
+  mode: null
+  source: SRC-012
+  locator: rto_runlog_events.csv
+  confidence: A
+  status: 采用
+  extracted_by: 脚本
+  note: 组合标签按各炉蒸汽流量逐周期判定（≥25 t/h 在运），不依赖应用名
+  conflicts_with: []

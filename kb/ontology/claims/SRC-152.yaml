@@ -1,0 +1,17 @@
+# 由 tools/p36_pre_august_claims.py 生成（2026-11-26 补充的 8 月前原始资料；A=文件/表直读，B=用户说明）
+source: SRC-152
+claims:
+- id: CLM-955009
+  subject: PLT-FCJ
+  predicate: note_text
+  value: 平台导出_20260629/江苏富春江环保热电RTO-2026-06-29-15-44-33.zip（26.6 MB，SHA256 96fa090701f3d156f7ef54d77d6a35808f68cacda28f433e6da9c881d6d36a2e）是
+    2026-06-29 15:44 的工程备份，含图形编辑/数据组态/部署工具/数据权限四份服务包，不含历史曲线
+  unit: ''
+  mode: null
+  source: SRC-152
+  locator: 平台导出_20260629 + README
+  confidence: A
+  status: 采用
+  extracted_by: 人工
+  note: 别当运行数据用；工程备份的价值在组态与部署信息
+  conflicts_with: []

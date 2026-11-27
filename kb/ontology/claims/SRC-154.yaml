@@ -1,0 +1,693 @@
+# 由 tools/p38_tag_claims.py 生成（DCS 位号中文含义来自训练时序第 2 行；与 RTO 变量三角对账）
+source: SRC-154
+claims:
+- id: CLM-955001
+  subject: DS-TRAIN-2025
+  predicate: note_text
+  value: 训练时序包 汇总运行数据.zip：207,977,101 B（197.4 MiB），mtime 2026-06-28 15:47，SHA256 8f833c6d93a3964443cf404862dc5fa9b0a8d31020e6fd68cd3dc218721c9d04；全盘找到
+    3 份完全相同的副本（项目内 热电8月前/训练时序_20251209/、Downloads/、ROM_Model_Builder/data/）
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: zip 元数据 + 三份逐一 sha256
+  confidence: A
+  status: 采用
+  extracted_by: 人工
+  note: 三份同哈希即同一份文件；登记的是项目内那一份
+  conflicts_with: []
+- id: CLM-955002
+  subject: DS-TRAIN-2025
+  predicate: note_text
+  value: 解包后 9 个 xlsx，按并联组合分四组：B01+B02 2 文件 172802 行 2025-12-09 10:00:00~2026-01-18
+    10:00:20（40.0 天）；B01+B02+B03 3 文件 60481 行 2026-01-07 10:00:00~2026-01-21 10:00:00（14.0
+    天）；B01+B03 2 文件 241922 行 2026-04-11 10:00:00~2026-06-06 10:00:20（56.0 天）；B02+B03
+    2 文件 203041 行 2026-02-20 10:00:00~2026-04-08 10:00:00（47.0 天）；合计 1416973 行数据，每个工作表
+    23~24 列（时间段 + 22~23 个位号，B03 的工作表多一列）
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: 汇总运行数据/*.xlsx 的 dimension + 首行
+  confidence: A
+  status: 采用
+  extracted_by: 人工
+  note: 时间列格式 25/12/09 10:00:00（两位年）；采样间隔由 行数/跨度 反算 = 20.0 s
+  conflicts_with: []
+- id: CLM-955003
+  subject: DS-TRAIN-2025
+  predicate: note_text
+  value: 四组组合的时间窗：B01+B02 2025-12-09~2026-01-18（40 天）、B01+B02+B03 2026-01-07~01-21（14
+    天）、B02+B03 2026-02-20~04-08（47 天，文件名带区间）、B01+B03 2026-04-11~06-06（56 天）。B01+B02
+    与 B01+B02+B03 的时间窗重叠（01-07~01-18），若组合互斥则不可能同时成立，说明这四组是按“模型训练用的组合”切片，不等于现场真实的并联运行状态
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/training_series_inventory.csv
+  confidence: A
+  status: 待核
+  extracted_by: 人工
+  note: 要做组合切换统计必须用运行日志（rto_runlog_events.csv），不能用训练包的组合标签
+  conflicts_with: []
+- id: CLM-955004
+  subject: DS-TRAIN-2025
+  predicate: note_text
+  value: 训练时序最早 2025-12-09 10:00:00、最晚 2026-06-06 10:00:20；全盘搜索未发现比 2025-12-09 更早的热电时序（用户结论，本轮未逐盘复验）；2025
+    年 3~4 月的煤气化包与 RTO_615、6 月脱硫 CSV 属别的装置，不计入
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: training_series_inventory.csv#first_ts
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 没有更早时序是用户方全盘搜索的结论；本库只复验了训练包本身的时间范围
+  conflicts_with: []
+- id: CLM-955005
+  subject: DS-TRAIN-2025
+  predicate: note_text
+  value: 训练包每个工作表第 1 行是位号、第 2 行是中文含义（如 B02_PAF_FT_PV=一次风、B02_CF_P3_PV=给煤、B02_MFW_P2_PV=给水流量、CHS_MSP_P1_PV=母管压力）；现场表本身没有单位，单位来自训练脚本
+    scripts/rom_impl/cfb_variable_meta.py，不是点表原值
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: 各 xlsx 第 1~2 行 + 训练时序 README
+  confidence: B
+  status: 采用
+  extracted_by: 人工
+  note: 这是第二套“位号→中文”映射，可与 RTO 运行日志的 Description 交叉核对
+  conflicts_with: []
+- id: CLM-995001
+  subject: TAG-B02-BBT-AS-PV-AV-13
+  predicate: meaning_cn
+  value: 床温
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B02_BBT_AS_PV.AV_13#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；单位推定 ℃（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995002
+  subject: TAG-B02-BFP-AS-PV-AV-13
+  predicate: meaning_cn
+  value: 炉膛负压
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B02_BFP_AS_PV.AV_13#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；单位推定 Pa（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995003
+  subject: TAG-B02-BOC-AS-PV-AV-13
+  predicate: meaning_cn
+  value: 氧量
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B02_BOC_AS_PV.AV_13#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；单位推定 %（rom meta 关键词规则）；对应 RTO 变量 B01_oxygen
+    | B02_oxygen | B03_oxygen（单位码 0/1，优化上限 4.466666666666666/4.5344444444444445/6.874444444444444/7.94）
+  conflicts_with: []
+- id: CLM-995004
+  subject: TAG-B02-CF-MH-YCQ-AV-13
+  predicate: meaning_cn
+  value: 吨煤产汽
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B02_CF_MH_YCQ.AV_13#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；单位推定 t/t（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995005
+  subject: TAG-B02-CF-P3-PV-AV-13
+  predicate: meaning_cn
+  value: 给煤
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B02_CF_P3_PV.AV_13#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；单位推定 t/h（rom meta 关键词规则）；对应 RTO 变量 B01_coal_feed
+    | B02_coal_feed | B03_coal_feed（单位码 0，优化上限 19.49111111111112/21.70111111111111/21.950000000000003/22.0/24.704444444444444）
+  conflicts_with: []
+- id: CLM-995006
+  subject: TAG-B02-FWP-AS-PV1-AV-13
+  predicate: meaning_cn
+  value: 给水压力
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B02_FWP_AS_PV1.AV_13#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；单位推定 MPa（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995007
+  subject: TAG-B02-FWT-AS-PV1-AV-13
+  predicate: meaning_cn
+  value: 给水温度
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B02_FWT_AS_PV1.AV_13#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；单位推定 ℃（rom meta 关键词规则）；对应 RTO 变量 B01_feedwater_temp
+    | B02_feedwater_temp | B03_feedwater_temp（单位码 0，优化上限 161.99444444444444/180.0/200.0/208.28777777777776/215.53）
+  conflicts_with: []
+- id: CLM-995008
+  subject: TAG-B02-MFW-P2-PV-AV-13
+  predicate: meaning_cn
+  value: 给水流量
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B02_MFW_P2_PV.AV_13#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；单位推定 t/h（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995009
+  subject: TAG-B02-MSF-AS-PV-AV-13
+  predicate: meaning_cn
+  value: 主蒸汽流量
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B02_MSF_AS_PV.AV_13#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；单位推定 t/h（rom meta 关键词规则）；对应 RTO 变量 B01_steam_flow
+    | B02_steam_flow | B03_steam_flow（单位码 0，优化上限 128.68444444444447/138.18/154.57/163.73555555555555）
+  conflicts_with: []
+- id: CLM-995010
+  subject: TAG-B02-MSP-AS-PV-AV-13
+  predicate: meaning_cn
+  value: 主蒸汽压力
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B02_MSP_AS_PV.AV_13#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；单位推定 MPa（rom meta 关键词规则）；对应 RTO 变量 B01_main_steam_pressure
+    | B02_main_steam_pressure | B03_main_steam_pressure（单位码 0/5，优化上限 9.462222222222222/9.467777777777778/9.5/9.55）
+  conflicts_with: []
+- id: CLM-995011
+  subject: TAG-B02-NDL-AS-PV-AV-13
+  predicate: meaning_cn
+  value: 主蒸汽温度
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B02_NDL_AS_PV.AV_13#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；单位推定 ℃（rom meta 关键词规则）；对应 RTO 变量 B01_main_steam_temp
+    | B02_main_steam_temp | B03_main_steam_temp（单位码 0，优化上限 539.7755555555555/542.7133333333334/544.2066666666666/554.2677777777777）
+  conflicts_with: []
+- id: CLM-995012
+  subject: TAG-B02-NDL-FT-PV1-AV-13
+  predicate: meaning_cn
+  value: 二减流量
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B02_NDL_FT_PV1.AV_13#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；单位推定 t/h（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995013
+  subject: TAG-B02-NOX-AS-PV-AV-11
+  predicate: meaning_cn
+  value: 出口NOX
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B02_NOX_AS_PV.AV_11#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；单位推定 mg/m3（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995014
+  subject: TAG-B02-OPT-PC-DK-AV-13
+  predicate: meaning_cn
+  value: 煤热值
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B02_OPT_PC_DK.AV_13#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995015
+  subject: TAG-B02-OPT-PC-NG1-AV-13
+  predicate: meaning_cn
+  value: 效率
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B02_OPT_PC_NG1.AV_13#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；单位推定 %（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995016
+  subject: TAG-B02-PAF-FT-PV-AV-13
+  predicate: meaning_cn
+  value: 一次风
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B02_PAF_FT_PV.AV_13#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；单位推定 km3/h（rom meta 关键词规则）；对应 RTO 变量 B01_primary_air_flow
+    | B02_primary_air_flow | B03_primary_air_flow（单位码 0，优化上限 67.18333333333334/68.0/68.08/70.0/71.0911111111111）
+  conflicts_with: []
+- id: CLM-995017
+  subject: TAG-B02-SAF-P3-PV-AV-13
+  predicate: meaning_cn
+  value: 二次风
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B02_SAF_P3_PV.AV_13#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；单位推定 km3/h（rom meta 关键词规则）；对应 RTO 变量 B01_secondary_air_flow
+    | B02_secondary_air_flow | B03_secondary_air_flow（单位码 0，优化上限 44.07888888888888/67.57777777777778/68.0/83.0）
+  conflicts_with: []
+- id: CLM-995018
+  subject: TAG-B02-SAF-PT-PV1-AV-13
+  predicate: meaning_cn
+  value: 二次风压
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B02_SAF_PT_PV1.AV_13#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；单位推定 kPa（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995019
+  subject: TAG-B02-SCM-DPT-PV-AV-13
+  predicate: meaning_cn
+  value: 料层差压
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B02_SCM_DPT_PV.AV_13#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；单位推定 kPa（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995020
+  subject: TAG-B02-SET-AS-PV1-AV-13
+  predicate: meaning_cn
+  value: 排烟温度
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B02_SET_AS_PV1.AV_13#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；单位推定 ℃（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995021
+  subject: TAG-B02-STL-FT-PV1-AV-13
+  predicate: meaning_cn
+  value: 一减流量
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B02_STL_FT_PV1.AV_13#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；单位推定 t/h（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995022
+  subject: TAG-B03-BBT-AS-PV-AV-14
+  predicate: meaning_cn
+  value: 床温
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B03_BBT_AS_PV.AV_14#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02+B03）；单位推定 ℃（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995023
+  subject: TAG-B03-BFP-AS-PV-AV-14
+  predicate: meaning_cn
+  value: 炉膛负压
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B03_BFP_AS_PV.AV_14#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02+B03）；单位推定 Pa（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995024
+  subject: TAG-B03-BOC-AS-PV-AV-14
+  predicate: meaning_cn
+  value: 氧量
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B03_BOC_AS_PV.AV_14#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02+B03）；单位推定 %（rom meta 关键词规则）；对应 RTO 变量 B01_oxygen
+    | B02_oxygen | B03_oxygen（单位码 0/1，优化上限 4.466666666666666/4.5344444444444445/6.874444444444444/7.94）
+  conflicts_with: []
+- id: CLM-995025
+  subject: TAG-B03-BY11-AS-AM17-AV-14
+  predicate: meaning_cn
+  value: 吨煤产汽
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B03_BY11_AS_AM17.AV_14#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02+B03）；单位推定 t/t（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995026
+  subject: TAG-B03-CF-P3-PV-AV-14
+  predicate: meaning_cn
+  value: 给煤
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B03_CF_P3_PV.AV_14#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02+B03）；单位推定 t/h（rom meta 关键词规则）；对应 RTO 变量 B01_coal_feed
+    | B02_coal_feed | B03_coal_feed（单位码 0，优化上限 19.49111111111112/21.70111111111111/21.950000000000003/22.0/24.704444444444444）
+  conflicts_with: []
+- id: CLM-995027
+  subject: TAG-B03-FWP-AS-PV1-AV-14
+  predicate: meaning_cn
+  value: 给水压力
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B03_FWP_AS_PV1.AV_14#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02+B03）；单位推定 MPa（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995028
+  subject: TAG-B03-FWT-AS-PV1-AV-14
+  predicate: meaning_cn
+  value: 给水温度
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B03_FWT_AS_PV1.AV_14#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02+B03）；单位推定 ℃（rom meta 关键词规则）；对应 RTO 变量 B01_feedwater_temp
+    | B02_feedwater_temp | B03_feedwater_temp（单位码 0，优化上限 161.99444444444444/180.0/200.0/208.28777777777776/215.53）
+  conflicts_with: []
+- id: CLM-995029
+  subject: TAG-B03-MFW-P2-PV-AV-14
+  predicate: meaning_cn
+  value: 给水流量
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B03_MFW_P2_PV.AV_14#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02+B03）；单位推定 t/h（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995030
+  subject: TAG-B03-MSF-AS-PV-AV-14
+  predicate: meaning_cn
+  value: 主蒸汽流量
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B03_MSF_AS_PV.AV_14#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02+B03）；单位推定 t/h（rom meta 关键词规则）；对应 RTO 变量 B01_steam_flow
+    | B02_steam_flow | B03_steam_flow（单位码 0，优化上限 128.68444444444447/138.18/154.57/163.73555555555555）
+  conflicts_with: []
+- id: CLM-995031
+  subject: TAG-B03-MSP-AS-PV-AV-14
+  predicate: meaning_cn
+  value: 主蒸汽压力
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B03_MSP_AS_PV.AV_14#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02+B03）；单位推定 MPa（rom meta 关键词规则）；对应 RTO 变量 B01_main_steam_pressure
+    | B02_main_steam_pressure | B03_main_steam_pressure（单位码 0/5，优化上限 9.462222222222222/9.467777777777778/9.5/9.55）
+  conflicts_with: []
+- id: CLM-995032
+  subject: TAG-B03-NDL-AS-PV-AV-14
+  predicate: meaning_cn
+  value: 主蒸汽温度
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B03_NDL_AS_PV.AV_14#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02+B03）；单位推定 ℃（rom meta 关键词规则）；对应 RTO 变量 B01_main_steam_temp
+    | B02_main_steam_temp | B03_main_steam_temp（单位码 0，优化上限 539.7755555555555/542.7133333333334/544.2066666666666/554.2677777777777）
+  conflicts_with: []
+- id: CLM-995033
+  subject: TAG-B03-NDL-FT-PV1-AV-14
+  predicate: meaning_cn
+  value: 二减流量
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B03_NDL_FT_PV1.AV_14#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02+B03）；单位推定 t/h（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995034
+  subject: TAG-B03-NOX-AS-PV-AV-11
+  predicate: meaning_cn
+  value: 出口NOX
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B03_NOX_AS_PV.AV_11#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02+B03）；单位推定 mg/m3（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995035
+  subject: TAG-B03-OPT-PC-DK-AV-14
+  predicate: meaning_cn
+  value: 煤热值
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B03_OPT_PC_DK.AV_14#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02+B03）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995036
+  subject: TAG-B03-OPT-PC-NG1-AV-14
+  predicate: meaning_cn
+  value: 效率
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B03_OPT_PC_NG1.AV_14#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02+B03）；单位推定 %（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995037
+  subject: TAG-B03-PAF-FT-PV-AV-14
+  predicate: meaning_cn
+  value: 一次风
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B03_PAF_FT_PV.AV_14#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02+B03）；单位推定 km3/h（rom meta 关键词规则）；对应 RTO 变量 B01_primary_air_flow
+    | B02_primary_air_flow | B03_primary_air_flow（单位码 0，优化上限 67.18333333333334/68.0/68.08/70.0/71.0911111111111）
+  conflicts_with: []
+- id: CLM-995038
+  subject: TAG-B03-SAF-P3-PV-AV-14
+  predicate: meaning_cn
+  value: 二次风
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B03_SAF_P3_PV.AV_14#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/）；单位推定 km3/h（rom meta 关键词规则）；对应 RTO 变量 B01_secondary_air_flow
+    | B02_secondary_air_flow | B03_secondary_air_flow（单位码 0，优化上限 44.07888888888888/67.57777777777778/68.0/83.0）
+  conflicts_with: []
+- id: CLM-995039
+  subject: TAG-B03-SAF-PT-PV1-AV-14
+  predicate: meaning_cn
+  value: 二次风压
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B03_SAF_PT_PV1.AV_14#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02+B03）；单位推定 kPa（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995040
+  subject: TAG-B03-SCM-DPT-PV-AV-14
+  predicate: meaning_cn
+  value: 炉膛差压
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B03_SCM_DPT_PV.AV_14#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02+B03）；单位推定 kPa（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995041
+  subject: TAG-B03-SCM-PT-PV-AV-14
+  predicate: meaning_cn
+  value: 料层差压
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B03_SCM_PT_PV.AV_14#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02+B03）；单位推定 kPa（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995042
+  subject: TAG-B03-SET-AS-PV1-AV-14
+  predicate: meaning_cn
+  value: 排烟温度
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B03_SET_AS_PV1.AV_14#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02+B03）；单位推定 ℃（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995043
+  subject: TAG-B03-STL-FT-PV1-AV-14
+  predicate: meaning_cn
+  value: 一减流量
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=B03_STL_FT_PV1.AV_14#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02+B03）；单位推定 t/h（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995044
+  subject: TAG-CHS-MSP-P1-PV-AV-13
+  predicate: meaning_cn
+  value: 母管压力
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=CHS_MSP_P1_PV.AV_13#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；单位推定 MPa（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995045
+  subject: TAG-CHS-MSP-P1-PV-AV-14
+  predicate: meaning_cn
+  value: 母管压力
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv#tag=CHS_MSP_P1_PV.AV_14#
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 训练时序工作表第 2 行的中文含义（训练时序/B01+B02）；单位推定 MPa（rom meta 关键词规则）；未在 RTO 变量表里找到同名中文，可能该量未进优化
+  conflicts_with: []
+- id: CLM-995046
+  subject: PLT-FCJ
+  predicate: note_text
+  value: DCS 位号三角对账（45 个位号）：中文含义 45 个已由训练时序第 2 行给出；单位 43 个可推定（ROM 训练脚本 cfb_variable_meta.py
+    的语义单位 + 关键词规则）；16 个能与 RTO 变量一一对上（并带 OptValidLower/Upper）。因此 Q2 的“名称/含义/单位/量程”需求只剩：仪表量程（4-20mA
+    对应区间）、主蒸汽/其他压力量的表压/绝压口径、以及位号与 DCS 点表地址的原始对应
+  unit: ''
+  mode: null
+  source: SRC-154
+  locator: kb/registry/tag_mapping.csv
+  confidence: B
+  status: 采用
+  extracted_by: 脚本
+  note: 单位来源：ROM_Model_Builder/scripts/rom_impl/cfb_variable_meta.py（本机，非现场点表）；训练表本身没有单位
+  conflicts_with: []

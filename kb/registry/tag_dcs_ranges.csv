@@ -1,0 +1,46 @@
+﻿tag,base,entity,meaning_cn,dcs_pn,dcs_desc,point_type,station,dcs_unit,dcs_unit_norm,range_lo,range_hi,rom_unit_hint,unit_agree,measured_min,measured_max,range_covers_measured,note
+B02_BBT_AS_PV.AV_13#,B02_BBT_AS_PV,TAG-B02-BBT-AS-PV-AV-13,床温,,,,,,,,,℃,,,,,点表无此点名（点表只覆盖 3# 炉本体 + 母管/汽机/双减）
+B02_BFP_AS_PV.AV_13#,B02_BFP_AS_PV,TAG-B02-BFP-AS-PV-AV-13,炉膛负压,,,,,,,,,Pa,,,,,点表无此点名（点表只覆盖 3# 炉本体 + 母管/汽机/双减）
+B02_BOC_AS_PV.AV_13#,B02_BOC_AS_PV,TAG-B02-BOC-AS-PV-AV-13,氧量,,,,,,,,,%,,2.1213,8.0693,,点表无此点名（点表只覆盖 3# 炉本体 + 母管/汽机/双减）
+B02_CF_MH_YCQ.AV_13#,B02_CF_MH_YCQ,TAG-B02-CF-MH-YCQ-AV-13,吨煤产汽,,,,,,,,,t/t,,,,,点表无此点名（点表只覆盖 3# 炉本体 + 母管/汽机/双减）
+B02_CF_P3_PV.AV_13#,B02_CF_P3_PV,TAG-B02-CF-P3-PV-AV-13,给煤,,,,,,,,,t/h,,4.9547,21.2978,,点表无此点名（点表只覆盖 3# 炉本体 + 母管/汽机/双减）
+B02_FWP_AS_PV1.AV_13#,B02_FWP_AS_PV1,TAG-B02-FWP-AS-PV1-AV-13,给水压力,,,,,,,,,MPa,,,,,点表无此点名（点表只覆盖 3# 炉本体 + 母管/汽机/双减）
+B02_FWT_AS_PV1.AV_13#,B02_FWT_AS_PV1,TAG-B02-FWT-AS-PV1-AV-13,给水温度,,,,,,,,,℃,,160.069,163.282,,点表无此点名（点表只覆盖 3# 炉本体 + 母管/汽机/双减）
+B02_MFW_P2_PV.AV_13#,B02_MFW_P2_PV,TAG-B02-MFW-P2-PV-AV-13,给水流量,,,,,,,,,t/h,,,,,点表无此点名（点表只覆盖 3# 炉本体 + 母管/汽机/双减）
+B02_MSF_AS_PV.AV_13#,B02_MSF_AS_PV,TAG-B02-MSF-AS-PV-AV-13,主蒸汽流量,B02_MSF_AS_PV,2#炉_主汽流量_辅助_测量值处理后,模拟量输入,10,%,%,0,200,t/h,否,43.7219,132.09,是,DCS 单位 % vs rom meta 提示 t/h
+B02_MSP_AS_PV.AV_13#,B02_MSP_AS_PV,TAG-B02-MSP-AS-PV-AV-13,主蒸汽压力,,,,,,,,,MPa,,8.8422,9.5015,,点表无此点名（点表只覆盖 3# 炉本体 + 母管/汽机/双减）
+B02_NDL_AS_PV.AV_13#,B02_NDL_AS_PV,TAG-B02-NDL-AS-PV-AV-13,主蒸汽温度,,,,,,,,,℃,,,,,点表无此点名（点表只覆盖 3# 炉本体 + 母管/汽机/双减）
+B02_NDL_FT_PV1.AV_13#,B02_NDL_FT_PV1,TAG-B02-NDL-FT-PV1-AV-13,二减流量,,,,,,,,,t/h,,,,,点表无此点名（点表只覆盖 3# 炉本体 + 母管/汽机/双减）
+B02_NOX_AS_PV.AV_11#,B02_NOX_AS_PV,TAG-B02-NOX-AS-PV-AV-11,出口NOX,,,,,,,,,mg/m3,,,,,点表无此点名（点表只覆盖 3# 炉本体 + 母管/汽机/双减）
+B02_OPT_PC_DK.AV_13#,B02_OPT_PC_DK,TAG-B02-OPT-PC-DK-AV-13,煤热值,,,,,,,,,,,,,,点表无此点名（点表只覆盖 3# 炉本体 + 母管/汽机/双减）
+B02_OPT_PC_NG1.AV_13#,B02_OPT_PC_NG1,TAG-B02-OPT-PC-NG1-AV-13,效率,B02_OPT_PC_NG1,2#炉_能耗_正平衡效率%,模拟量输入,10,%,%,0,100,%,是,,,,
+B02_PAF_FT_PV.AV_13#,B02_PAF_FT_PV,TAG-B02-PAF-FT-PV-AV-13,一次风,,,,,,,,,km3/h,,53.1874,64.7118,,点表无此点名（点表只覆盖 3# 炉本体 + 母管/汽机/双减）
+B02_SAF_P3_PV.AV_13#,B02_SAF_P3_PV,TAG-B02-SAF-P3-PV-AV-13,二次风,,,,,,,,,km3/h,,5.6428,65.9189,,点表无此点名（点表只覆盖 3# 炉本体 + 母管/汽机/双减）
+B02_SAF_PT_PV1.AV_13#,B02_SAF_PT_PV1,TAG-B02-SAF-PT-PV1-AV-13,二次风压,,,,,,,,,kPa,,,,,点表无此点名（点表只覆盖 3# 炉本体 + 母管/汽机/双减）
+B02_SCM_DPT_PV.AV_13#,B02_SCM_DPT_PV,TAG-B02-SCM-DPT-PV-AV-13,料层差压,,,,,,,,,kPa,,,,,点表无此点名（点表只覆盖 3# 炉本体 + 母管/汽机/双减）
+B02_SET_AS_PV1.AV_13#,B02_SET_AS_PV1,TAG-B02-SET-AS-PV1-AV-13,排烟温度,,,,,,,,,℃,,,,,点表无此点名（点表只覆盖 3# 炉本体 + 母管/汽机/双减）
+B02_STL_FT_PV1.AV_13#,B02_STL_FT_PV1,TAG-B02-STL-FT-PV1-AV-13,一减流量,,,,,,,,,t/h,,,,,点表无此点名（点表只覆盖 3# 炉本体 + 母管/汽机/双减）
+B03_BBT_AS_PV.AV_14#,B03_BBT_AS_PV,TAG-B03-BBT-AS-PV-AV-14,床温,B03_BBT_AS_PV,3#炉_床温_辅助_测量值处理后,模拟量输入,13,℃,℃,0,1200,℃,是,,,,
+B03_BFP_AS_PV.AV_14#,B03_BFP_AS_PV,TAG-B03-BFP-AS-PV-AV-14,炉膛负压,B03_BFP_AS_PV,3#炉_引风_炉膛负压_测量值处理后,模拟量输入,13,Pa,Pa,-3000,3000,Pa,是,,,,
+B03_BOC_AS_PV.AV_14#,B03_BOC_AS_PV,TAG-B03-BOC-AS-PV-AV-14,氧量,B03_BOC_AS_PV,3#炉_氧量_辅助_测量值处理后,模拟量输入,13,%,%,0,21,%,是,1.7797,4.8771,是,
+B03_BY11_AS_AM17.AV_14#,B03_BY11_AS_AM17,TAG-B03-BY11-AS-AM17-AV-14,吨煤产汽,B03_BY11_AS_AM17,3#炉_给煤_煤耗_吨煤产汽,模拟量输入,13,t,t,0,100,t/t,否,,,,DCS 单位 t vs rom meta 提示 t/t
+B03_CF_P3_PV.AV_14#,B03_CF_P3_PV,TAG-B03-CF-P3-PV-AV-14,给煤,B03_CF_P3_PV,3#炉_给煤调节_调节P3_调节量,模拟量设定/内部,13,,,0,100,t/h,否,11.0612,25.1233,是,点表无单位；rom meta 提示 t/h
+B03_FWP_AS_PV1.AV_14#,B03_FWP_AS_PV1,TAG-B03-FWP-AS-PV1-AV-14,给水压力,B03_FWP_AS_PV1,3#炉_给水_压力_测量值1,模拟量输入,23,MPa,MPa,0,25,MPa,是,,,,
+B03_FWT_AS_PV1.AV_14#,B03_FWT_AS_PV1,TAG-B03-FWT-AS-PV1-AV-14,给水温度,B03_FWT_AS_PV1,3#炉_给水_温度_测量值1,模拟量输入,23,℃,℃,0,400,℃,是,158.922,207.365,是,
+B03_MFW_P2_PV.AV_14#,B03_MFW_P2_PV,TAG-B03-MFW-P2-PV-AV-14,给水流量,B03_MFW_P2_PV,3#炉_主给水调节_调节P2_调节量,模拟量设定/内部,23,,,0,100,t/h,否,,,,点表无单位；rom meta 提示 t/h
+B03_MSF_AS_PV.AV_14#,B03_MSF_AS_PV,TAG-B03-MSF-AS-PV-AV-14,主蒸汽流量,B03_MSF_AS_PV,3#炉_主汽流量_辅助_测量值处理后,模拟量输入,13,t/h,t/h,0,16,t/h,是,82.0691,160.093,否,
+B03_MSP_AS_PV.AV_14#,B03_MSP_AS_PV,TAG-B03-MSP-AS-PV-AV-14,主蒸汽压力,B03_MSP_AS_PV,3#炉_主汽压力_辅助_测量值处理后,模拟量输入,13,MPa,MPa,0,16,MPa,是,8.9148,9.5007,是,
+B03_NDL_AS_PV.AV_14#,B03_NDL_AS_PV,TAG-B03-NDL-AS-PV-AV-14,主蒸汽温度,B03_NDL_AS_PV,3#炉_二级减温_主调_测量值处理后,模拟量输入,23,℃,℃,0,1200,℃,是,0,0,是,
+B03_NDL_FT_PV1.AV_14#,B03_NDL_FT_PV1,TAG-B03-NDL-FT-PV1-AV-14,二减流量,B03_NDL_FT_PV1,3#炉_二级减温_流量_测量值1,模拟量输入,23,t/h,t/h,0,50,t/h,是,,,,
+B03_NOX_AS_PV.AV_11#,B03_NOX_AS_PV,TAG-B03-NOX-AS-PV-AV-11,出口NOX,,,,,,,,,mg/m3,,,,,点表无此点名（点表只覆盖 3# 炉本体 + 母管/汽机/双减）
+B03_OPT_PC_DK.AV_14#,B03_OPT_PC_DK,TAG-B03-OPT-PC-DK-AV-14,煤热值,B03_OPT_PC_DK,3#炉_能耗_燃料基低位发热量,模拟量设定/内部,13,,,0,100,,,,,,
+B03_OPT_PC_NG1.AV_14#,B03_OPT_PC_NG1,TAG-B03-OPT-PC-NG1-AV-14,效率,B03_OPT_PC_NG1,3#炉_能耗_正平衡效率%,模拟量设定/内部,13,,,0,100,%,否,,,,点表无单位；rom meta 提示 %
+B03_PAF_FT_PV.AV_14#,B03_PAF_FT_PV,TAG-B03-PAF-FT-PV-AV-14,一次风,B03_PAF_FT_PV,3#炉_一次风_风量_测量值处理后,模拟量输入,13,Km3/h,km3/h,0,500,km3/h,是,51.7132,62.7011,是,
+B03_SAF_P3_PV.AV_14#,B03_SAF_P3_PV,TAG-B03-SAF-P3-PV-AV-14,二次风,B03_SAF_P3_PV,3#炉_二次风调节_调节P3_调节量,模拟量设定/内部,13,,,0,100,km3/h,否,17.2011,79.9999,是,点表无单位；rom meta 提示 km3/h
+B03_SAF_PT_PV1.AV_14#,B03_SAF_PT_PV1,TAG-B03-SAF-PT-PV1-AV-14,二次风压,B03_SAF_PT_PV1,3#炉_二次风_压力_测量值1,模拟量输入,13,Kpa,kPa,0,25,kPa,是,,,,
+B03_SCM_DPT_PV.AV_14#,B03_SCM_DPT_PV,TAG-B03-SCM-DPT-PV-AV-14,炉膛差压,B03_SCM_DPT_PV,3#炉_冷灰_炉膛差压_测量值处理后,模拟量输入,23,Kpa,kPa,0,25,kPa,是,,,,
+B03_SCM_PT_PV.AV_14#,B03_SCM_PT_PV,TAG-B03-SCM-PT-PV-AV-14,料层差压,B03_SCM_PT_PV,3#炉_冷渣_风室压力_测量值处理后,模拟量输入,23,Kpa,kPa,0,25,kPa,是,,,,
+B03_SET_AS_PV1.AV_14#,B03_SET_AS_PV1,TAG-B03-SET-AS-PV1-AV-14,排烟温度,B03_SET_AS_PV1,3#炉_排烟温度_辅助_测量值1,模拟量输入,23,℃,℃,0,400,℃,是,,,,
+B03_STL_FT_PV1.AV_14#,B03_STL_FT_PV1,TAG-B03-STL-FT-PV1-AV-14,一减流量,B03_STL_FT_PV1,3#炉_一级减温_流量_测量值1,模拟量输入,23,t/h,t/h,0,50,t/h,是,,,,
+CHS_MSP_P1_PV.AV_13#,CHS_MSP_P1_PV,TAG-CHS-MSP-P1-PV-AV-13,母管压力,CHS_MSP_P1_PV,母管_蒸汽压力_回路_测量值处理后,模拟量输入,10,MPa,MPa,0,16,MPa,是,,,,
+CHS_MSP_P1_PV.AV_14#,CHS_MSP_P1_PV,TAG-CHS-MSP-P1-PV-AV-14,母管压力,CHS_MSP_P1_PV,母管_蒸汽压力_回路_测量值处理后,模拟量输入,10,MPa,MPa,0,16,MPa,是,,,,

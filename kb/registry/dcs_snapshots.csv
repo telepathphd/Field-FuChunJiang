@@ -1832,3 +1832,385 @@ SRC-090,BLR-02,燃烧,2#-case_140,§1 新增 6 组工况（case 矩阵）,,140,f
 SRC-090,BLR-02,燃烧,2#-case_140,§1 新增 6 组工况（case 矩阵）,,140,fans_and_air.id_fan_and_baghouse.id_fan_inlet_draft_kPa,-5.1,kPa
 SRC-090,BLR-02,燃烧,2#-case_140,§1 新增 6 组工况（case 矩阵）,,140,fans_and_air.id_fan_and_baghouse.id_fan_current_A,42.8,A
 SRC-090,BLR-02,燃烧,2#-case_140,§1 新增 6 组工况（case 矩阵）,,140,fans_and_air.id_fan_and_baghouse.id_fan_freq_Hz,48.1,Hz
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,demin.inlet_valve_upper,-0.1,%
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,demin.inlet_valve_upper,-0.1,%
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,demin.inlet_valve_upper,-0.1,%
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,demin.inlet_valve_upper,-0.0,%
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,demin.inlet_valve_upper,-0.1,%
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,demin.inlet_valve_upper,-0.1,%
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,demin.inlet_valve_upper,-0.1,%
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,demin.inlet_valve_upper,-0.1,%
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,demin.inlet_valve_upper,-0.0,%
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,demin.inlet_valve_upper,-0.1,%
+SRC-082,BLR-01,低温省煤器,le_240103_130,10.21 运行参数/24.1.3-130低省.jpg,2024-01-03 13:00:18,,demin.inlet_valve_upper,-0.2,%
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,demin.inlet_valve_lower,0.0,%
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,demin.inlet_valve_lower,0.0,%
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,demin.inlet_valve_lower,0.0,%
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,demin.inlet_valve_lower,0.0,%
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,demin.inlet_valve_lower,0.0,%
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,demin.inlet_valve_lower,0.0,%
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,demin.inlet_valve_lower,0.0,%
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,demin.inlet_valve_lower,0.0,%
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,demin.inlet_valve_lower,0.0,%
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,demin.inlet_valve_lower,0.0,%
+SRC-082,BLR-01,低温省煤器,le_240103_130,10.21 运行参数/24.1.3-130低省.jpg,2024-01-03 13:00:18,,demin.inlet_valve_lower,0.0,%
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,demin.inlet_temp,19.1,℃
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,demin.inlet_temp,16.9,℃
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,demin.inlet_temp,26.2,℃
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,demin.inlet_temp,26.1,℃
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,demin.inlet_temp,25.9,℃
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,demin.inlet_temp,20.2,℃
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,demin.inlet_temp,19.1,℃
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,demin.inlet_temp,20.5,℃
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,demin.inlet_temp,27.3,℃
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,demin.inlet_temp,21.8,℃
+SRC-082,BLR-01,低温省煤器,le_240103_130,10.21 运行参数/24.1.3-130低省.jpg,2024-01-03 13:00:18,,demin.inlet_temp,9.5,℃
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,demin.inlet_flow,3.34,t/h
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,demin.inlet_flow,3.36,t/h
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,demin.inlet_flow,3.32,t/h
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,demin.inlet_flow,3.32,t/h
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,demin.inlet_flow,3.32,t/h
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,demin.inlet_flow,3.34,t/h
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,demin.inlet_flow,3.35,t/h
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,demin.inlet_flow,3.34,t/h
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,demin.inlet_flow,3.31,t/h
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,demin.inlet_flow,3.33,t/h
+SRC-082,BLR-01,低温省煤器,le_240103_130,10.21 运行参数/24.1.3-130低省.jpg,2024-01-03 13:00:18,,demin.inlet_flow,0.00,t/h
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,demin.cumulative_flow,38795.0,
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,demin.cumulative_flow,38789.0,
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,demin.cumulative_flow,38807.0,
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,demin.cumulative_flow,38808.0,
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,demin.cumulative_flow,38808.0,
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,demin.cumulative_flow,38951.0,
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,demin.cumulative_flow,38948.0,
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,demin.cumulative_flow,39108.0,
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,demin.cumulative_flow,39449.0,
+SRC-082,BLR-01,低温省煤器,le_240103_130,10.21 运行参数/24.1.3-130低省.jpg,2024-01-03 13:00:18,,demin.cumulative_flow,47048.0,
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,booster.upper_pct,-5.0,%
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,booster.upper_pct,-5.0,%
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,booster.upper_pct,-5.0,%
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,booster.upper_pct,-5.0,%
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,booster.upper_pct,-5.0,%
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,booster.upper_pct,-5.0,%
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,booster.upper_pct,-5.0,%
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,booster.upper_pct,-5.0,%
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,booster.upper_pct,-5.0,%
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,booster.upper_pct,-5.0,%
+SRC-082,BLR-01,低温省煤器,le_240103_130,10.21 运行参数/24.1.3-130低省.jpg,2024-01-03 13:00:18,,booster.upper_pct,-5.0,%
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,booster.frequency,25.0,Hz
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,booster.frequency,25.0,Hz
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,booster.frequency,25.0,Hz
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,booster.frequency,25.0,Hz
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,booster.frequency,25.0,Hz
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,booster.frequency,25.0,Hz
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,booster.frequency,25.0,Hz
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,booster.frequency,25.0,Hz
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,booster.frequency,25.0,Hz
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,booster.frequency,25.0,Hz
+SRC-082,BLR-01,低温省煤器,le_240103_130,10.21 运行参数/24.1.3-130低省.jpg,2024-01-03 13:00:18,,booster.frequency,25.0,Hz
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,booster.current,-1.4,A
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,booster.current,-1.4,A
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,booster.current,-1.4,A
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,booster.current,-1.4,A
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,booster.current,-1.4,A
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,booster.current,-1.4,A
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,booster.current,-1.4,A
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,booster.current,-1.4,A
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,booster.current,-1.4,A
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,booster.current,-1.4,A
+SRC-082,BLR-01,低温省煤器,le_240103_130,10.21 运行参数/24.1.3-130低省.jpg,2024-01-03 13:00:18,,booster.current,-1.4,A
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,economizer.water_in_temp,19.6,℃
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,economizer.water_in_temp,17.2,℃
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,economizer.water_in_temp,20.0,℃
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,economizer.water_in_temp,20.0,℃
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,economizer.water_in_temp,20.0,℃
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,economizer.water_in_temp,20.2,℃
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,economizer.water_in_temp,19.9,℃
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,economizer.water_in_temp,21.3,℃
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,economizer.water_in_temp,23.7,℃
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,economizer.water_in_temp,23.5,℃
+SRC-082,BLR-01,低温省煤器,le_240103_130,10.21 运行参数/24.1.3-130低省.jpg,2024-01-03 13:00:18,,economizer.water_in_temp,36.1,℃
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,economizer.water_in_pressure,0.07,MPa
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,economizer.water_in_pressure,0.07,MPa
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,economizer.water_in_pressure,0.07,MPa
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,economizer.water_in_pressure,0.07,MPa
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,economizer.water_in_pressure,0.07,MPa
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,economizer.water_in_pressure,0.07,MPa
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,economizer.water_in_pressure,0.07,MPa
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,economizer.water_in_pressure,0.07,MPa
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,economizer.water_in_pressure,0.07,MPa
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,economizer.water_in_pressure,0.07,MPa
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,economizer.top_temp,121.1,℃
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,economizer.top_temp,122.8,℃
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,economizer.top_temp,127.4,℃
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,economizer.top_temp,126.7,℃
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,economizer.top_temp,128.1,℃
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,economizer.top_temp,125.8,℃
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,economizer.top_temp,123.1,℃
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,economizer.top_temp,124.4,℃
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,economizer.top_temp,132.2,℃
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,economizer.top_temp,136.6,℃
+SRC-082,BLR-01,低温省煤器,le_240103_130,10.21 运行参数/24.1.3-130低省.jpg,2024-01-03 13:00:18,,economizer.top_temp,140.4,℃
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,economizer.top_pressure,0.40,kPa
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,economizer.top_pressure,0.42,kPa
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,economizer.top_pressure,0.45,kPa
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,economizer.top_pressure,0.48,kPa
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,economizer.top_pressure,0.54,kPa
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,economizer.top_pressure,0.43,kPa
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,economizer.top_pressure,0.43,kPa
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,economizer.top_pressure,0.46,kPa
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,economizer.top_pressure,0.48,kPa
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,economizer.top_pressure,0.52,kPa
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,economizer.right_temp_1,121.1,℃
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,economizer.right_temp_1,122.2,℃
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,economizer.right_temp_1,126.9,℃
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,economizer.right_temp_1,126.9,℃
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,economizer.right_temp_1,127.5,℃
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,economizer.right_temp_1,125.3,℃
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,economizer.right_temp_1,122.5,℃
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,economizer.right_temp_1,123.9,℃
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,economizer.right_temp_1,131.8,℃
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,economizer.right_temp_1,135.8,℃
+SRC-082,BLR-01,低温省煤器,le_240103_130,10.21 运行参数/24.1.3-130低省.jpg,2024-01-03 13:00:18,,economizer.right_temp_1,139.1,℃
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,economizer.right_temp_2,121.1,℃
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,economizer.right_temp_2,122.4,℃
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,economizer.right_temp_2,126.9,℃
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,economizer.right_temp_2,126.6,℃
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,economizer.right_temp_2,127.3,℃
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,economizer.right_temp_2,125.4,℃
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,economizer.right_temp_2,122.6,℃
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,economizer.right_temp_2,123.8,℃
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,economizer.right_temp_2,131.7,℃
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,economizer.right_temp_2,135.9,℃
+SRC-082,BLR-01,低温省煤器,le_240103_130,10.21 运行参数/24.1.3-130低省.jpg,2024-01-03 13:00:18,,economizer.right_temp_2,139.1,℃
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,economizer.water_out_temp,22.4,℃
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,economizer.water_out_temp,18.3,℃
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,economizer.water_out_temp,41.3,℃
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,economizer.water_out_temp,41.6,℃
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,economizer.water_out_temp,41.5,℃
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,economizer.water_out_temp,20.5,℃
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,economizer.water_out_temp,19.5,℃
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,economizer.water_out_temp,22.0,℃
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,economizer.water_out_temp,38.4,℃
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,economizer.water_out_temp,24.1,℃
+SRC-082,BLR-01,低温省煤器,le_240103_130,10.21 运行参数/24.1.3-130低省.jpg,2024-01-03 13:00:18,,economizer.water_out_temp,64.9,℃
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,economizer.water_out_pressure,-0.00,MPa
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,economizer.water_out_pressure,-0.00,MPa
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,economizer.water_out_pressure,-0.00,MPa
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,economizer.water_out_pressure,-0.00,MPa
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,economizer.water_out_pressure,-0.00,MPa
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,economizer.water_out_pressure,-0.00,MPa
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,economizer.water_out_pressure,-0.00,MPa
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,economizer.water_out_pressure,-0.00,MPa
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,economizer.water_out_pressure,-0.00,MPa
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,economizer.water_out_pressure,-0.00,MPa
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,recirculation.valve_upper,0.2,%
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,recirculation.valve_upper,0.2,%
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,recirculation.valve_upper,0.2,%
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,recirculation.valve_upper,0.2,%
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,recirculation.valve_upper,0.2,%
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,recirculation.valve_upper,0.2,%
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,recirculation.valve_upper,0.2,%
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,recirculation.valve_upper,0.2,%
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,recirculation.valve_upper,0.2,%
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,recirculation.valve_upper,0.2,%
+SRC-082,BLR-01,低温省煤器,le_240103_130,10.21 运行参数/24.1.3-130低省.jpg,2024-01-03 13:00:18,,recirculation.valve_upper,0.2,%
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,recirculation.valve_lower,0.0,%
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,recirculation.valve_lower,0.0,%
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,recirculation.valve_lower,0.0,%
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,recirculation.valve_lower,0.0,%
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,recirculation.valve_lower,0.0,%
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,recirculation.valve_lower,0.0,%
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,recirculation.valve_lower,0.0,%
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,recirculation.valve_lower,0.0,%
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,recirculation.valve_lower,0.0,%
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,recirculation.valve_lower,0.0,%
+SRC-082,BLR-01,低温省煤器,le_240103_130,10.21 运行参数/24.1.3-130低省.jpg,2024-01-03 13:00:18,,recirculation.valve_lower,0.0,%
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,tank.temp,39.7,℃
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,tank.temp,39.5,℃
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,tank.temp,39.8,℃
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,tank.temp,39.8,℃
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,tank.temp,39.9,℃
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,tank.temp,39.7,℃
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,tank.temp,39.5,℃
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,tank.temp,39.6,℃
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,tank.temp,39.5,℃
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,tank.temp,39.5,℃
+SRC-082,BLR-01,低温省煤器,le_240103_130,10.21 运行参数/24.1.3-130低省.jpg,2024-01-03 13:00:18,,tank.temp,89.7,℃
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,tank.level_left,6588.0,mm
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,tank.level_left,6586.5,mm
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,tank.level_left,6591.2,mm
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,tank.level_left,6591.2,mm
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,tank.level_left,6591.2,mm
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,tank.level_left,6568.3,mm
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,tank.level_left,6567.1,mm
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,tank.level_left,6568.0,mm
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,tank.level_left,6591.9,mm
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,tank.level_left,6569.2,mm
+SRC-082,BLR-01,低温省煤器,le_240103_130,10.21 运行参数/24.1.3-130低省.jpg,2024-01-03 13:00:18,,tank.level_left,6621.5,mm
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,tank.level_right,3486.7,mm
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,tank.level_right,3484.8,mm
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,tank.level_right,3491.8,mm
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,tank.level_right,3491.9,mm
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,tank.level_right,3491.8,mm
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,tank.level_right,3486.7,mm
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,tank.level_right,3485.2,mm
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,tank.level_right,3486.4,mm
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,tank.level_right,3492.5,mm
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,tank.level_right,3487.8,mm
+SRC-082,BLR-01,低温省煤器,le_240103_130,10.21 运行参数/24.1.3-130低省.jpg,2024-01-03 13:00:18,,tank.level_right,3480.3,mm
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,tank.pump_stop_level_display,0,
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,tank.pump_stop_level_display,0,
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,tank.pump_stop_level_display,0,
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,tank.pump_stop_level_display,0,
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,tank.pump_stop_level_display,0,
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,tank.pump_stop_level_display,0,
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,tank.pump_stop_level_display,0,
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,tank.pump_stop_level_display,0,
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,tank.pump_stop_level_display,0,
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,tank.pump_stop_level_display,3488,
+SRC-082,BLR-01,低温省煤器,le_240103_130,10.21 运行参数/24.1.3-130低省.jpg,2024-01-03 13:00:18,,tank.pump_stop_level_display,0,
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,hot_water.pump_1_current,0.3,A
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,hot_water.pump_1_current,0.3,A
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,hot_water.pump_1_current,0.3,A
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,hot_water.pump_1_current,0.3,A
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,hot_water.pump_1_current,0.3,A
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,hot_water.pump_1_current,0.3,A
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,hot_water.pump_1_current,0.3,A
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,hot_water.pump_1_current,0.3,A
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,hot_water.pump_1_current,0.3,A
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,hot_water.pump_1_current,0.3,A
+SRC-082,BLR-01,低温省煤器,le_240103_130,10.21 运行参数/24.1.3-130低省.jpg,2024-01-03 13:00:18,,hot_water.pump_1_current,0.3,A
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,hot_water.pump_2_current,0.3,A
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,hot_water.pump_2_current,0.3,A
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,hot_water.pump_2_current,0.3,A
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,hot_water.pump_2_current,0.3,A
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,hot_water.pump_2_current,0.3,A
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,hot_water.pump_2_current,0.3,A
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,hot_water.pump_2_current,0.3,A
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,hot_water.pump_2_current,0.3,A
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,hot_water.pump_2_current,0.4,A
+SRC-082,BLR-01,低温省煤器,le_1102_129,10.21 运行参数/11.2-129低省.jpg,2023-11-02 09:48:20,,hot_water.pump_2_current,0.3,A
+SRC-082,BLR-01,低温省煤器,le_240103_130,10.21 运行参数/24.1.3-130低省.jpg,2024-01-03 13:00:18,,hot_water.pump_2_current,0.3,A
+SRC-082,BLR-01,低温省煤器,le_1022_120,10.21 运行参数/10.22-120低省.jpg,2023-10-22 10:37:26,,hot_water.header_pressure,0.21,MPa
+SRC-082,BLR-01,低温省煤器,le_1022_125,10.21 运行参数/10.22-125低省.jpg,2023-10-22 08:50:06,,hot_water.header_pressure,0.21,MPa
+SRC-082,BLR-01,低温省煤器,le_1022_130,10.21 运行参数/10.22-130低省.jpg,2023-10-22 14:12:54,,hot_water.header_pressure,0.21,MPa
+SRC-082,BLR-01,低温省煤器,le_1022_135,10.21 运行参数/10.22-135低省.jpg,2023-10-22 14:24:02,,hot_water.header_pressure,0.20,MPa
+SRC-082,BLR-01,低温省煤器,le_1022_141,10.21 运行参数/10.22-141低省.jpg,2023-10-22 14:32:14,,hot_water.header_pressure,0.21,MPa
+SRC-082,BLR-01,低温省煤器,le_1024_125,10.21 运行参数/10.24-125低省.jpg,2023-10-24 09:15:23,,hot_water.header_pressure,0.22,MPa
+SRC-082,BLR-01,低温省煤器,le_1024_129,10.21 运行参数/10.24-129低省.jpg,2023-10-24 08:28:19,,hot_water.header_pressure,0.21,MPa
+SRC-082,BLR-01,低温省煤器,le_1026_129,10.21 运行参数/10.26-129低省.jpg,2023-10-26 08:25:46,,hot_water.header_pressure,0.21,MPa
+SRC-082,BLR-01,低温省煤器,le_1030_136,10.21 运行参数/10.30-136低省.jpg,2023-10-30 14:40:34,,hot_water.header_pressure,0.21,MPa
+SRC-082,BLR-01,低温省煤器,le_240103_130,10.21 运行参数/24.1.3-130低省.jpg,2024-01-03 13:00:18,,hot_water.header_pressure,0.21,MPa
+SRC-084,BLR-03,脱硫,fgd_tower_130,130T/给水200℃ 130负荷脱硫.png,,,tower.ph,5.58,
+SRC-084,BLR-03,脱硫,fgd_tower_150,150T/3#炉150 脱硫.png,,,tower.ph,5.55,
+SRC-084,BLR-03,脱硫,fgd_tower_150_photo,150T/192054f259a4c38491d5a8286c88f96.jpg,2023-08-12 11:14:06,,tower.ph,5.52,
+SRC-084,BLR-03,脱硫,fgd_tower_130,130T/给水200℃ 130负荷脱硫.png,,,tower.density,1125.23,
+SRC-084,BLR-03,脱硫,fgd_tower_150,150T/3#炉150 脱硫.png,,,tower.density,1206.38,
+SRC-084,BLR-03,脱硫,fgd_tower_150_photo,150T/192054f259a4c38491d5a8286c88f96.jpg,2023-08-12 11:14:06,,tower.density,1186,kg/m3
+SRC-084,BLR-03,脱硫,fgd_tower_130,130T/给水200℃ 130负荷脱硫.png,,,demister.differential_pressure,37.96,MPa
+SRC-084,BLR-03,脱硫,fgd_tower_150,150T/3#炉150 脱硫.png,,,demister.differential_pressure,54.82,MPa
+SRC-084,BLR-03,脱硫,fgd_tower_150_photo,150T/192054f259a4c38491d5a8286c88f96.jpg,2023-08-12 11:14:06,,demister.differential_pressure,49.06,Pa
+SRC-084,BLR-03,脱硫,fgd_tower_130,130T/给水200℃ 130负荷脱硫.png,,,wash_water.pressure,160.550,kPa
+SRC-084,BLR-03,脱硫,fgd_tower_150,150T/3#炉150 脱硫.png,,,wash_water.pressure,-12.470,kPa
+SRC-084,BLR-03,脱硫,fgd_tower_150_photo,150T/192054f259a4c38491d5a8286c88f96.jpg,2023-08-12 11:14:06,,wash_water.pressure,156.453,MPa
+SRC-084,BLR-03,脱硫,fgd_tower_130,130T/给水200℃ 130负荷脱硫.png,,,recirculation.pump_a_current,134.7,A
+SRC-084,BLR-03,脱硫,fgd_tower_150,150T/3#炉150 脱硫.png,,,recirculation.pump_a_current,165.6,A
+SRC-084,BLR-03,脱硫,fgd_tower_150_photo,150T/192054f259a4c38491d5a8286c88f96.jpg,2023-08-12 11:14:06,,recirculation.pump_a_current,162.5,A
+SRC-084,BLR-03,脱硫,fgd_tower_130,130T/给水200℃ 130负荷脱硫.png,,,recirculation.pump_b_current,185.4,A
+SRC-084,BLR-03,脱硫,fgd_tower_150,150T/3#炉150 脱硫.png,,,recirculation.pump_b_current,-1.1,A
+SRC-084,BLR-03,脱硫,fgd_tower_150_photo,150T/192054f259a4c38491d5a8286c88f96.jpg,2023-08-12 11:14:06,,recirculation.pump_b_current,-1.2,A
+SRC-084,BLR-03,脱硫,fgd_tower_130,130T/给水200℃ 130负荷脱硫.png,,,recirculation.pump_c_current,-0.3,A
+SRC-084,BLR-03,脱硫,fgd_tower_150,150T/3#炉150 脱硫.png,,,recirculation.pump_c_current,188.1,A
+SRC-084,BLR-03,脱硫,fgd_tower_150_photo,150T/192054f259a4c38491d5a8286c88f96.jpg,2023-08-12 11:14:06,,recirculation.pump_c_current,171.8,A
+SRC-084,BLR-03,脱硫,fgd_tower_130,130T/给水200℃ 130负荷脱硫.png,,,recirculation.pump_d_current,187.4,A
+SRC-084,BLR-03,脱硫,fgd_tower_150,150T/3#炉150 脱硫.png,,,recirculation.pump_d_current,175.8,A
+SRC-084,BLR-03,脱硫,fgd_tower_150_photo,150T/192054f259a4c38491d5a8286c88f96.jpg,2023-08-12 11:14:06,,recirculation.pump_d_current,-0.3,A
+SRC-084,BLR-03,脱硫,fgd_tower_130,130T/给水200℃ 130负荷脱硫.png,,,tower.left_temp_1,131.42,℃
+SRC-084,BLR-03,脱硫,fgd_tower_150,150T/3#炉150 脱硫.png,,,tower.left_temp_1,135.89,℃
+SRC-084,BLR-03,脱硫,fgd_tower_150_photo,150T/192054f259a4c38491d5a8286c88f96.jpg,2023-08-12 11:14:06,,tower.left_temp_1,149.5,℃
+SRC-084,BLR-03,脱硫,fgd_tower_130,130T/给水200℃ 130负荷脱硫.png,,,tower.left_temp_2,-166.46,℃
+SRC-084,BLR-03,脱硫,fgd_tower_150,150T/3#炉150 脱硫.png,,,tower.left_temp_2,136.88,℃
+SRC-084,BLR-03,脱硫,fgd_tower_150_photo,150T/192054f259a4c38491d5a8286c88f96.jpg,2023-08-12 11:14:06,,tower.left_temp_2,150.6,℃
+SRC-084,BLR-03,脱硫,fgd_tower_130,130T/给水200℃ 130负荷脱硫.png,,,seal_water.temp,15.8,℃
+SRC-084,BLR-03,脱硫,fgd_tower_150,150T/3#炉150 脱硫.png,,,seal_water.temp,26.8,℃
+SRC-084,BLR-03,脱硫,fgd_tower_150_photo,150T/192054f259a4c38491d5a8286c88f96.jpg,2023-08-12 11:14:06,,seal_water.temp,32.9,℃
+SRC-084,BLR-03,脱硫,fgd_tower_130,130T/给水200℃ 130负荷脱硫.png,,,tower.level_1,7.870,mm
+SRC-084,BLR-03,脱硫,fgd_tower_150,150T/3#炉150 脱硫.png,,,tower.level_1,7.480,mm
+SRC-084,BLR-03,脱硫,fgd_tower_130,130T/给水200℃ 130负荷脱硫.png,,,tower.level_2,7.820,mm
+SRC-084,BLR-03,脱硫,fgd_tower_150,150T/3#炉150 脱硫.png,,,tower.level_2,7.390,mm
+SRC-084,BLR-03,脱硫,fgd_tower_150_photo,150T/192054f259a4c38491d5a8286c88f96.jpg,2023-08-12 11:14:06,,tower.level_1,7.41,m
+SRC-084,BLR-03,脱硫,fgd_tower_150_photo,150T/192054f259a4c38491d5a8286c88f96.jpg,2023-08-12 11:14:06,,tower.level_2,7.30,m
+SRC-084,BLR-03,脱硫,fgd_tower_130,130T/给水200℃ 130负荷脱硫.png,,,slurry.feed_valve_pct,98.2,%
+SRC-084,BLR-03,脱硫,fgd_tower_150,150T/3#炉150 脱硫.png,,,slurry.feed_valve_pct,49.3,%
+SRC-084,BLR-03,脱硫,fgd_tower_150_photo,150T/192054f259a4c38491d5a8286c88f96.jpg,2023-08-12 11:14:06,,slurry.feed_valve_pct,49.4,%
+SRC-084,BLR-03,脱硫,fgd_tower_130,130T/给水200℃ 130负荷脱硫.png,,,slurry.feed_flow,1.67,t/h
+SRC-084,BLR-03,脱硫,fgd_tower_150,150T/3#炉150 脱硫.png,,,slurry.feed_flow,1.05,t/h
+SRC-084,BLR-03,脱硫,fgd_tower_150_photo,150T/192054f259a4c38491d5a8286c88f96.jpg,2023-08-12 11:14:06,,slurry.feed_flow,0.89,m3/h
+SRC-084,BLR-03,脱硫,fgd_tower_130,130T/给水200℃ 130负荷脱硫.png,,,slurry.feed_total,1.67,t
+SRC-084,BLR-03,脱硫,fgd_tower_150,150T/3#炉150 脱硫.png,,,slurry.feed_total,1.05,t
+SRC-084,BLR-03,脱硫,fgd_tower_150_photo,150T/192054f259a4c38491d5a8286c88f96.jpg,2023-08-12 11:14:06,,slurry.feed_total,7470,t
+SRC-084,BLR-03,脱硫,fgd_tower_130,130T/给水200℃ 130负荷脱硫.png,,,oxidation.air_temp,18.0,℃
+SRC-084,BLR-03,脱硫,fgd_tower_150,150T/3#炉150 脱硫.png,,,oxidation.air_temp,31.6,℃
+SRC-084,BLR-03,脱硫,fgd_tower_150_photo,150T/192054f259a4c38491d5a8286c88f96.jpg,2023-08-12 11:14:06,,oxidation.air_temp,38.7,℃
+SRC-084,BLR-03,脱硫,fgd_tower_130,130T/给水200℃ 130负荷脱硫.png,,,oxidation.air_pressure,52.81,MPa
+SRC-084,BLR-03,脱硫,fgd_tower_150,150T/3#炉150 脱硫.png,,,oxidation.air_pressure,48.41,MPa
+SRC-084,BLR-03,脱硫,fgd_tower_150_photo,150T/192054f259a4c38491d5a8286c88f96.jpg,2023-08-12 11:14:06,,oxidation.air_pressure,47.48,kPa
+SRC-084,BLR-03,脱硫,fgd_tower_150_photo,150T/192054f259a4c38491d5a8286c88f96.jpg,2023-08-12 11:14:06,,oxidation.fan_b_current,36.6,A
+SRC-084,BLR-03,脱硫,fgd_tower_150_photo,150T/192054f259a4c38491d5a8286c88f96.jpg,2023-08-12 11:14:06,,oxidation.fan_c_current,35.6,A
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,compressed_air.pressure,0.52,MPa
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,compressed_air.pressure,0.43,MPa
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,boiler_1.oxygen,2.18,%
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,boiler_1.oxygen,2.47,%
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,boiler_1.load,103.74,t/h
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,boiler_1.load,90.7,t/h
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,boiler_1.id_fan_current,22.49,A
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,boiler_1.id_fan_current,19.8,A
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,boiler_2.oxygen,-2.5,%
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,boiler_2.oxygen,20.0,%
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,boiler_2.load,0.09,t/h
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,boiler_2.load,0.5,t/h
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,boiler_2.id_fan_current,0.22,A
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,boiler_2.id_fan_current,0.2,A
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,boiler_3.oxygen,2.50,%
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,boiler_3.load,150.64,t/h
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,boiler_3.id_fan_current,53.69,A
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,inlet.duct_temp_1,136.0,℃
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,inlet.duct_temp_2,136.9,℃
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,inlet.duct_pressure,1929.7,Pa
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,inlet.duct_display_1,149.4,
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,inlet.duct_display_2,150.5,
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,inlet.duct_display_3,1398.61,
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,inlet.so2,1137.9,mg/Nm3
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,inlet.so2,1114.5,mg/Nm3
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,inlet.so2_corrected,1014.900,mg/Nm3
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,inlet.so2_corrected,996.5,mg/Nm3
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,inlet.nox,24.5,mg/Nm3
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,inlet.nox,30.3,mg/Nm3
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,inlet.nox_corrected,21.9,mg/Nm3
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,inlet.nox_corrected,27.1,mg/Nm3
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,inlet.oxygen,4.2,%
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,inlet.oxygen,4.2,%
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,outlet.dust,5.1,mg/Nm3
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,outlet.dust,6.6,mg/Nm3
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,outlet.dust_corrected,4.5,mg/Nm3
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,outlet.dust_corrected,5.9,mg/Nm3
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,outlet.so2,0.0,mg/Nm3
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,outlet.so2,0.0,mg/Nm3
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,outlet.so2_corrected,0.0,mg/Nm3
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,outlet.so2_corrected,0.0,mg/Nm3
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,outlet.nox,11.0,mg/Nm3
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,outlet.nox,15.0,mg/Nm3
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,outlet.nox_corrected,9.9,mg/Nm3
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,outlet.nox_corrected,26.1,mg/Nm3
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,outlet.oxygen,4.3,%
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,outlet.oxygen,7.8,%
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,outlet.temp,54.9,℃
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,outlet.temp,56.7,℃
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,outlet.differential_pressure,-10000.0,MPa
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,outlet.differential_pressure,-10000.0,Pa
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,outlet.flow_display,13.6,m/s
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,outlet.flow_display,13.7,
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,outlet.humidity,-4.0,%
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150,150T/3#炉150 脱硫烟气.png,,150.64,outlet.duct_pressure,14627.9,kPa
+SRC-084,BLR-03,脱硫烟气,fgd_flue_150_photo,150T/cb27318dff63e2063c2d2fd57fea118.jpg,2023-08-12 11:13:29,,outlet.duct_pressure,16391.7,Pa

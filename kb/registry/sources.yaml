@@ -2,12 +2,14 @@
 # 断言通过 SRC-id#定位 指向本表；目录型来源的 sha256 是清单哈希；编号稳定不重排。
 {
  "generated_by": "tools/p1_registry.py",
- "generated_at": "2026-11-26T06:10:19",
+ "generated_at": "2026-11-26T19:59:55",
  "scan_roots": [
   "热电0821",
+  "热电8月前",
   "模型开发清单收集2.zip",
   "raw/extracted/model_dev_list",
-  "raw/extracted/nested"
+  "raw/extracted/nested",
+  "raw/B03.xlsx"
  ],
  "sources": [
   {
@@ -1418,6 +1420,316 @@
    "sha256": "4a4292749241dd54851982a9371bf0972412905ec75d4d6d90a150319ee00e88",
    "note": "",
    "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-142",
+   "path": "热电8月前/0730RTO日志热电.zip",
+   "kind": "archive",
+   "bytes": 3307004,
+   "sha256": "82366df9fe49c96f25eb10f13914e7866a64393a357fb680af49fadd46d415f1",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-143",
+   "path": "热电8月前/B01+B03数据.zip",
+   "kind": "archive",
+   "bytes": 15538299,
+   "sha256": "1f4a6e4ac80545031d156b78af3e8272bf39f08b96ddded1ca2bf882213d13e1",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-144",
+   "path": "热电8月前/README.md",
+   "kind": "transcription",
+   "bytes": 2340,
+   "sha256": "a0113232c4b06d8befe77316b3fd81edfec232352a4e3ca7cefe2d13cc09958f",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-145",
+   "path": "热电8月前/0730日志",
+   "kind": "logdir",
+   "bytes": 48367666,
+   "sha256": "8b6e756d5d9ee75ac4801599e68ff23aef4b43b1423b059a18e8a044c729ec57",
+   "note": "目录哈希=sha256(排序后 name:size 行)，共 3 个日志",
+   "files": 3,
+   "locator": "#dir"
+  },
+  {
+   "id": "SRC-146",
+   "path": "热电8月前/B1 RTO L数据/B01RTO112026.06.25.10.00.00-2026.07.24.10.00.00.csv",
+   "kind": "dataset",
+   "bytes": 29566551,
+   "sha256": "900b4af86276e8cb7d42e5c5f1be65a5f6e10d7818d039d4e4841b480c2dec97",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-147",
+   "path": "热电8月前/B1 RTO L数据/B01RTO122026.06.25.10.00.00-2026.07.24.10.00.00.csv",
+   "kind": "dataset",
+   "bytes": 29566551,
+   "sha256": "1a0876f9b4abcc2af3c6ec897987cfbc2d7e3b3d9531a88f3d7580e5befe594e",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-148",
+   "path": "热电8月前/B1 RTO L数据/B01RTO132026.06.25.10.00.00-2026.07.24.10.00.00.csv",
+   "kind": "dataset",
+   "bytes": 29566499,
+   "sha256": "c30cf20db223950920891be076acbb94c6b9da1fa79959657c4359f4b99406e4",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-149",
+   "path": "热电8月前/B3 RTO L数据/B03RTO12026.06.25.10.00.00-2026.07.24.10.00.00.csv",
+   "kind": "dataset",
+   "bytes": 29566551,
+   "sha256": "038ed86a279d8a0a4a66d06b2990fff5e952cb3f8ef9ba3323ccdd4498cc8661",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-150",
+   "path": "热电8月前/B3 RTO L数据/B03RTO22026.06.25.10.00.00-2026.07.24.10.00.00.csv",
+   "kind": "dataset",
+   "bytes": 29566551,
+   "sha256": "9f2a5415286393d37ae3cf4a89cc8c1ae39772bf76f7c37e130519bf852ff25d",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-151",
+   "path": "热电8月前/B3 RTO L数据/B03RTO32026.06.25.10.00.00-2026.07.24.10.00.00.csv",
+   "kind": "dataset",
+   "bytes": 29566551,
+   "sha256": "5fe8edb0cf97da0ee7afd57f44dd927f06f4ea6c648f31107c6d613ac384c717",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-152",
+   "path": "热电8月前/平台导出_20260629/江苏富春江环保热电RTO-2026-06-29-15-44-33.zip",
+   "kind": "archive",
+   "bytes": 26631874,
+   "sha256": "96fa090701f3d156f7ef54d77d6a35808f68cacda28f433e6da9c881d6d36a2e",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-153",
+   "path": "热电8月前/训练时序_20251209/README.md",
+   "kind": "transcription",
+   "bytes": 3214,
+   "sha256": "3c06ccb6ccf24d9f726ecdf81835ea61b2e7561a73b91ee7e348ae47e20b57d7",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-154",
+   "path": "热电8月前/训练时序_20251209/汇总运行数据.zip",
+   "kind": "archive",
+   "bytes": 207977101,
+   "sha256": "8f833c6d93a3964443cf404862dc5fa9b0a8d31020e6fd68cd3dc218721c9d04",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-155",
+   "path": "raw/extracted/nested/10.21 运行参数/10.21 运行参数/10.22-120低省.jpg",
+   "kind": "screenshot",
+   "bytes": 3635313,
+   "sha256": "497be86a2232e47053b4d9d51257b257cc33808aacc4087268e3bc7073b016c8",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-156",
+   "path": "raw/extracted/nested/10.21 运行参数/10.21 运行参数/10.22-125低省.jpg",
+   "kind": "screenshot",
+   "bytes": 3606604,
+   "sha256": "12525136fd548ce5a449aadf2ad368b38e574a90a003700e5cc054aeee0d888d",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-157",
+   "path": "raw/extracted/nested/10.21 运行参数/10.21 运行参数/10.22-130低省.jpg",
+   "kind": "screenshot",
+   "bytes": 3114590,
+   "sha256": "bd0b7eb0452ce901dc1849201a15f1639987276bf0db93c296f783e981724155",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-158",
+   "path": "raw/extracted/nested/10.21 运行参数/10.21 运行参数/10.22-135低省.jpg",
+   "kind": "screenshot",
+   "bytes": 2700017,
+   "sha256": "ea7124fa4221f5da02c7e66a4e9b85697c2a0b1fac205781cbd33f0a8592fe15",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-159",
+   "path": "raw/extracted/nested/10.21 运行参数/10.21 运行参数/10.22-141低省.jpg",
+   "kind": "screenshot",
+   "bytes": 3508934,
+   "sha256": "670f8f3597b15dea68d0bb3756a479ad0e4381ec0edc880b959046dcb431e545",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-160",
+   "path": "raw/extracted/nested/10.21 运行参数/10.21 运行参数/10.24-125低省.jpg",
+   "kind": "screenshot",
+   "bytes": 3896084,
+   "sha256": "e4710c8da9a76050cfd6995443b1cdb7e9626b9d9e4bcd6a2a6ae285728c4817",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-161",
+   "path": "raw/extracted/nested/10.21 运行参数/10.21 运行参数/10.24-129低省.jpg",
+   "kind": "screenshot",
+   "bytes": 3127838,
+   "sha256": "b7f2c4fb5240ac8873ea43380220fbb72698cbe07c259808b69836262a02c831",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-162",
+   "path": "raw/extracted/nested/10.21 运行参数/10.21 运行参数/10.26-129低省.jpg",
+   "kind": "screenshot",
+   "bytes": 3262659,
+   "sha256": "22341d61a3933a3285d55b6b7ab37659029526b1f12e289e9a5701178c071b0b",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-163",
+   "path": "raw/extracted/nested/10.21 运行参数/10.21 运行参数/10.30-136低省.jpg",
+   "kind": "screenshot",
+   "bytes": 3111524,
+   "sha256": "ced3f18f53e5540d0e4682b588f1e7e49297989a1087930436257dba06df6d1b",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-164",
+   "path": "raw/extracted/nested/10.21 运行参数/10.21 运行参数/11.2-129低省.jpg",
+   "kind": "screenshot",
+   "bytes": 6591807,
+   "sha256": "9ae9d3b7495ef813354236ef9ae7e6e91c41480d350ad5220332ede75c23d895",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-165",
+   "path": "raw/extracted/nested/10.21 运行参数/10.21 运行参数/24.1.3-130低省.jpg",
+   "kind": "screenshot",
+   "bytes": 158602,
+   "sha256": "cc35d599c6e4945a040f6d55ef61f6d847b12b003624d9bd08b57990e9ff5159",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-166",
+   "path": "raw/extracted/nested/3#炉参数/130T/给水200℃ 130负荷脱硫.png",
+   "kind": "screenshot",
+   "bytes": 3700214,
+   "sha256": "1e3da40914ba0ff94f40a8439b7836796a9bff35907451a59d4989d0a89e3879",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-167",
+   "path": "raw/extracted/nested/3#炉参数/150T/192054f259a4c38491d5a8286c88f96.jpg",
+   "kind": "screenshot",
+   "bytes": 1126915,
+   "sha256": "e1a13e856fe3f4e9ea216ade369559d46d78adce5d0f0c26c89074e8484227f9",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-168",
+   "path": "raw/extracted/nested/3#炉参数/150T/3#炉150 脱硫.png",
+   "kind": "screenshot",
+   "bytes": 4828874,
+   "sha256": "93fbba60efade0795bae138b6546c141ae30a119e17e74d20c3082867d011ee5",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-169",
+   "path": "raw/extracted/nested/3#炉参数/150T/3#炉150 脱硫烟气.png",
+   "kind": "screenshot",
+   "bytes": 4828874,
+   "sha256": "55506e3e05127c013615f032bd1799dbfe0b199619eb3f7f094e7bbb848b3e7e",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-170",
+   "path": "raw/extracted/nested/3#炉参数/150T/cb27318dff63e2063c2d2fd57fea118.jpg",
+   "kind": "screenshot",
+   "bytes": 779203,
+   "sha256": "1e9aad96c84e2ae3e576e4b4ba729c9a61da48c2f17200301aa2b7aa562281dd",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-171",
+   "path": "raw/B03.xlsx",
+   "kind": "sheet",
+   "bytes": 161545,
+   "sha256": "f5f02f174ae0c3192aaf6ad705fbb55393d67b6f48a42d304a1925e7fa7d54f4",
+   "note": "",
+   "files": null,
+   "locator": "#file"
+  },
+  {
+   "id": "SRC-172",
+   "path": "D:/DCS_Hist/FuChunJiang_ReDian",
+   "kind": "histdir",
+   "bytes": 18680113730,
+   "sha256": "b2a945430f8721e421ff94c3ab7e3b39dee5b7df38775d0cc68bb2a60b7647a4",
+   "note": "仓库外目录：sha256(排序后 相对路径:字节数 行)，共 8916 个文件；数据只读、不入库",
+   "files": 8916,
    "locator": "#file"
   }
  ]

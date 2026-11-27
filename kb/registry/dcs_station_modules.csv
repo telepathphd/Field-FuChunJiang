@@ -1,0 +1,9 @@
+﻿station,points,module_addr,module_type,module_class,protocol,redundant,io_link
+10,264,0,K-CU01,,,,
+10,264,10,K-AI01,5,1,0,0
+13,633,0,K-CU01,,,,
+13,633,10,K-AI01,5,1,0,0
+23,469,0,K-CU01,,,,
+23,469,10,K-AI01,5,1,0,0
+40,306,0,K-CU01,,,,
+40,306,10,K-AI01,5,1,0,0
