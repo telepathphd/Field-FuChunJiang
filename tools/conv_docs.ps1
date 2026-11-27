@@ -1,5 +1,5 @@
 $ErrorActionPreference='Continue'
-$root = "C:\Users\zhang\Documents\FieldProject\FuChunJiang_ReDian"
+$root = "E:\FieldProject\FuChunJiang_ReDian"
 $src  = Join-Path $root "raw\extracted\model_dev_list"
 $out  = Join-Path $root "raw\extracted\text"
 New-Item -ItemType Directory -Force -Path $out | Out-Null

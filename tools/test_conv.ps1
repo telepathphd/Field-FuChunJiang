@@ -1,5 +1,5 @@
 ﻿$ErrorActionPreference="Continue"
-$root = "C:\Users\zhang\Documents\FieldProject\FuChunJiang_ReDian"
+$root = "E:\FieldProject\FuChunJiang_ReDian"
 $out  = Join-Path $root "raw\extracted\text"
 New-Item -ItemType Directory -Force -Path $out | Out-Null
 $f = Join-Path $root "raw\extracted\model_dev_list\模型开发清单收集\智慧电厂收集资料\3#炉\152J-SM1(Q)锅炉说明书.doc"
