@@ -9,8 +9,12 @@ import hashlib, json, os, sys
 from datetime import datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RAW_ROOTS = ["热电0821", "模型开发清单收集2.zip", "raw/extracted/model_dev_list",
-             "raw/extracted/nested"]
+RAW_ROOTS = ["热电0821", "热电8月前", "模型开发清单收集2.zip", "raw/extracted/model_dev_list",
+             "raw/extracted/nested",
+             # 2026-11-26 DCS 点表（用户直接放在 raw/ 根下，不属于解包产物）
+             "raw/B03.xlsx"]
+# 仓库外的数据目录：按清单哈希整目录登记一条（只 stat，不逐文件算 sha256，27 GB 也能秒级）
+EXT_MANIFEST_ROOTS = ["D:/DCS_Hist/FuChunJiang_ReDian"]
 OUT = os.path.join(ROOT, "kb", "registry", "sources.yaml")
 CACHE = os.path.join(ROOT, "_work", "inventory", "hash_cache.json")
 
@@ -108,6 +112,23 @@ def walk(cache: dict):
                     continue
                 add(os.path.relpath(fp, ROOT).replace(os.sep, "/"), kind,
                     os.path.getsize(fp), cached_sha(fp, cache))
+    for ext in EXT_MANIFEST_ROOTS:
+        if not os.path.isdir(ext):
+            continue
+        items, total = [], 0
+        for dirpath, dirnames, filenames in os.walk(ext):
+            dirnames.sort()
+            for fn in sorted(filenames):
+                fp = os.path.join(dirpath, fn)
+                if not os.path.isfile(fp):
+                    continue
+                sz = os.path.getsize(fp)
+                total += sz
+                items.append("%s:%d" % (os.path.relpath(fp, ext).replace(os.sep, "/"), sz))
+        digest = hashlib.sha256("\n".join(sorted(items)).encode("utf-8")).hexdigest()
+        add(ext.replace("\\", "/"), "histdir", total, digest,
+            "仓库外目录：sha256(排序后 相对路径:字节数 行)，共 %d 个文件；数据只读、不入库" % len(items),
+            files=len(items))
     return rows
 
 

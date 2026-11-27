@@ -7,7 +7,8 @@
   SRC-086 3号炉燃烧系统.yaml        5 个工况（130~168 t/h）
   SRC-087 3号炉脱硝系统.yaml        5 个工况（130~161 t/h）
   SRC-090 2#炉-图片信息转写.txt     2# 燃烧 1 张 + 脱硝公用 3 工况 + 6 工况遥测 + 8 工况矩阵
-  SRC-082/083/084 截图包            只统计张数，不解析像素
+  SRC-082/084 截图包                低温省煤器和脱硫，逐图转写见 kb/sources
+  SRC-083 截图包                    统计张数
 
 口径：
 - 画面读数是实测显示值，但转写未经 DCS 点表/报表复核 → 断言一律 status=待核。
@@ -330,7 +331,23 @@ def main():
         add("BLR-02", "observed_SA_flow_m3h", sa, "m3/h", S["tx2"], loc, mode=mode,
             note="二次风量")
 
-    # ---------- 5) 子系统与设备实体 ----------
+    # ---------- 5) 低温省煤器、脱硫原图转写 ----------
+    for src in (S["z21"], S["z3"]):
+        path = os.path.join(ROOT, "kb", "sources", src, "dcs_snapshots.yaml")
+        with open(path, encoding="utf-8") as f:
+            transcription = yaml.safe_load(f)
+        for block in transcription["blocks"]:
+            for metric, _label, unit, readings in block["metrics"]:
+                for snapshot, value in zip(block["snapshots"], readings, strict=True):
+                    if value is None:
+                        continue
+                    sid, source_file, ts, load = snapshot
+                    rows.append({"src": src, "boiler": transcription["boiler"],
+                                 "screen": block["screen"], "snapshot": sid,
+                                 "source_file": source_file, "timestamp": ts, "load_tph": load,
+                                 "metric": metric, "value": value, "unit": unit})
+
+    # ---------- 6) 子系统与设备实体 ----------
     ents = [
         E("SYS-DENOX", "system", "脱硝系统（SNCR+SCR 公用）",
           {"plant": ["PLT-FCJ"], "boiler": ["BLR-01", "BLR-02", "BLR-03"]},
@@ -358,10 +375,10 @@ def main():
           {"system": ["SYS-DENOX"], "upstream": ["EQP-LTSH"]}, {"source": "DCS 画面转写"},
           "有进出口温度、差压、入口 O2 与入口 NOx 测点；进口温度 320~381℃，高于排烟温度，"
           "疑位于尾部烟道高温段与低温省煤器之间，位置待核对。"),
-        E("DS-DCS-SCREENS", "dataset", "DCS 画面截图集（3#/2# 炉）",
+        E("DS-DCS-SCREENS", "dataset", "DCS 画面截图集（1#～3# 炉）",
           {"plant": ["PLT-FCJ"]}, {"source": "现场截图包 SRC-082/083/084"},
-          "现场按负荷档截取的 DCS 画面：3# 炉 10.21/10.22/10.24/10.26/10.30/11.2/24.1.3 系列、"
-          "3# 炉 130T/150T/160T/165T 系列、2# 炉 78~140 t/h 系列。已转写部分见 dcs_snapshots.csv。"),
+          "现场 DCS 画面包括 10.21 运行参数系列（含 1# 炉低温省煤器）、"
+          "2# 炉 78~140 t/h 系列、3# 炉 130T/150T/160T/165T 系列（含脱硫）。已转写部分见 dcs_snapshots.csv。"),
     ]
     for e in ents:
         p = os.path.join(ENT, e["id"] + ".yaml")
@@ -373,7 +390,7 @@ def main():
             f.write(HEADER)
             yaml.safe_dump(e, f, allow_unicode=True, sort_keys=False)
 
-    # ---------- 6) 结构与覆盖度断言 ----------
+    # ---------- 7) 结构与覆盖度断言 ----------
     add("SYS-DENOX", "note_text",
         "工艺：氨水卸载泵→1#/2# 储罐→输送泵→三路支路（#1 去 1#-6# 喷枪、#2 去 1#-6# 喷枪、"
         "#3 去 1#-8# 喷枪与 SCR）；稀释水：除盐水罐→1#/2# 稀释水泵→分三路与氨水混合；"
@@ -432,7 +449,7 @@ def main():
         add("DS-DCS-SCREENS", "snapshot_count", cnt, "个", src, "transcribed snapshots",
             note=name + " 已转写工况")
 
-    # ---------- 7) 落盘 ----------
+    # ---------- 8) 落盘 ----------
     n = BASE_ID
     by_src = {}
     for c in claims:
